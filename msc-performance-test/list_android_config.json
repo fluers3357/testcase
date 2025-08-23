@@ -1,0 +1,40 @@
+{
+    "platform": "android",
+    "use_push": false,
+    "app": "msc",
+    "http": true,
+    "auto_relaunch": true,
+    "project_path": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F7e04e5878c5f7d4ac56e23abc5013e88.json&reload=true&mscVersion=0.1.12&targetPath=%2Fpages%2Fdetail%2Findex%3Fbuztype%3D0%26spuid%3D3856146193%26wmpoiid%3D1108948923259999%26sputag%3D%26activitytag%3Ddiscount%26sku_id%3D0&appId=7122f6e193de47c1",
+    "enable_app_log": true,
+    "no_click_alert": true,
+    "only_native": true,
+    "transfer_url": "imeituan://www.meituan.com/msc/debug",
+    "device_desire":
+    {
+        "android_native_driver": "appium",
+        "serial": "YSE0221A12000799",
+        "device_info": {
+          "package_name": "com.sankuai.meituan"
+        }
+    },
+    "list_action_config": [
+        [
+            "scroll",
+            "up",
+            2000,
+            10
+        ],
+        [
+            "scroll",
+            "down",
+            500,
+            5
+        ]
+    ],
+    "list_time_dic": {
+        "8000": 4,
+        "5000": 3.5,
+        "2000": 3,
+        "500": 2.5
+    }
+  }

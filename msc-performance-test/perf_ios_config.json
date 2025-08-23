@@ -1,0 +1,20 @@
+{
+    "platform": "iOS",
+    "use_push": false,
+    "app": "msc",
+    "auto_relaunch": false,
+    "retry_enabled": false,
+    "project_path": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fd36089851dccd96aff8c9cc5aecc00ea.json&reload=true&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937&launchJSEngineType=default",
+    "enable_app_log": true,
+    "only_native": true,
+    "no_click_alert": true,
+    "device_desire": {
+        "bundle_id": "com.meituan.imeituan-beta",
+        "device_info": {
+            "udid": "00008110-001969463C33801E",
+            "model": "iPhone 8",
+            "version": "13.1.2",
+            "name": "iPhone8"
+        }
+    }
+}

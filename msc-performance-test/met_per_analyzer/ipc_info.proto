@@ -1,0 +1,21 @@
+syntax = "proto2";
+
+package perfetto.protos;
+
+import "protos/perfetto/metrics/metrics.proto";
+
+message IpcThreadInfo{
+	optional uint32 freq = 1;
+	optional float sum = 2;
+	optional string name = 3;
+}
+
+message IpcInfo{
+	optional float sum = 1;
+	optional uint32 freq = 2;
+	repeated IpcThreadInfo thread_info = 3;
+}
+
+extend TraceMetrics{
+	optional IpcInfo ipc_info = 453;
+}

@@ -1,0 +1,3404 @@
+{
+    "traceEvents": [
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179704677749.56506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "args": {
+                "domain": "service"
+            },
+            "name": "native_launch_start",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179704731749.56506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "run_base_js",
+            "tid": 7,
+            "dur": 46000.00003051758,
+            "args": {
+                "report": true,
+                "domain": "service"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179704755749.5651,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "service_bootstrap",
+            "tid": 7,
+            "dur": 22000.0,
+            "args": {
+                "domain": "service"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179704761749.56506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "load_service_runtime",
+            "tid": 7,
+            "dur": 16000.000030517578,
+            "args": {
+                "domain": "service"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179704777749.5651,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "create_app",
+            "tid": 7,
+            "dur": 0.0,
+            "args": {
+                "domain": "service"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179704790749.5651,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "run_biz_js",
+            "tid": 7,
+            "dur": 4999.999969482422,
+            "args": {
+                "report": true,
+                "domain": "service"
+            }
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179704795749.56506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "args": {
+                "report": true,
+                "domain": "service"
+            },
+            "name": "service_ready",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179704797749.56506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "args": {
+                "report": true,
+                "domain": "service"
+            },
+            "name": "receive_app_route",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179704798749.5651,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "load_page_js",
+            "tid": 7,
+            "dur": 999.9999694824219,
+            "args": {
+                "domain": "service"
+            }
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179704798749.5651,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "args": {
+                "openType": "appLaunch",
+                "domain": "service",
+                "pageName": "/pages/order/index"
+            },
+            "name": "on_app_route",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179704799749.56506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "app_launch",
+            "tid": 7,
+            "dur": 56000.00003051758,
+            "args": {
+                "report": true,
+                "domain": "service"
+            }
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179704811749.56506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "args": {
+                "domain": "service"
+            },
+            "name": "create_biz_app_instance",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179704855749.5651,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "page_launch",
+            "tid": 7,
+            "dur": 3999.999969482422,
+            "args": {
+                "hasInitialData": false,
+                "report": true,
+                "domain": "service",
+                "nativeLaunchMode": "new",
+                "navigationType": "appLaunch",
+                "routeStartTime": 1753419661627.0098,
+                "engineType": "native"
+            }
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179704858749.5651,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "args": {
+                "domain": "service"
+            },
+            "name": "page_create",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179704859749.56506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "service_first_render",
+            "tid": 7,
+            "dur": 4000.0,
+            "args": {
+                "report": true,
+                "domain": "service"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179704860749.56506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "page_subtree",
+            "tid": 7,
+            "dur": 3000.0,
+            "args": {
+                "report": true,
+                "domain": "service"
+            }
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179704861749.5651,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "args": {
+                "report": true,
+                "domain": "service"
+            },
+            "name": "send_first_render",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179704863749.56506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "page_onload",
+            "tid": 7,
+            "dur": 1000.0000305175781,
+            "args": {
+                "report": true,
+                "domain": "service"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179704864749.5651,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "page_comps_onshow",
+            "tid": 7,
+            "dur": 0.0,
+            "args": {
+                "report": true,
+                "domain": "service"
+            }
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179714838749.56506,
+            "sid": "",
+            "ph": "X",
+            "args": {
+                "report": true,
+                "domain": "service"
+            },
+            "name": "receive_app_route",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179714839749.5651,
+            "sid": "",
+            "ph": "X",
+            "args": {
+                "openType": "navigateBack",
+                "domain": "service",
+                "pageName": "/pages/order/index"
+            },
+            "name": "on_app_route",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179714839749.5651,
+            "sid": "",
+            "ph": "X",
+            "name": "load_page_js",
+            "tid": 7,
+            "dur": 0.0,
+            "args": {
+                "domain": "service"
+            }
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "main",
+            "ts": 179721826295.70834,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "i",
+            "args": {},
+            "name": "MSC Perf Log Begin",
+            "pid": "1"
+        },
+        {
+            "pid": "1",
+            "tname": "main",
+            "ts": 179721826302.00003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "launch_v2_1",
+            "tid": 1,
+            "dur": 76411.83337402344,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "main",
+            "ts": 179721826355.58337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "start_launch-create_page",
+            "tid": 1,
+            "dur": 782.2083129882812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179721826558.6471,
+            "sid": "",
+            "ph": "X",
+            "name": "msc.fe.on.app.route",
+            "tid": 7,
+            "dur": 1000.0000305175781,
+            "args": {
+                "pagePath": "/pages/order/index"
+            }
+        },
+        {
+            "ph": "X",
+            "ts": 179721826558.6471,
+            "tid": 1,
+            "name": "FFP",
+            "dur": 325096.923828125,
+            "args": {
+                "isWidget": false,
+                "pagePath": "/pages/order/index"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "main",
+            "ts": 179721827137.7917,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "create_page-create_app",
+            "tid": 1,
+            "dur": 7379.458343505859,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "main",
+            "ts": 179721834517.25003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "create_app-start_page",
+            "tid": 1,
+            "dur": 26738.375,
+            "args": {}
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "main",
+            "ts": 179721834609.83337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "i",
+            "args": {},
+            "name": "PageStart",
+            "pid": "1"
+        },
+        {
+            "pid": "1",
+            "tname": "MSCLaunch_child_0",
+            "ts": 179721845139.75003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "startRouteMapping",
+            "tid": 4,
+            "dur": 506.5833740234375,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "MSCLaunch_child_3",
+            "ts": 179721845201.08337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "fetchConfigPackage",
+            "tid": 4,
+            "dur": 229.58331298828125,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "MSCLaunch_child_1",
+            "ts": 179721845971.00003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "dataPrefetch",
+            "tid": 4,
+            "dur": 204.0,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "MSCLaunch_child_0",
+            "ts": 179721846037.7917,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "checkRouteMapping",
+            "tid": 4,
+            "dur": 484.6250305175781,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "MSCLaunch_child_2",
+            "ts": 179721846389.83337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "fetchSubPackage",
+            "tid": 4,
+            "dur": 190.08334350585938,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "MSCLaunch_child_3",
+            "ts": 179721846768.50006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "dynamicSetTempPageID",
+            "tid": 4,
+            "dur": 196.83331298828125,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "MSCLaunch_child_2",
+            "ts": 179721846903.50003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "degradeRouteMapping",
+            "tid": 4,
+            "dur": 254.00003051757812,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "MSCLaunch_child_3",
+            "ts": 179721847269.25006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "dynamicParsePrefetch",
+            "tid": 4,
+            "dur": 283.4166259765625,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "MSCLaunch_child_1",
+            "ts": 179721847797.3334,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "loadSubPackage",
+            "tid": 4,
+            "dur": 185.45831298828125,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "main",
+            "ts": 179721856574.41672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "createRender",
+            "tid": 1,
+            "dur": 2741.8333435058594,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "main",
+            "ts": 179721859505.25003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "createPageModel",
+            "tid": 1,
+            "dur": 896.7916870117188,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "main",
+            "ts": 179721860657.12506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "startPage",
+            "tid": 1,
+            "dur": 12665.458312988281,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "main",
+            "ts": 179721861255.62503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "start_page-setup_page",
+            "tid": 1,
+            "dur": 1728.625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "main",
+            "ts": 179721862984.25003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "setup_page-load_page",
+            "tid": 1,
+            "dur": 2756.6666564941406,
+            "args": {}
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "main",
+            "ts": 179721865584.91672,
+            "sid": "",
+            "ph": "i",
+            "args": {},
+            "name": "PageStart",
+            "pid": "1"
+        },
+        {
+            "pid": "1",
+            "tname": "main",
+            "ts": 179721865740.9167,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "load_page-report_FP",
+            "tid": 1,
+            "dur": 36033.95834350586,
+            "args": {}
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179721867749.56506,
+            "sid": "",
+            "ph": "X",
+            "args": {
+                "report": true,
+                "domain": "service"
+            },
+            "name": "receive_app_route",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "main",
+            "ts": 179721867988.50006,
+            "sid": "",
+            "ph": "i",
+            "args": {},
+            "name": "send_app_route",
+            "pid": "1"
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179721868749.56506,
+            "sid": "",
+            "ph": "X",
+            "args": {
+                "openType": "reLaunch",
+                "domain": "service",
+                "pageName": "/pages/order/index"
+            },
+            "name": "on_app_route",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179721868749.56506,
+            "sid": "",
+            "ph": "X",
+            "name": "load_page_js",
+            "tid": 7,
+            "dur": 0.0,
+            "args": {
+                "domain": "service"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721869677.12503,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getStorageSync",
+            "tid": 2,
+            "dur": 588.9583435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721871037.50003,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_canIUse",
+            "tid": 2,
+            "dur": 6826.0,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "MSCLaunch_child_0",
+            "ts": 179721873784.45837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "appLaunchTasksEnd",
+            "tid": 4,
+            "dur": 1.083343505859375,
+            "args": {
+                "appId": "003f9bc374244937"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721878708.58334,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_registerHornConfig",
+            "tid": 5,
+            "dur": 341.5417175292969,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721879268.87503,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getCacheLocationSync",
+            "tid": 2,
+            "dur": 445.41668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721880147.12503,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getAddressInfoSync",
+            "tid": 2,
+            "dur": 202.50003051757812,
+            "args": {}
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179721880749.5651,
+            "sid": "",
+            "ph": "X",
+            "args": {
+                "domain": "service"
+            },
+            "name": "page_create",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179721880749.5651,
+            "sid": "",
+            "ph": "X",
+            "name": "page_launch",
+            "tid": 7,
+            "dur": 999.9999694824219,
+            "args": {
+                "hasInitialData": false,
+                "report": true,
+                "domain": "service",
+                "nativeLaunchMode": "keepAlive",
+                "navigationType": "reLaunch",
+                "routeStartTime": 1753419678803.809,
+                "engineType": "native"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179721881749.56506,
+            "sid": "",
+            "ph": "X",
+            "name": "service_first_render",
+            "tid": 7,
+            "dur": 4000.000030517578,
+            "args": {
+                "report": true,
+                "domain": "service"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179721882749.56506,
+            "sid": "",
+            "ph": "X",
+            "name": "page_subtree",
+            "tid": 7,
+            "dur": 3000.000030517578,
+            "args": {
+                "report": true,
+                "domain": "service"
+            }
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "Instant Event with Args",
+            "ts": 179721883749.5651,
+            "sid": "",
+            "ph": "X",
+            "args": {
+                "report": true,
+                "domain": "service"
+            },
+            "name": "send_first_render",
+            "pid": "1",
+            "dur": 1
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721883964.20837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite",
+            "tid": 5,
+            "dur": 687.4583129882812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721884739.37503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog",
+            "tid": 5,
+            "dur": 215.58334350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721885029.5417,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_lxlog",
+            "tid": 5,
+            "dur": 823.4583435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179721885749.5651,
+            "sid": "",
+            "ph": "X",
+            "name": "page_onload",
+            "tid": 7,
+            "dur": 1999.9999694824219,
+            "args": {
+                "report": true,
+                "domain": "service"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721886873.75003,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getStorageSync",
+            "tid": 2,
+            "dur": 270.91668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721887710.54172,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getStorageSync",
+            "tid": 2,
+            "dur": 234.625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179721887749.56506,
+            "sid": "",
+            "ph": "X",
+            "name": "page_comps_onshow",
+            "tid": 7,
+            "dur": 2000.0,
+            "args": {
+                "report": true,
+                "domain": "service"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721889997.12506,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_mtGetUserInfoSync",
+            "tid": 2,
+            "dur": 220.9166259765625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721890004.9167,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_hideShareMenu",
+            "tid": 5,
+            "dur": 1439.125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721891672.41672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_1",
+            "tid": 5,
+            "dur": 761.375,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721891731.20834,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_canIUse",
+            "tid": 2,
+            "dur": 2219.5416870117188,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721892615.6667,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_1",
+            "tid": 5,
+            "dur": 384.4583740234375,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721893095.25003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getAB",
+            "tid": 5,
+            "dur": 347.1666564941406,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721893544.1667,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getAB_1",
+            "tid": 5,
+            "dur": 408.16668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721894086.75006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_2",
+            "tid": 5,
+            "dur": 1240.3749694824219,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721895392.75006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_2",
+            "tid": 5,
+            "dur": 168.87496948242188,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721895612.12503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getStorage",
+            "tid": 5,
+            "dur": 190.12503051757812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721895851.9167,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getHornCacheAsync",
+            "tid": 5,
+            "dur": 5719.666717529297,
+            "args": {}
+        },
+        {
+            "s": "p",
+            "tid": 3,
+            "tname": "com.meituan.msc.ui.ShadowQueue",
+            "ts": 179721900932.45837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "i",
+            "args": {},
+            "name": "first_render_v2",
+            "pid": "1"
+        },
+        {
+            "s": "p",
+            "tid": 1,
+            "tname": "main",
+            "ts": 179721902772.08337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "i",
+            "args": {},
+            "name": "FP_End",
+            "pid": "1"
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721918429.62503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_3",
+            "tid": 5,
+            "dur": 422.4583435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721918561.87503,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getAppAuthorizeSetting",
+            "tid": 2,
+            "dur": 12927.416687011719,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721918902.41672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_4",
+            "tid": 5,
+            "dur": 946.125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721931907.20837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_5",
+            "tid": 5,
+            "dur": 173.58334350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721932126.66672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_3",
+            "tid": 5,
+            "dur": 124.75,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721932488.58337,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_setStorageSync",
+            "tid": 2,
+            "dur": 255.125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721933064.25006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_6",
+            "tid": 5,
+            "dur": 214.83331298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721933324.6667,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_4",
+            "tid": 5,
+            "dur": 111.29168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721933726.62506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_lxlog_1",
+            "tid": 5,
+            "dur": 956.9583129882812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721935990.00003,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_mtGetUserInfoSync",
+            "tid": 2,
+            "dur": 318.8750305175781,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721946664.79172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getStorage_1",
+            "tid": 5,
+            "dur": 2852.6666564941406,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721949561.45837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getStorage_2",
+            "tid": 5,
+            "dur": 179.625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721949778.54172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_7",
+            "tid": 5,
+            "dur": 109.41665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721949932.04172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_5",
+            "tid": 5,
+            "dur": 112.70831298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721950077.4167,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getNetworkType",
+            "tid": 5,
+            "dur": 104.33334350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721952371.20837,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_canIUse",
+            "tid": 2,
+            "dur": 3475.000030517578,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721956574.83337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_8",
+            "tid": 5,
+            "dur": 206.83331298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721956871.45834,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_6",
+            "tid": 5,
+            "dur": 133.87503051757812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721957162.83337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_ffpAddCustomTags",
+            "tid": 5,
+            "dur": 206.20834350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179721957805.6667,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getABSync",
+            "tid": 2,
+            "dur": 137.75,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721958869.70837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_9",
+            "tid": 5,
+            "dur": 134.37503051757812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721959087.29172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_request_2",
+            "tid": 5,
+            "dur": 153700.0,
+            "args": {
+                "url": "ordercenter.meituan.com/ordercenter/user/showOrderList"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721963138.50006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getStorage_3",
+            "tid": 5,
+            "dur": 345.2499694824219,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721963629.45837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_10",
+            "tid": 5,
+            "dur": 465.45831298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179721964251.12503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_request",
+            "tid": 5,
+            "dur": 33530.5,
+            "args": {
+                "url": "ordercenter.meituan.com/ordercenter/user/queryOrderCount"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722004875.87506,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getSystemInfoSync",
+            "tid": 2,
+            "dur": 18265.33331298828,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722024659.41672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_mtGetUserInfo",
+            "tid": 5,
+            "dur": 395.20831298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722026816.0,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_11",
+            "tid": 5,
+            "dur": 367.9583435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722027378.6667,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_7",
+            "tid": 5,
+            "dur": 554.25,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722028204.41672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_lxlog_2",
+            "tid": 5,
+            "dur": 882.9583129882812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722029197.50003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_mtGetUserInfo_1",
+            "tid": 5,
+            "dur": 358.2083435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722043591.00006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_12",
+            "tid": 5,
+            "dur": 1167.75,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722044634.95837,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getSystemInfoSync",
+            "tid": 2,
+            "dur": 47567.54165649414,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722044890.91672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_8",
+            "tid": 5,
+            "dur": 409.4166564941406,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722045418.50003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_13",
+            "tid": 5,
+            "dur": 417.375,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722045962.87503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_9",
+            "tid": 5,
+            "dur": 385.04168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722046471.41672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_14",
+            "tid": 5,
+            "dur": 598.3333129882812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722047301.45837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_10",
+            "tid": 5,
+            "dur": 366.25,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722047775.12506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_15",
+            "tid": 5,
+            "dur": 287.2499694824219,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722048173.50006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_request_1",
+            "tid": 5,
+            "dur": 55012.95831298828,
+            "args": {
+                "url": "npay.meituan.com/conch/paybonus/orderEntrance"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722093380.54172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_request_4",
+            "tid": 5,
+            "dur": 75049.66665649414,
+            "args": {
+                "url": "reviewapi.meituan.com/api/review/questionnaire/allorder/star/query"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722116352.5417,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_lxlog_3",
+            "tid": 5,
+            "dur": 665.7083740234375,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722124117.33337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_16",
+            "tid": 5,
+            "dur": 221.16665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722124399.33337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_11",
+            "tid": 5,
+            "dur": 136.79165649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722124580.87503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_17",
+            "tid": 5,
+            "dur": 156.33334350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722124791.08337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_12",
+            "tid": 5,
+            "dur": 142.83331298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722125005.54172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_18",
+            "tid": 5,
+            "dur": 137.45831298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722125204.16672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_request_3",
+            "tid": 5,
+            "dur": 42065.54168701172,
+            "args": {
+                "url": "ordercenter.meituan.com/ordercenter/user/businessTag"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722129064.12503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_19",
+            "tid": 5,
+            "dur": 156.5,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722129284.87503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_13",
+            "tid": 5,
+            "dur": 160.5,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722129491.50003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_20",
+            "tid": 5,
+            "dur": 168.0833740234375,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722129698.04172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_14",
+            "tid": 5,
+            "dur": 154.74996948242188,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722129921.83337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_request_5",
+            "tid": 5,
+            "dur": 45055.25,
+            "args": {
+                "url": "catfront.dianping.com/api/metric"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722130791.91672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_21",
+            "tid": 5,
+            "dur": 143.20834350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722130988.87503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_15",
+            "tid": 5,
+            "dur": 152.41668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722131192.66672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_22",
+            "tid": 5,
+            "dur": 133.41668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722131367.62503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_16",
+            "tid": 5,
+            "dur": 124.375,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722131534.33337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_23",
+            "tid": 5,
+            "dur": 95.91665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722131666.62503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_17",
+            "tid": 5,
+            "dur": 416.7083435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722132139.91672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_24",
+            "tid": 5,
+            "dur": 150.08334350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722132335.41672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_18",
+            "tid": 5,
+            "dur": 137.875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722132527.50003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_25",
+            "tid": 5,
+            "dur": 118.375,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722132732.79172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_19",
+            "tid": 5,
+            "dur": 415.66668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722133250.87506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_26",
+            "tid": 5,
+            "dur": 125.95831298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722133415.25006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_20",
+            "tid": 5,
+            "dur": 140.04165649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722133587.04172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_27",
+            "tid": 5,
+            "dur": 106.62496948242188,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722133730.00003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_21",
+            "tid": 5,
+            "dur": 108.29168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722133885.50003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_28",
+            "tid": 5,
+            "dur": 111.375,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722134057.62506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_22",
+            "tid": 5,
+            "dur": 158.58331298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722134265.79172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_29",
+            "tid": 5,
+            "dur": 142.1666259765625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722134446.33337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_23",
+            "tid": 5,
+            "dur": 326.5833435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722134936.33334,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_30",
+            "tid": 5,
+            "dur": 367.9583435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722135422.87503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_24",
+            "tid": 5,
+            "dur": 152.12503051757812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722135616.83337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_31",
+            "tid": 5,
+            "dur": 110.91668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722135771.00003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_25",
+            "tid": 5,
+            "dur": 141.625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722135974.0417,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_32",
+            "tid": 5,
+            "dur": 123.29168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722136135.45834,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_26",
+            "tid": 5,
+            "dur": 129.04168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722136342.9167,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_33",
+            "tid": 5,
+            "dur": 127.16668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722136517.45834,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_27",
+            "tid": 5,
+            "dur": 150.87503051757812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722136709.33337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_34",
+            "tid": 5,
+            "dur": 101.16665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722136850.25003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_28",
+            "tid": 5,
+            "dur": 136.75003051757812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722137015.54172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_35",
+            "tid": 5,
+            "dur": 94.4166259765625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722137138.1667,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_29",
+            "tid": 5,
+            "dur": 95.91668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722137268.66672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_36",
+            "tid": 5,
+            "dur": 91.24996948242188,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722137402.45837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_30",
+            "tid": 5,
+            "dur": 111.45831298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722137571.5834,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_37",
+            "tid": 5,
+            "dur": 108.4166259765625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722137739.20837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_31",
+            "tid": 5,
+            "dur": 117.625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722139383.45837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_38",
+            "tid": 5,
+            "dur": 212.91665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722139667.12506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_32",
+            "tid": 5,
+            "dur": 210.54165649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722139999.29172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_39",
+            "tid": 5,
+            "dur": 146.16665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722140218.7917,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_33",
+            "tid": 5,
+            "dur": 175.41668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722140431.25003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_40",
+            "tid": 5,
+            "dur": 106.625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722140581.58337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_34",
+            "tid": 5,
+            "dur": 150.16665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722140763.12503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_41",
+            "tid": 5,
+            "dur": 101.33334350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722140932.54172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_35",
+            "tid": 5,
+            "dur": 120.83331298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722141085.0417,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_42",
+            "tid": 5,
+            "dur": 100.0,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722141214.08337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_36",
+            "tid": 5,
+            "dur": 122.91665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722141370.12503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_43",
+            "tid": 5,
+            "dur": 82.91668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722141483.33337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_37",
+            "tid": 5,
+            "dur": 100.58331298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722141615.33337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_44",
+            "tid": 5,
+            "dur": 111.16665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722141785.00006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_38",
+            "tid": 5,
+            "dur": 127.74996948242188,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722141953.87503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_45",
+            "tid": 5,
+            "dur": 184.20834350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722142192.66672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_39",
+            "tid": 5,
+            "dur": 326.875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722142643.33337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_46",
+            "tid": 5,
+            "dur": 96.25,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722142773.7917,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_40",
+            "tid": 5,
+            "dur": 175.04168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722147296.79172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_47",
+            "tid": 5,
+            "dur": 397.5416564941406,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722147836.62503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_41",
+            "tid": 5,
+            "dur": 337.79168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722148265.75003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_48",
+            "tid": 5,
+            "dur": 325.29168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722148717.20837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_42",
+            "tid": 5,
+            "dur": 292.625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722149102.08337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_49",
+            "tid": 5,
+            "dur": 626.75,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722149885.62503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_43",
+            "tid": 5,
+            "dur": 446.6666564941406,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722150458.62506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_50",
+            "tid": 5,
+            "dur": 515.4583129882812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722151072.70837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_44",
+            "tid": 5,
+            "dur": 306.0,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722151422.20837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_51",
+            "tid": 5,
+            "dur": 139.66665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722151606.16672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_45",
+            "tid": 5,
+            "dur": 399.125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722152325.08337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_setStorage",
+            "tid": 5,
+            "dur": 1048.3333435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722153414.33337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_52",
+            "tid": 5,
+            "dur": 810.8333435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722155036.25006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_46",
+            "tid": 5,
+            "dur": 878.1249694824219,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722155979.08337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_53",
+            "tid": 5,
+            "dur": 555.4583435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722158263.45837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_47",
+            "tid": 5,
+            "dur": 243.75,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722158568.83337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_54",
+            "tid": 5,
+            "dur": 261.0833435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722158876.25003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_48",
+            "tid": 5,
+            "dur": 325.5,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722159355.25003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_55",
+            "tid": 5,
+            "dur": 342.79168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722159829.00003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_49",
+            "tid": 5,
+            "dur": 356.0833435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722160332.45837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_56",
+            "tid": 5,
+            "dur": 156.375,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722160534.5417,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_50",
+            "tid": 5,
+            "dur": 290.8750305175781,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722161014.33337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_57",
+            "tid": 5,
+            "dur": 367.79168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722161532.87503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_51",
+            "tid": 5,
+            "dur": 428.95831298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722162111.00003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_hideLoading",
+            "tid": 5,
+            "dur": 559.3750305175781,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722194240.58337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_58",
+            "tid": 5,
+            "dur": 428.83331298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722194775.79172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_52",
+            "tid": 5,
+            "dur": 352.0,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722333607.54172,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_canIUse",
+            "tid": 2,
+            "dur": 1867.7499694824219,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722336767.95837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getRealtimeSurveyInfo",
+            "tid": 5,
+            "dur": 664.6666564941406,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722343816.62503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_setStorage_1",
+            "tid": 5,
+            "dur": 4188.25,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722360328.95837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_59",
+            "tid": 5,
+            "dur": 431.125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722360875.75003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_53",
+            "tid": 5,
+            "dur": 312.5833435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722361293.5834,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_60",
+            "tid": 5,
+            "dur": 274.9999694824219,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722361663.20837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_54",
+            "tid": 5,
+            "dur": 266.16668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722362026.87506,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_61",
+            "tid": 5,
+            "dur": 272.1666564941406,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722362401.70837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_55",
+            "tid": 5,
+            "dur": 348.2916564941406,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722362926.25003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_62",
+            "tid": 5,
+            "dur": 361.7500305175781,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722363777.9167,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_56",
+            "tid": 5,
+            "dur": 342.8750305175781,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722364226.12503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_63",
+            "tid": 5,
+            "dur": 291.8333435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722364574.75003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_57",
+            "tid": 5,
+            "dur": 164.91665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722364783.87503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_64",
+            "tid": 5,
+            "dur": 216.29165649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722365037.50006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_58",
+            "tid": 5,
+            "dur": 110.625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722365183.45834,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_65",
+            "tid": 5,
+            "dur": 116.2083740234375,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722365335.37503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_59",
+            "tid": 5,
+            "dur": 101.12496948242188,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722365479.91672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_66",
+            "tid": 5,
+            "dur": 100.04165649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722365612.7084,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_60",
+            "tid": 5,
+            "dur": 98.29165649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722365744.66672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_67",
+            "tid": 5,
+            "dur": 109.16665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722365937.9584,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_61",
+            "tid": 5,
+            "dur": 326.2499694824219,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722366364.08337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_68",
+            "tid": 5,
+            "dur": 342.5416564941406,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722366881.79172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_62",
+            "tid": 5,
+            "dur": 330.4583435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722367310.70837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_69",
+            "tid": 5,
+            "dur": 339.0833435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722367807.1667,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_63",
+            "tid": 5,
+            "dur": 294.8333435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722368292.16672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_70",
+            "tid": 5,
+            "dur": 137.25,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722368473.66672,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_64",
+            "tid": 5,
+            "dur": 264.7499694824219,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722369493.04172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_71",
+            "tid": 5,
+            "dur": 322.125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722369896.4167,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_65",
+            "tid": 5,
+            "dur": 531.75,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722370584.70837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_72",
+            "tid": 5,
+            "dur": 302.0,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722371008.83337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_66",
+            "tid": 5,
+            "dur": 290.66668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722371409.12503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_lxlog_4",
+            "tid": 5,
+            "dur": 507.54168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722372071.25006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_request_6",
+            "tid": 5,
+            "dur": 46866.29165649414,
+            "args": {
+                "url": "catfront.dianping.com/api/metric"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722479800.29172,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_mtGetUserInfo_2",
+            "tid": 5,
+            "dur": 266.70831298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722484639.62503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_73",
+            "tid": 5,
+            "dur": 146.29168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722484968.83334,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_67",
+            "tid": 5,
+            "dur": 431.54168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722485526.95837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_74",
+            "tid": 5,
+            "dur": 128.50003051757812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722485731.5417,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_68",
+            "tid": 5,
+            "dur": 223.95834350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722499886.0417,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_request_7",
+            "tid": 5,
+            "dur": 45283.54168701172,
+            "args": {
+                "url": "catfront.dianping.com/api/metric"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722501040.87506,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getStorageSync",
+            "tid": 2,
+            "dur": 343.0416564941406,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722501775.00003,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_canIUse",
+            "tid": 2,
+            "dur": 217.37503051757812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722502331.50003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_loganWrite_75",
+            "tid": 5,
+            "dur": 688.2916870117188,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722502417.95837,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getStorageSync",
+            "tid": 2,
+            "dur": 278.75,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722503286.70837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_sendBabelLog_69",
+            "tid": 5,
+            "dur": 439.3333435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722504889.70837,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_registerHornConfig_1",
+            "tid": 5,
+            "dur": 589.2083435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722504978.08337,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getStorageSync",
+            "tid": 2,
+            "dur": 234.16668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722505514.45837,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_canIUse",
+            "tid": 2,
+            "dur": 210.95831298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722506096.25003,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getStorageSync",
+            "tid": 2,
+            "dur": 212.04171752929688,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722509049.50006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_registerHornConfig_2",
+            "tid": 5,
+            "dur": 703.2083129882812,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722509456.95834,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getStorageSync",
+            "tid": 2,
+            "dur": 506.4583435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722512884.00003,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_canIUse",
+            "tid": 2,
+            "dur": 186.45834350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722513483.87506,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getStorageSync",
+            "tid": 2,
+            "dur": 216.66668701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722515093.2917,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_registerHornConfig_3",
+            "tid": 5,
+            "dur": 456.7083435058594,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722515300.2084,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getStorageSync",
+            "tid": 2,
+            "dur": 182.20828247070312,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722515739.00006,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_canIUse",
+            "tid": 2,
+            "dur": 203.29165649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722516304.08337,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getStorageSync",
+            "tid": 2,
+            "dur": 210.08331298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722518135.75003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_registerHornConfig_4",
+            "tid": 5,
+            "dur": 589.875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722518271.62503,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getSystemInfoSync",
+            "tid": 2,
+            "dur": 13812.25,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722532826.50003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_request_8",
+            "tid": 5,
+            "dur": 30628.91668701172,
+            "args": {
+                "url": "cem.meituan.com/survey/detail"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722534623.50006,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_canIUse",
+            "tid": 2,
+            "dur": 164.5416259765625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722535242.58337,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_canIUse",
+            "tid": 2,
+            "dur": 156.33334350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722535319.4167,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_lxlog_5",
+            "tid": 5,
+            "dur": 864.7917175292969,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722535874.70837,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_canIUse",
+            "tid": 2,
+            "dur": 136.33331298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722536348.00006,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getHornCacheAsync_2",
+            "tid": 5,
+            "dur": 691.625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722536599.33337,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getHornCacheAsync_1",
+            "tid": 5,
+            "dur": 404.4166564941406,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722536770.00003,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_canIUse",
+            "tid": 2,
+            "dur": 161.08331298828125,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722536794.25003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getHornCacheAsync_3",
+            "tid": 5,
+            "dur": 392.54168701171875,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722537550.37503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_getHornCacheAsync_4",
+            "tid": 5,
+            "dur": 423.375,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722538313.08337,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_setStorageSync",
+            "tid": 2,
+            "dur": 264.5416564941406,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722538989.37503,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_setStorageSync",
+            "tid": 2,
+            "dur": 190.41665649414062,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722539531.58337,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_setStorageSync",
+            "tid": 2,
+            "dur": 195.70834350585938,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722540138.62506,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_setStorageSync",
+            "tid": 2,
+            "dur": 210.5416259765625,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722545749.12503,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_request_9",
+            "tid": 5,
+            "dur": 40412.16665649414,
+            "args": {
+                "url": "catfront.dianping.com/api/metric"
+            }
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.MSIManagerQueue",
+            "ts": 179722548231.75003,
+            "sid": "F9425AB9-1903-46BE-9537-EFE86B1DD7B3_003f9bc374244937",
+            "ph": "X",
+            "name": "MSI_asyncInvoke_lxlog_6",
+            "tid": 5,
+            "dur": 1094.6666870117188,
+            "args": {}
+        },
+        {
+            "pid": "1",
+            "tname": "com.meituan.msc.jsc",
+            "ts": 179722888934.25006,
+            "sid": "",
+            "ph": "X",
+            "name": "MSI_syncInvoke_getSystemInfoSync",
+            "tid": 2,
+            "dur": 34929.04165649414,
+            "args": {}
+        },
+        {
+            "s": "p",
+            "tid": 7,
+            "tname": "com.meituan.msc.MetricsModuleQueue",
+            "ts": 179723001705.37503,
+            "sid": "",
+            "ph": "i",
+            "args": {},
+            "name": "MSC Perf Log End",
+            "pid": "1"
+        },
+        {
+            "name": "thread_name",
+            "ph": "M",
+            "pid": "1",
+            "tid": 1,
+            "args": {
+                "name": "main"
+            }
+        },
+        {
+            "name": "thread_name",
+            "ph": "M",
+            "pid": "1",
+            "tid": 7,
+            "args": {
+                "name": "com.meituan.msc.MetricsModuleQueue"
+            }
+        },
+        {
+            "name": "thread_name",
+            "ph": "M",
+            "pid": null,
+            "tid": 1,
+            "args": {
+                "name": null
+            }
+        },
+        {
+            "name": "thread_name",
+            "ph": "M",
+            "pid": "1",
+            "tid": 4,
+            "args": {
+                "name": "MSCLaunch_child_0"
+            }
+        },
+        {
+            "name": "thread_name",
+            "ph": "M",
+            "pid": "1",
+            "tid": 2,
+            "args": {
+                "name": "com.meituan.msc.jsc"
+            }
+        },
+        {
+            "name": "thread_name",
+            "ph": "M",
+            "pid": "1",
+            "tid": 5,
+            "args": {
+                "name": "com.meituan.msc.MSIManagerQueue"
+            }
+        },
+        {
+            "name": "thread_name",
+            "ph": "M",
+            "pid": "1",
+            "tid": 3,
+            "args": {
+                "name": "com.meituan.msc.ui.ShadowQueue"
+            }
+        },
+        {
+            "name": "thread_sort_index",
+            "ph": "M",
+            "pid": "1",
+            "tid": 1,
+            "args": {
+                "sort_index": -1
+            }
+        }
+    ]
+}

@@ -1,0 +1,1338 @@
+{
+    "version": 2,
+    "task_datas": [
+        {
+            "case_datas": [
+                {
+                    "case_name": "test_cold_start",
+                    "run_time": "20250729 17:51:55",
+                    "test_type": "StartUpTest",
+                    "case_doc": "\u51b7\u542f\u52a8\n",
+                    "success": true,
+                    "is_app_crash": false,
+                    "app_crash_infos": [],
+                    "failures": "",
+                    "errors": "",
+                    "js_error_count": 0,
+                    "js_error_path": "",
+                    "start_timestamp": 1753782715.1382651,
+                    "is_failure": false,
+                    "is_error": false,
+                    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+                    "package": "MSCTest",
+                    "failed_line_num": -1,
+                    "device": {},
+                    "log_filename": "run.log",
+                    "error_type": "",
+                    "error_value": "",
+                    "error_stages": [],
+                    "screen_info": [
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown.png",
+                            "ts": 1753782747,
+                            "datetime": "2025-07-29 17:52:27"
+                        },
+                        {
+                            "name": "finish",
+                            "url": "",
+                            "path": "images/finish.png",
+                            "ts": 1753782750,
+                            "datetime": "2025-07-29 17:52:30"
+                        },
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown_175230627413.png",
+                            "ts": 1753782751,
+                            "datetime": "2025-07-29 17:52:31"
+                        }
+                    ],
+                    "check_list": [],
+                    "assert_list": [],
+                    "stop_timestamp": 1753782751.090878,
+                    "source": {
+                        "code": [
+                            "    def test_cold_start(self):\n",
+                            "        \"\"\"\n",
+                            "        \u51b7\u542f\u52a8\n",
+                            "        \"\"\"\n",
+                            "        url = self.CONFIG.project_path\n",
+                            "        if re.search(r\"istabwidget=true\", url, re.IGNORECASE):\n",
+                            "            self.test_tab_widget_cold_start()\n",
+                            "        else:\n",
+                            "            if self.platform == 'iOS':\n",
+                            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+                            "                url = self.ios_case_base_url() + \"&operationList=clearSD,loadMeta,loadBase,startTest,modifyVolume\"\n",
+                            "                logger.info(f\"cold start url: {url}\")\n",
+                            "                self.env_config(url, self.get_ios_fetch_success_logs(app_id))\n",
+                            "            else:\n",
+                            "                config_url = self.processMockRequestUrl(None)\n",
+                            "                if config_url is not None:\n",
+                            "                    end_log = self.get_mock_request_logs()\n",
+                            "                    self.openUrlAndWaitLog(config_url, end_log)\n",
+                            "                self.set_should_not_appear_logs(['preload engine end:', 'preloadBiz engine end:', 'reuse preload runtime:'])\n",
+                            "            time.sleep(25)\n",
+                            "            self.openTestTargetPage(self.handleReloadQuery(self.getTargetPageUrl()), self.FP_FSP_END_LOG)\n"
+                        ],
+                        "start": 1198
+                    },
+                    "filename": "result.json",
+                    "relative": "20250729175133/test_cold_start/20250729175155137519",
+                    "result_file": "/Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250729175133/test_cold_start/20250729175155137519/result.json",
+                    "costs": "35.953\u79d2"
+                }
+            ],
+            "summary": {
+                "case_num": 1,
+                "success": 1,
+                "failed": 0,
+                "error": 0,
+                "costs": "35.953\u79d2",
+                "start_time": "2025/07/29 17:51:55",
+                "end_time": "2025/07/29 17:52:31",
+                "detail": [
+                    {
+                        "name": "MSCTest",
+                        "case_num": 1,
+                        "success": 1,
+                        "failed": 0,
+                        "error": 0,
+                        "start_time": "2025/07/29 17:51:55",
+                        "end_time": "2025/07/29 17:52:31",
+                        "costs": "35.953\u79d2"
+                    }
+                ]
+            },
+            "unfinished_case_datas": {}
+        },
+        {
+            "case_datas": [
+                {
+                    "case_name": "test_cold_start",
+                    "run_time": "20250729 17:50:31",
+                    "test_type": "StartUpTest",
+                    "case_doc": "\u51b7\u542f\u52a8\n",
+                    "success": true,
+                    "is_app_crash": false,
+                    "app_crash_infos": [],
+                    "failures": "",
+                    "errors": "",
+                    "js_error_count": 0,
+                    "js_error_path": "",
+                    "start_timestamp": 1753782631.3161159,
+                    "is_failure": false,
+                    "is_error": false,
+                    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+                    "package": "MSCTest",
+                    "failed_line_num": -1,
+                    "device": {},
+                    "log_filename": "run.log",
+                    "error_type": "",
+                    "error_value": "",
+                    "error_stages": [],
+                    "screen_info": [
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown.png",
+                            "ts": 1753782664,
+                            "datetime": "2025-07-29 17:51:04"
+                        },
+                        {
+                            "name": "finish",
+                            "url": "",
+                            "path": "images/finish.png",
+                            "ts": 1753782666,
+                            "datetime": "2025-07-29 17:51:06"
+                        },
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown_175107130037.png",
+                            "ts": 1753782667,
+                            "datetime": "2025-07-29 17:51:07"
+                        }
+                    ],
+                    "check_list": [],
+                    "assert_list": [],
+                    "stop_timestamp": 1753782667.6408541,
+                    "source": {
+                        "code": [
+                            "    def test_cold_start(self):\n",
+                            "        \"\"\"\n",
+                            "        \u51b7\u542f\u52a8\n",
+                            "        \"\"\"\n",
+                            "        url = self.CONFIG.project_path\n",
+                            "        if re.search(r\"istabwidget=true\", url, re.IGNORECASE):\n",
+                            "            self.test_tab_widget_cold_start()\n",
+                            "        else:\n",
+                            "            if self.platform == 'iOS':\n",
+                            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+                            "                url = self.ios_case_base_url() + \"&operationList=clearSD,loadMeta,loadBase,startTest,modifyVolume\"\n",
+                            "                logger.info(f\"cold start url: {url}\")\n",
+                            "                self.env_config(url, self.get_ios_fetch_success_logs(app_id))\n",
+                            "            else:\n",
+                            "                config_url = self.processMockRequestUrl(None)\n",
+                            "                if config_url is not None:\n",
+                            "                    end_log = self.get_mock_request_logs()\n",
+                            "                    self.openUrlAndWaitLog(config_url, end_log)\n",
+                            "                self.set_should_not_appear_logs(['preload engine end:', 'preloadBiz engine end:', 'reuse preload runtime:'])\n",
+                            "            time.sleep(25)\n",
+                            "            self.openTestTargetPage(self.handleReloadQuery(self.getTargetPageUrl()), self.FP_FSP_END_LOG)\n"
+                        ],
+                        "start": 1198
+                    },
+                    "filename": "result.json",
+                    "relative": "20250729175009/test_cold_start/20250729175031315500",
+                    "result_file": "/Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250729175009/test_cold_start/20250729175031315500/result.json",
+                    "costs": "36.325\u79d2"
+                }
+            ],
+            "summary": {
+                "case_num": 1,
+                "success": 1,
+                "failed": 0,
+                "error": 0,
+                "costs": "36.325\u79d2",
+                "start_time": "2025/07/29 17:50:31",
+                "end_time": "2025/07/29 17:51:07",
+                "detail": [
+                    {
+                        "name": "MSCTest",
+                        "case_num": 1,
+                        "success": 1,
+                        "failed": 0,
+                        "error": 0,
+                        "start_time": "2025/07/29 17:50:31",
+                        "end_time": "2025/07/29 17:51:07",
+                        "costs": "36.325\u79d2"
+                    }
+                ]
+            },
+            "unfinished_case_datas": {}
+        },
+        {
+            "case_datas": [
+                {
+                    "case_name": "test_cold_start",
+                    "run_time": "20250729 17:49:16",
+                    "test_type": "StartUpTest",
+                    "case_doc": "\u51b7\u542f\u52a8\n",
+                    "success": true,
+                    "is_app_crash": false,
+                    "app_crash_infos": [],
+                    "failures": "",
+                    "errors": "",
+                    "js_error_count": 0,
+                    "js_error_path": "",
+                    "start_timestamp": 1753782556.7352672,
+                    "is_failure": false,
+                    "is_error": false,
+                    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+                    "package": "MSCTest",
+                    "failed_line_num": -1,
+                    "device": {},
+                    "log_filename": "run.log",
+                    "error_type": "",
+                    "error_value": "",
+                    "error_stages": [],
+                    "screen_info": [
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown.png",
+                            "ts": 1753782589,
+                            "datetime": "2025-07-29 17:49:49"
+                        },
+                        {
+                            "name": "finish",
+                            "url": "",
+                            "path": "images/finish.png",
+                            "ts": 1753782591,
+                            "datetime": "2025-07-29 17:49:51"
+                        },
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown_174952030330.png",
+                            "ts": 1753782592,
+                            "datetime": "2025-07-29 17:49:52"
+                        }
+                    ],
+                    "check_list": [],
+                    "assert_list": [],
+                    "stop_timestamp": 1753782592.426848,
+                    "source": {
+                        "code": [
+                            "    def test_cold_start(self):\n",
+                            "        \"\"\"\n",
+                            "        \u51b7\u542f\u52a8\n",
+                            "        \"\"\"\n",
+                            "        url = self.CONFIG.project_path\n",
+                            "        if re.search(r\"istabwidget=true\", url, re.IGNORECASE):\n",
+                            "            self.test_tab_widget_cold_start()\n",
+                            "        else:\n",
+                            "            if self.platform == 'iOS':\n",
+                            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+                            "                url = self.ios_case_base_url() + \"&operationList=clearSD,loadMeta,loadBase,startTest,modifyVolume\"\n",
+                            "                logger.info(f\"cold start url: {url}\")\n",
+                            "                self.env_config(url, self.get_ios_fetch_success_logs(app_id))\n",
+                            "            else:\n",
+                            "                config_url = self.processMockRequestUrl(None)\n",
+                            "                if config_url is not None:\n",
+                            "                    end_log = self.get_mock_request_logs()\n",
+                            "                    self.openUrlAndWaitLog(config_url, end_log)\n",
+                            "                self.set_should_not_appear_logs(['preload engine end:', 'preloadBiz engine end:', 'reuse preload runtime:'])\n",
+                            "            time.sleep(25)\n",
+                            "            self.openTestTargetPage(self.handleReloadQuery(self.getTargetPageUrl()), self.FP_FSP_END_LOG)\n"
+                        ],
+                        "start": 1198
+                    },
+                    "filename": "result.json",
+                    "relative": "20250729174855/test_cold_start/20250729174916734701",
+                    "result_file": "/Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250729174855/test_cold_start/20250729174916734701/result.json",
+                    "costs": "35.692\u79d2"
+                }
+            ],
+            "summary": {
+                "case_num": 1,
+                "success": 1,
+                "failed": 0,
+                "error": 0,
+                "costs": "35.692\u79d2",
+                "start_time": "2025/07/29 17:49:16",
+                "end_time": "2025/07/29 17:49:52",
+                "detail": [
+                    {
+                        "name": "MSCTest",
+                        "case_num": 1,
+                        "success": 1,
+                        "failed": 0,
+                        "error": 0,
+                        "start_time": "2025/07/29 17:49:16",
+                        "end_time": "2025/07/29 17:49:52",
+                        "costs": "35.692\u79d2"
+                    }
+                ]
+            },
+            "unfinished_case_datas": {}
+        },
+        {
+            "case_datas": [
+                {
+                    "case_name": "test_cold_start",
+                    "run_time": "20250729 17:48:03",
+                    "test_type": "StartUpTest",
+                    "case_doc": "\u51b7\u542f\u52a8\n",
+                    "success": true,
+                    "is_app_crash": false,
+                    "app_crash_infos": [],
+                    "failures": "",
+                    "errors": "",
+                    "js_error_count": 0,
+                    "js_error_path": "",
+                    "start_timestamp": 1753782483.5283551,
+                    "is_failure": false,
+                    "is_error": false,
+                    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+                    "package": "MSCTest",
+                    "failed_line_num": -1,
+                    "device": {},
+                    "log_filename": "run.log",
+                    "error_type": "",
+                    "error_value": "",
+                    "error_stages": [],
+                    "screen_info": [
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown.png",
+                            "ts": 1753782516,
+                            "datetime": "2025-07-29 17:48:36"
+                        },
+                        {
+                            "name": "finish",
+                            "url": "",
+                            "path": "images/finish.png",
+                            "ts": 1753782518,
+                            "datetime": "2025-07-29 17:48:38"
+                        },
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown_174838954674.png",
+                            "ts": 1753782519,
+                            "datetime": "2025-07-29 17:48:39"
+                        }
+                    ],
+                    "check_list": [],
+                    "assert_list": [],
+                    "stop_timestamp": 1753782519.423813,
+                    "source": {
+                        "code": [
+                            "    def test_cold_start(self):\n",
+                            "        \"\"\"\n",
+                            "        \u51b7\u542f\u52a8\n",
+                            "        \"\"\"\n",
+                            "        url = self.CONFIG.project_path\n",
+                            "        if re.search(r\"istabwidget=true\", url, re.IGNORECASE):\n",
+                            "            self.test_tab_widget_cold_start()\n",
+                            "        else:\n",
+                            "            if self.platform == 'iOS':\n",
+                            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+                            "                url = self.ios_case_base_url() + \"&operationList=clearSD,loadMeta,loadBase,startTest,modifyVolume\"\n",
+                            "                logger.info(f\"cold start url: {url}\")\n",
+                            "                self.env_config(url, self.get_ios_fetch_success_logs(app_id))\n",
+                            "            else:\n",
+                            "                config_url = self.processMockRequestUrl(None)\n",
+                            "                if config_url is not None:\n",
+                            "                    end_log = self.get_mock_request_logs()\n",
+                            "                    self.openUrlAndWaitLog(config_url, end_log)\n",
+                            "                self.set_should_not_appear_logs(['preload engine end:', 'preloadBiz engine end:', 'reuse preload runtime:'])\n",
+                            "            time.sleep(25)\n",
+                            "            self.openTestTargetPage(self.handleReloadQuery(self.getTargetPageUrl()), self.FP_FSP_END_LOG)\n"
+                        ],
+                        "start": 1198
+                    },
+                    "filename": "result.json",
+                    "relative": "20250729174741/test_cold_start/20250729174803527739",
+                    "result_file": "/Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250729174741/test_cold_start/20250729174803527739/result.json",
+                    "costs": "35.895\u79d2"
+                }
+            ],
+            "summary": {
+                "case_num": 1,
+                "success": 1,
+                "failed": 0,
+                "error": 0,
+                "costs": "35.895\u79d2",
+                "start_time": "2025/07/29 17:48:03",
+                "end_time": "2025/07/29 17:48:39",
+                "detail": [
+                    {
+                        "name": "MSCTest",
+                        "case_num": 1,
+                        "success": 1,
+                        "failed": 0,
+                        "error": 0,
+                        "start_time": "2025/07/29 17:48:03",
+                        "end_time": "2025/07/29 17:48:39",
+                        "costs": "35.895\u79d2"
+                    }
+                ]
+            },
+            "unfinished_case_datas": {}
+        },
+        {
+            "case_datas": [
+                {
+                    "case_name": "test_cold_start",
+                    "run_time": "20250729 17:46:49",
+                    "test_type": "StartUpTest",
+                    "case_doc": "\u51b7\u542f\u52a8\n",
+                    "success": true,
+                    "is_app_crash": false,
+                    "app_crash_infos": [],
+                    "failures": "",
+                    "errors": "",
+                    "js_error_count": 0,
+                    "js_error_path": "",
+                    "start_timestamp": 1753782409.2465239,
+                    "is_failure": false,
+                    "is_error": false,
+                    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+                    "package": "MSCTest",
+                    "failed_line_num": -1,
+                    "device": {},
+                    "log_filename": "run.log",
+                    "error_type": "",
+                    "error_value": "",
+                    "error_stages": [],
+                    "screen_info": [
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown.png",
+                            "ts": 1753782441,
+                            "datetime": "2025-07-29 17:47:21"
+                        },
+                        {
+                            "name": "finish",
+                            "url": "",
+                            "path": "images/finish.png",
+                            "ts": 1753782444,
+                            "datetime": "2025-07-29 17:47:24"
+                        },
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown_174724753057.png",
+                            "ts": 1753782445,
+                            "datetime": "2025-07-29 17:47:25"
+                        }
+                    ],
+                    "check_list": [],
+                    "assert_list": [],
+                    "stop_timestamp": 1753782445.2237718,
+                    "source": {
+                        "code": [
+                            "    def test_cold_start(self):\n",
+                            "        \"\"\"\n",
+                            "        \u51b7\u542f\u52a8\n",
+                            "        \"\"\"\n",
+                            "        url = self.CONFIG.project_path\n",
+                            "        if re.search(r\"istabwidget=true\", url, re.IGNORECASE):\n",
+                            "            self.test_tab_widget_cold_start()\n",
+                            "        else:\n",
+                            "            if self.platform == 'iOS':\n",
+                            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+                            "                url = self.ios_case_base_url() + \"&operationList=clearSD,loadMeta,loadBase,startTest,modifyVolume\"\n",
+                            "                logger.info(f\"cold start url: {url}\")\n",
+                            "                self.env_config(url, self.get_ios_fetch_success_logs(app_id))\n",
+                            "            else:\n",
+                            "                config_url = self.processMockRequestUrl(None)\n",
+                            "                if config_url is not None:\n",
+                            "                    end_log = self.get_mock_request_logs()\n",
+                            "                    self.openUrlAndWaitLog(config_url, end_log)\n",
+                            "                self.set_should_not_appear_logs(['preload engine end:', 'preloadBiz engine end:', 'reuse preload runtime:'])\n",
+                            "            time.sleep(25)\n",
+                            "            self.openTestTargetPage(self.handleReloadQuery(self.getTargetPageUrl()), self.FP_FSP_END_LOG)\n"
+                        ],
+                        "start": 1198
+                    },
+                    "filename": "result.json",
+                    "relative": "20250729174627/test_cold_start/20250729174649245975",
+                    "result_file": "/Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250729174627/test_cold_start/20250729174649245975/result.json",
+                    "costs": "35.977\u79d2"
+                }
+            ],
+            "summary": {
+                "case_num": 1,
+                "success": 1,
+                "failed": 0,
+                "error": 0,
+                "costs": "35.977\u79d2",
+                "start_time": "2025/07/29 17:46:49",
+                "end_time": "2025/07/29 17:47:25",
+                "detail": [
+                    {
+                        "name": "MSCTest",
+                        "case_num": 1,
+                        "success": 1,
+                        "failed": 0,
+                        "error": 0,
+                        "start_time": "2025/07/29 17:46:49",
+                        "end_time": "2025/07/29 17:47:25",
+                        "costs": "35.977\u79d2"
+                    }
+                ]
+            },
+            "unfinished_case_datas": {}
+        },
+        {
+            "case_datas": [
+                {
+                    "case_name": "test_cold_start",
+                    "run_time": "20250729 17:45:34",
+                    "test_type": "StartUpTest",
+                    "case_doc": "\u51b7\u542f\u52a8\n",
+                    "success": true,
+                    "is_app_crash": false,
+                    "app_crash_infos": [],
+                    "failures": "",
+                    "errors": "",
+                    "js_error_count": 0,
+                    "js_error_path": "",
+                    "start_timestamp": 1753782334.766337,
+                    "is_failure": false,
+                    "is_error": false,
+                    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+                    "package": "MSCTest",
+                    "failed_line_num": -1,
+                    "device": {},
+                    "log_filename": "run.log",
+                    "error_type": "",
+                    "error_value": "",
+                    "error_stages": [],
+                    "screen_info": [
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown.png",
+                            "ts": 1753782367,
+                            "datetime": "2025-07-29 17:46:07"
+                        },
+                        {
+                            "name": "finish",
+                            "url": "",
+                            "path": "images/finish.png",
+                            "ts": 1753782370,
+                            "datetime": "2025-07-29 17:46:10"
+                        },
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown_174610420221.png",
+                            "ts": 1753782370,
+                            "datetime": "2025-07-29 17:46:10"
+                        }
+                    ],
+                    "check_list": [],
+                    "assert_list": [],
+                    "stop_timestamp": 1753782370.893922,
+                    "source": {
+                        "code": [
+                            "    def test_cold_start(self):\n",
+                            "        \"\"\"\n",
+                            "        \u51b7\u542f\u52a8\n",
+                            "        \"\"\"\n",
+                            "        url = self.CONFIG.project_path\n",
+                            "        if re.search(r\"istabwidget=true\", url, re.IGNORECASE):\n",
+                            "            self.test_tab_widget_cold_start()\n",
+                            "        else:\n",
+                            "            if self.platform == 'iOS':\n",
+                            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+                            "                url = self.ios_case_base_url() + \"&operationList=clearSD,loadMeta,loadBase,startTest,modifyVolume\"\n",
+                            "                logger.info(f\"cold start url: {url}\")\n",
+                            "                self.env_config(url, self.get_ios_fetch_success_logs(app_id))\n",
+                            "            else:\n",
+                            "                config_url = self.processMockRequestUrl(None)\n",
+                            "                if config_url is not None:\n",
+                            "                    end_log = self.get_mock_request_logs()\n",
+                            "                    self.openUrlAndWaitLog(config_url, end_log)\n",
+                            "                self.set_should_not_appear_logs(['preload engine end:', 'preloadBiz engine end:', 'reuse preload runtime:'])\n",
+                            "            time.sleep(25)\n",
+                            "            self.openTestTargetPage(self.handleReloadQuery(self.getTargetPageUrl()), self.FP_FSP_END_LOG)\n"
+                        ],
+                        "start": 1198
+                    },
+                    "filename": "result.json",
+                    "relative": "20250729174513/test_cold_start/20250729174534765563",
+                    "result_file": "/Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250729174513/test_cold_start/20250729174534765563/result.json",
+                    "costs": "36.128\u79d2"
+                }
+            ],
+            "summary": {
+                "case_num": 1,
+                "success": 1,
+                "failed": 0,
+                "error": 0,
+                "costs": "36.128\u79d2",
+                "start_time": "2025/07/29 17:45:34",
+                "end_time": "2025/07/29 17:46:10",
+                "detail": [
+                    {
+                        "name": "MSCTest",
+                        "case_num": 1,
+                        "success": 1,
+                        "failed": 0,
+                        "error": 0,
+                        "start_time": "2025/07/29 17:45:34",
+                        "end_time": "2025/07/29 17:46:10",
+                        "costs": "36.128\u79d2"
+                    }
+                ]
+            },
+            "unfinished_case_datas": {}
+        },
+        {
+            "case_datas": [
+                {
+                    "case_name": "test_cold_start",
+                    "run_time": "20250729 17:44:21",
+                    "test_type": "StartUpTest",
+                    "case_doc": "\u51b7\u542f\u52a8\n",
+                    "success": true,
+                    "is_app_crash": false,
+                    "app_crash_infos": [],
+                    "failures": "",
+                    "errors": "",
+                    "js_error_count": 0,
+                    "js_error_path": "",
+                    "start_timestamp": 1753782261.251771,
+                    "is_failure": false,
+                    "is_error": false,
+                    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+                    "package": "MSCTest",
+                    "failed_line_num": -1,
+                    "device": {},
+                    "log_filename": "run.log",
+                    "error_type": "",
+                    "error_value": "",
+                    "error_stages": [],
+                    "screen_info": [
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown.png",
+                            "ts": 1753782293,
+                            "datetime": "2025-07-29 17:44:53"
+                        },
+                        {
+                            "name": "finish",
+                            "url": "",
+                            "path": "images/finish.png",
+                            "ts": 1753782295,
+                            "datetime": "2025-07-29 17:44:55"
+                        },
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown_174455866054.png",
+                            "ts": 1753782296,
+                            "datetime": "2025-07-29 17:44:56"
+                        }
+                    ],
+                    "check_list": [],
+                    "assert_list": [],
+                    "stop_timestamp": 1753782296.305548,
+                    "source": {
+                        "code": [
+                            "    def test_cold_start(self):\n",
+                            "        \"\"\"\n",
+                            "        \u51b7\u542f\u52a8\n",
+                            "        \"\"\"\n",
+                            "        url = self.CONFIG.project_path\n",
+                            "        if re.search(r\"istabwidget=true\", url, re.IGNORECASE):\n",
+                            "            self.test_tab_widget_cold_start()\n",
+                            "        else:\n",
+                            "            if self.platform == 'iOS':\n",
+                            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+                            "                url = self.ios_case_base_url() + \"&operationList=clearSD,loadMeta,loadBase,startTest,modifyVolume\"\n",
+                            "                logger.info(f\"cold start url: {url}\")\n",
+                            "                self.env_config(url, self.get_ios_fetch_success_logs(app_id))\n",
+                            "            else:\n",
+                            "                config_url = self.processMockRequestUrl(None)\n",
+                            "                if config_url is not None:\n",
+                            "                    end_log = self.get_mock_request_logs()\n",
+                            "                    self.openUrlAndWaitLog(config_url, end_log)\n",
+                            "                self.set_should_not_appear_logs(['preload engine end:', 'preloadBiz engine end:', 'reuse preload runtime:'])\n",
+                            "            time.sleep(25)\n",
+                            "            self.openTestTargetPage(self.handleReloadQuery(self.getTargetPageUrl()), self.FP_FSP_END_LOG)\n"
+                        ],
+                        "start": 1198
+                    },
+                    "filename": "result.json",
+                    "relative": "20250729174359/test_cold_start/20250729174421251124",
+                    "result_file": "/Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250729174359/test_cold_start/20250729174421251124/result.json",
+                    "costs": "35.054\u79d2"
+                }
+            ],
+            "summary": {
+                "case_num": 1,
+                "success": 1,
+                "failed": 0,
+                "error": 0,
+                "costs": "35.054\u79d2",
+                "start_time": "2025/07/29 17:44:21",
+                "end_time": "2025/07/29 17:44:56",
+                "detail": [
+                    {
+                        "name": "MSCTest",
+                        "case_num": 1,
+                        "success": 1,
+                        "failed": 0,
+                        "error": 0,
+                        "start_time": "2025/07/29 17:44:21",
+                        "end_time": "2025/07/29 17:44:56",
+                        "costs": "35.054\u79d2"
+                    }
+                ]
+            },
+            "unfinished_case_datas": {}
+        },
+        {
+            "case_datas": [
+                {
+                    "case_name": "test_cold_start",
+                    "run_time": "20250729 17:43:07",
+                    "test_type": "StartUpTest",
+                    "case_doc": "\u51b7\u542f\u52a8\n",
+                    "success": true,
+                    "is_app_crash": false,
+                    "app_crash_infos": [],
+                    "failures": "",
+                    "errors": "",
+                    "js_error_count": 0,
+                    "js_error_path": "",
+                    "start_timestamp": 1753782187.373727,
+                    "is_failure": false,
+                    "is_error": false,
+                    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+                    "package": "MSCTest",
+                    "failed_line_num": -1,
+                    "device": {},
+                    "log_filename": "run.log",
+                    "error_type": "",
+                    "error_value": "",
+                    "error_stages": [],
+                    "screen_info": [
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown.png",
+                            "ts": 1753782219,
+                            "datetime": "2025-07-29 17:43:39"
+                        },
+                        {
+                            "name": "finish",
+                            "url": "",
+                            "path": "images/finish.png",
+                            "ts": 1753782222,
+                            "datetime": "2025-07-29 17:43:42"
+                        },
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown_174342674820.png",
+                            "ts": 1753782223,
+                            "datetime": "2025-07-29 17:43:43"
+                        }
+                    ],
+                    "check_list": [],
+                    "assert_list": [],
+                    "stop_timestamp": 1753782223.03846,
+                    "source": {
+                        "code": [
+                            "    def test_cold_start(self):\n",
+                            "        \"\"\"\n",
+                            "        \u51b7\u542f\u52a8\n",
+                            "        \"\"\"\n",
+                            "        url = self.CONFIG.project_path\n",
+                            "        if re.search(r\"istabwidget=true\", url, re.IGNORECASE):\n",
+                            "            self.test_tab_widget_cold_start()\n",
+                            "        else:\n",
+                            "            if self.platform == 'iOS':\n",
+                            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+                            "                url = self.ios_case_base_url() + \"&operationList=clearSD,loadMeta,loadBase,startTest,modifyVolume\"\n",
+                            "                logger.info(f\"cold start url: {url}\")\n",
+                            "                self.env_config(url, self.get_ios_fetch_success_logs(app_id))\n",
+                            "            else:\n",
+                            "                config_url = self.processMockRequestUrl(None)\n",
+                            "                if config_url is not None:\n",
+                            "                    end_log = self.get_mock_request_logs()\n",
+                            "                    self.openUrlAndWaitLog(config_url, end_log)\n",
+                            "                self.set_should_not_appear_logs(['preload engine end:', 'preloadBiz engine end:', 'reuse preload runtime:'])\n",
+                            "            time.sleep(25)\n",
+                            "            self.openTestTargetPage(self.handleReloadQuery(self.getTargetPageUrl()), self.FP_FSP_END_LOG)\n"
+                        ],
+                        "start": 1198
+                    },
+                    "filename": "result.json",
+                    "relative": "20250729174246/test_cold_start/20250729174307372888",
+                    "result_file": "/Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250729174246/test_cold_start/20250729174307372888/result.json",
+                    "costs": "35.665\u79d2"
+                }
+            ],
+            "summary": {
+                "case_num": 1,
+                "success": 1,
+                "failed": 0,
+                "error": 0,
+                "costs": "35.665\u79d2",
+                "start_time": "2025/07/29 17:43:07",
+                "end_time": "2025/07/29 17:43:43",
+                "detail": [
+                    {
+                        "name": "MSCTest",
+                        "case_num": 1,
+                        "success": 1,
+                        "failed": 0,
+                        "error": 0,
+                        "start_time": "2025/07/29 17:43:07",
+                        "end_time": "2025/07/29 17:43:43",
+                        "costs": "35.665\u79d2"
+                    }
+                ]
+            },
+            "unfinished_case_datas": {}
+        },
+        {
+            "case_datas": [
+                {
+                    "case_name": "test_cold_start",
+                    "run_time": "20250729 17:41:53",
+                    "test_type": "StartUpTest",
+                    "case_doc": "\u51b7\u542f\u52a8\n",
+                    "success": true,
+                    "is_app_crash": false,
+                    "app_crash_infos": [],
+                    "failures": "",
+                    "errors": "",
+                    "js_error_count": 0,
+                    "js_error_path": "",
+                    "start_timestamp": 1753782113.437684,
+                    "is_failure": false,
+                    "is_error": false,
+                    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+                    "package": "MSCTest",
+                    "failed_line_num": -1,
+                    "device": {},
+                    "log_filename": "run.log",
+                    "error_type": "",
+                    "error_value": "",
+                    "error_stages": [],
+                    "screen_info": [
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown.png",
+                            "ts": 1753782145,
+                            "datetime": "2025-07-29 17:42:25"
+                        },
+                        {
+                            "name": "finish",
+                            "url": "",
+                            "path": "images/finish.png",
+                            "ts": 1753782148,
+                            "datetime": "2025-07-29 17:42:28"
+                        },
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown_174228687927.png",
+                            "ts": 1753782149,
+                            "datetime": "2025-07-29 17:42:29"
+                        }
+                    ],
+                    "check_list": [],
+                    "assert_list": [],
+                    "stop_timestamp": 1753782149.021003,
+                    "source": {
+                        "code": [
+                            "    def test_cold_start(self):\n",
+                            "        \"\"\"\n",
+                            "        \u51b7\u542f\u52a8\n",
+                            "        \"\"\"\n",
+                            "        url = self.CONFIG.project_path\n",
+                            "        if re.search(r\"istabwidget=true\", url, re.IGNORECASE):\n",
+                            "            self.test_tab_widget_cold_start()\n",
+                            "        else:\n",
+                            "            if self.platform == 'iOS':\n",
+                            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+                            "                url = self.ios_case_base_url() + \"&operationList=clearSD,loadMeta,loadBase,startTest,modifyVolume\"\n",
+                            "                logger.info(f\"cold start url: {url}\")\n",
+                            "                self.env_config(url, self.get_ios_fetch_success_logs(app_id))\n",
+                            "            else:\n",
+                            "                config_url = self.processMockRequestUrl(None)\n",
+                            "                if config_url is not None:\n",
+                            "                    end_log = self.get_mock_request_logs()\n",
+                            "                    self.openUrlAndWaitLog(config_url, end_log)\n",
+                            "                self.set_should_not_appear_logs(['preload engine end:', 'preloadBiz engine end:', 'reuse preload runtime:'])\n",
+                            "            time.sleep(25)\n",
+                            "            self.openTestTargetPage(self.handleReloadQuery(self.getTargetPageUrl()), self.FP_FSP_END_LOG)\n"
+                        ],
+                        "start": 1198
+                    },
+                    "filename": "result.json",
+                    "relative": "20250729174132/test_cold_start/20250729174153436977",
+                    "result_file": "/Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250729174132/test_cold_start/20250729174153436977/result.json",
+                    "costs": "35.583\u79d2"
+                }
+            ],
+            "summary": {
+                "case_num": 1,
+                "success": 1,
+                "failed": 0,
+                "error": 0,
+                "costs": "35.583\u79d2",
+                "start_time": "2025/07/29 17:41:53",
+                "end_time": "2025/07/29 17:42:29",
+                "detail": [
+                    {
+                        "name": "MSCTest",
+                        "case_num": 1,
+                        "success": 1,
+                        "failed": 0,
+                        "error": 0,
+                        "start_time": "2025/07/29 17:41:53",
+                        "end_time": "2025/07/29 17:42:29",
+                        "costs": "35.583\u79d2"
+                    }
+                ]
+            },
+            "unfinished_case_datas": {}
+        },
+        {
+            "case_datas": [
+                {
+                    "case_name": "test_cold_start",
+                    "run_time": "20250729 17:40:41",
+                    "test_type": "StartUpTest",
+                    "case_doc": "\u51b7\u542f\u52a8\n",
+                    "success": true,
+                    "is_app_crash": false,
+                    "app_crash_infos": [],
+                    "failures": "",
+                    "errors": "",
+                    "js_error_count": 0,
+                    "js_error_path": "",
+                    "start_timestamp": 1753782041.090742,
+                    "is_failure": false,
+                    "is_error": false,
+                    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+                    "package": "MSCTest",
+                    "failed_line_num": -1,
+                    "device": {},
+                    "log_filename": "run.log",
+                    "error_type": "",
+                    "error_value": "",
+                    "error_stages": [],
+                    "screen_info": [
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown.png",
+                            "ts": 1753782073,
+                            "datetime": "2025-07-29 17:41:13"
+                        },
+                        {
+                            "name": "finish",
+                            "url": "",
+                            "path": "images/finish.png",
+                            "ts": 1753782075,
+                            "datetime": "2025-07-29 17:41:15"
+                        },
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown_174115218492.png",
+                            "ts": 1753782075,
+                            "datetime": "2025-07-29 17:41:15"
+                        }
+                    ],
+                    "check_list": [],
+                    "assert_list": [],
+                    "stop_timestamp": 1753782075.549352,
+                    "source": {
+                        "code": [
+                            "    def test_cold_start(self):\n",
+                            "        \"\"\"\n",
+                            "        \u51b7\u542f\u52a8\n",
+                            "        \"\"\"\n",
+                            "        url = self.CONFIG.project_path\n",
+                            "        if re.search(r\"istabwidget=true\", url, re.IGNORECASE):\n",
+                            "            self.test_tab_widget_cold_start()\n",
+                            "        else:\n",
+                            "            if self.platform == 'iOS':\n",
+                            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+                            "                url = self.ios_case_base_url() + \"&operationList=clearSD,loadMeta,loadBase,startTest,modifyVolume\"\n",
+                            "                logger.info(f\"cold start url: {url}\")\n",
+                            "                self.env_config(url, self.get_ios_fetch_success_logs(app_id))\n",
+                            "            else:\n",
+                            "                config_url = self.processMockRequestUrl(None)\n",
+                            "                if config_url is not None:\n",
+                            "                    end_log = self.get_mock_request_logs()\n",
+                            "                    self.openUrlAndWaitLog(config_url, end_log)\n",
+                            "                self.set_should_not_appear_logs(['preload engine end:', 'preloadBiz engine end:', 'reuse preload runtime:'])\n",
+                            "            time.sleep(25)\n",
+                            "            self.openTestTargetPage(self.handleReloadQuery(self.getTargetPageUrl()), self.FP_FSP_END_LOG)\n"
+                        ],
+                        "start": 1198
+                    },
+                    "filename": "result.json",
+                    "relative": "20250729174019/test_cold_start/20250729174041090131",
+                    "result_file": "/Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250729174019/test_cold_start/20250729174041090131/result.json",
+                    "costs": "34.459\u79d2"
+                }
+            ],
+            "summary": {
+                "case_num": 1,
+                "success": 1,
+                "failed": 0,
+                "error": 0,
+                "costs": "34.459\u79d2",
+                "start_time": "2025/07/29 17:40:41",
+                "end_time": "2025/07/29 17:41:15",
+                "detail": [
+                    {
+                        "name": "MSCTest",
+                        "case_num": 1,
+                        "success": 1,
+                        "failed": 0,
+                        "error": 0,
+                        "start_time": "2025/07/29 17:40:41",
+                        "end_time": "2025/07/29 17:41:15",
+                        "costs": "34.459\u79d2"
+                    }
+                ]
+            },
+            "unfinished_case_datas": {}
+        },
+        {
+            "case_datas": [
+                {
+                    "case_name": "test_cold_start",
+                    "run_time": "20250729 17:39:27",
+                    "test_type": "StartUpTest",
+                    "case_doc": "\u51b7\u542f\u52a8\n",
+                    "success": true,
+                    "is_app_crash": false,
+                    "app_crash_infos": [],
+                    "failures": "",
+                    "errors": "",
+                    "js_error_count": 0,
+                    "js_error_path": "",
+                    "start_timestamp": 1753781967.433868,
+                    "is_failure": false,
+                    "is_error": false,
+                    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+                    "package": "MSCTest",
+                    "failed_line_num": -1,
+                    "device": {},
+                    "log_filename": "run.log",
+                    "error_type": "",
+                    "error_value": "",
+                    "error_stages": [],
+                    "screen_info": [
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown.png",
+                            "ts": 1753782000,
+                            "datetime": "2025-07-29 17:40:00"
+                        },
+                        {
+                            "name": "finish",
+                            "url": "",
+                            "path": "images/finish.png",
+                            "ts": 1753782002,
+                            "datetime": "2025-07-29 17:40:02"
+                        },
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown_174002476189.png",
+                            "ts": 1753782002,
+                            "datetime": "2025-07-29 17:40:02"
+                        }
+                    ],
+                    "check_list": [],
+                    "assert_list": [],
+                    "stop_timestamp": 1753782002.920615,
+                    "source": {
+                        "code": [
+                            "    def test_cold_start(self):\n",
+                            "        \"\"\"\n",
+                            "        \u51b7\u542f\u52a8\n",
+                            "        \"\"\"\n",
+                            "        url = self.CONFIG.project_path\n",
+                            "        if re.search(r\"istabwidget=true\", url, re.IGNORECASE):\n",
+                            "            self.test_tab_widget_cold_start()\n",
+                            "        else:\n",
+                            "            if self.platform == 'iOS':\n",
+                            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+                            "                url = self.ios_case_base_url() + \"&operationList=clearSD,loadMeta,loadBase,startTest,modifyVolume\"\n",
+                            "                logger.info(f\"cold start url: {url}\")\n",
+                            "                self.env_config(url, self.get_ios_fetch_success_logs(app_id))\n",
+                            "            else:\n",
+                            "                config_url = self.processMockRequestUrl(None)\n",
+                            "                if config_url is not None:\n",
+                            "                    end_log = self.get_mock_request_logs()\n",
+                            "                    self.openUrlAndWaitLog(config_url, end_log)\n",
+                            "                self.set_should_not_appear_logs(['preload engine end:', 'preloadBiz engine end:', 'reuse preload runtime:'])\n",
+                            "            time.sleep(25)\n",
+                            "            self.openTestTargetPage(self.handleReloadQuery(self.getTargetPageUrl()), self.FP_FSP_END_LOG)\n"
+                        ],
+                        "start": 1198
+                    },
+                    "filename": "result.json",
+                    "relative": "20250729173905/test_cold_start/20250729173927433422",
+                    "result_file": "/Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250729173905/test_cold_start/20250729173927433422/result.json",
+                    "costs": "35.487\u79d2"
+                }
+            ],
+            "summary": {
+                "case_num": 1,
+                "success": 1,
+                "failed": 0,
+                "error": 0,
+                "costs": "35.487\u79d2",
+                "start_time": "2025/07/29 17:39:27",
+                "end_time": "2025/07/29 17:40:02",
+                "detail": [
+                    {
+                        "name": "MSCTest",
+                        "case_num": 1,
+                        "success": 1,
+                        "failed": 0,
+                        "error": 0,
+                        "start_time": "2025/07/29 17:39:27",
+                        "end_time": "2025/07/29 17:40:02",
+                        "costs": "35.487\u79d2"
+                    }
+                ]
+            },
+            "unfinished_case_datas": {}
+        },
+        {
+            "case_datas": [
+                {
+                    "case_name": "test_env_config",
+                    "run_time": "20250729 17:38:19",
+                    "test_type": "StartUpTest",
+                    "case_doc": null,
+                    "success": true,
+                    "is_app_crash": false,
+                    "app_crash_infos": [],
+                    "failures": "",
+                    "errors": "",
+                    "js_error_count": 0,
+                    "js_error_path": "",
+                    "start_timestamp": 1753781899.505725,
+                    "is_failure": false,
+                    "is_error": false,
+                    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+                    "package": "MSCTest",
+                    "failed_line_num": -1,
+                    "device": {},
+                    "log_filename": "run.log",
+                    "error_type": "",
+                    "error_value": "",
+                    "error_stages": [],
+                    "screen_info": [
+                        {
+                            "name": "pillow_login_success_2025-07-29_17-38-49",
+                            "url": "",
+                            "path": "images/pillow_login_success_2025-07-29_17-38-49.png",
+                            "ts": 1753781930,
+                            "datetime": "2025-07-29 17:38:50"
+                        },
+                        {
+                            "name": "teardown",
+                            "url": "",
+                            "path": "images/teardown.png",
+                            "ts": 1753781931,
+                            "datetime": "2025-07-29 17:38:51"
+                        }
+                    ],
+                    "check_list": [],
+                    "assert_list": [],
+                    "stop_timestamp": 1753781931.077205,
+                    "source": {
+                        "code": [
+                            "    def test_env_config(self):\n",
+                            "        logger.info('test_env_config begin')\n",
+                            "        self.ENV_CONFIG_FLAG = True\n",
+                            "        if self.platform == 'iOS':\n",
+                            "            self.set_wait_logs([\"launch perf test env config\"])\n",
+                            "            self.begin_listen_log()\n",
+                            "            logger.info(f\"config.pre_launch_url {self.CONFIG.pre_launch_url}\")\n",
+                            "            self.openUrl(self.CONFIG.pre_launch_url)\n",
+                            "            if \"needFFP\" in self.CONFIG.project_path:\n",
+                            "                self.openUrl(self.CONFIG.project_path)\n",
+                            "                time.sleep(10)\n",
+                            "            self.wait_until_log_collect()\n",
+                            "            logger.info(\"test_env_config end\")\n",
+                            "            self.end_listen_log()\n",
+                            "        else:\n",
+                            "            if \"use_mtwebview\" in self.CONFIG and self.CONFIG.use_mtwebview.lower() == 'true':\n",
+                            "                shell_string = f'adb shell am start -n com.sankuai.meituan/com.meituan.mtwebkit.devpanel.MTWebViewDebugActivity --ei testStage 2'\n",
+                            "                os.system(shell_string)\n",
+                            "                # \u7b49\u5f85\u5305\u4e0b\u8f7d\u5b8c\u6210\n",
+                            "                wait_time = 10\n",
+                            "                while wait_time:\n",
+                            "                    path = os.popen(f'adb shell ls /storage/emulated/0/Android/data/com.sankuai.meituan/files/cips/common/mtwebview/assets/performance.json').read().strip()\n",
+                            "                    if 'performance.json' not in path :\n",
+                            "                        time.sleep(10)\n",
+                            "                        wait_time = wait_time - 1\n",
+                            "                    else :\n",
+                            "                        try:\n",
+                            "                            cmd = 'adb shell cat /storage/emulated/0/Android/data/com.sankuai.meituan/files/cips/common/mtwebview/assets/performance.json'\n",
+                            "                            result = subprocess.check_output(cmd, shell=True)\n",
+                            "                            result_dict = json.loads(result)\n",
+                            "                            if result_dict['testMode'] != 2 or result_dict['status'] != 'success' :\n",
+                            "                                logger.info(f\"MTWebView\u68c0\u67e5\u66f4\u65b0\u5931\u8d25, testMode=%s, status=%s\", result_dict['testMode'], result_dict['status'])\n",
+                            "                            else :\n",
+                            "                                logger.info(f'MTWebView\u68c0\u67e5\u66f4\u65b0\u6210\u529f')\n",
+                            "                            break\n",
+                            "                        except Exception as e:\n",
+                            "                            logger.error(f\"MTWebView\u68c0\u67e5\u66f4\u65b0,Error occurred: {str(e)}\")\n",
+                            "                            break\n",
+                            "                if wait_time == 0:\n",
+                            "                    logger.info(f\"MTWebView\u68c0\u67e5\u66f4\u65b0\u8d85\u65f6\")\n",
+                            "            logger.info(f\"config.pre_launch_url {self.CONFIG.pre_launch_url}\")\n",
+                            "            self.openUrl(self.CONFIG.pre_launch_url)\n",
+                            "\n",
+                            "            # \u52a0\u5165\u591a\u8fdb\u7a0b\u767d\u540d\u5355\n",
+                            "            page_url = self.getTargetPageUrl()\n",
+                            "            app_id = get_target_query(page_url, APP_ID_PARAM, '')\n",
+                            "            if app_id:\n",
+                            "                self.sendActionCommand('com.meituan.msc.dev.enableMultiProcess', {'appId': app_id, 'disable': not self.isEnableMultiProcess()})\n",
+                            "\n",
+                            "            appMockUid = self.getAppMockUid()\n",
+                            "            if appMockUid:\n",
+                            "                # \u542f\u7528 appMock\n",
+                            "                self.sendActionCommand('com.meituan.msc.dev.enableAppMock', {'uid': appMockUid})\n",
+                            "            # \u7531\u4e8e\u7aef\u4e0a\u548c\u811a\u672c\u4ee3\u7801\u5b58\u5728\u7248\u672c\u4e0d\u5339\u914d\u7684\u95ee\u9898\uff0c\u5148\u7528sleep\u5b9e\u73b0\n",
+                            "            time.sleep(20)\n",
+                            "\n",
+                            "            use_mtwebview = get_target_query(self.CONFIG.project_path, USE_MTWEBVIEW_PARAM, '')\n",
+                            "            if use_mtwebview != '':\n",
+                            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+                            "                horn_config = '[{\"type\":\"mtwebview_msc_use\",\"key\":\"' + app_id+ '\",\"value\":' + use_mtwebview + ',\"persisted\":true}]'\n",
+                            "                encoded_horn_config = quote(horn_config, safe='/:?=')\n",
+                            "                self.openUrl('imeituan://www.meituan.com/msc/debug?&msc_test_mock_horn=' + encoded_horn_config)\n",
+                            "                # \u7531\u4e8e\u7aef\u4e0a\u548c\u811a\u672c\u4ee3\u7801\u5b58\u5728\u7248\u672c\u4e0d\u5339\u914d\u7684\u95ee\u9898\uff0c\u5148\u7528sleep\u5b9e\u73b0\n",
+                            "                time.sleep(5)\n",
+                            "                horn_config = '[{\"type\":\"mtwebview_msc_use_config\",\"key\":\"msc_preload_list\",\"value\":[' + app_id + '],\"persisted\":true}]'\n",
+                            "                encoded_horn_config = quote(horn_config, safe='/:?=')\n",
+                            "                self.openUrl('imeituan://www.meituan.com/msc/debug?&msc_test_mock_horn=' + encoded_horn_config)\n",
+                            "                # \u7531\u4e8e\u7aef\u4e0a\u548c\u811a\u672c\u4ee3\u7801\u5b58\u5728\u7248\u672c\u4e0d\u5339\u914d\u7684\u95ee\u9898\uff0c\u5148\u7528sleep\u5b9e\u73b0\n",
+                            "                time.sleep(5)\n",
+                            "            # \u4e09\u6bb5\u5f0f\u9884\u70ed\u5f00\u542f\u65f6\u4e5f\u8981\u5f00\u542f\u81ea\u7814\u5185\u6838\u7684\u9884\u70ed\n",
+                            "            if get_target_query(self.CONFIG.project_path, \"enablePreloadWebView\") == 'true' and get_target_query(self.CONFIG.project_path, USE_MTWEBVIEW_PARAM) == 'true':\n",
+                            "                self.mockHorn('mtwebview_msc_use', \"preload_webview\", 'true')\n",
+                            "            # \u4e09\u6bb5\u5f0f\u9884\u70ed\n",
+                            "            self.handleHornConfigFromOpenUrl('msc_preload', 'enablePreloadWebView')\n",
+                            "            self.handleHornConfigFromOpenUrl('msc_preload', 'enableWebviewInjectBasePackage')\n",
+                            "            # WebView\u590d\u7528\n",
+                            "            self.handleHornConfigFromOpenUrl('msc_config', 'enableWebViewRecycle')\n",
+                            "            self.handleUseMSC()\n",
+                            "            # \u4f7f\u7528pillow\u767b\u5f55\u529f\u80fd\u518d\u6b21\u767b\u5f55\uff0c\u907f\u514d\u767b\u5f55\u6001\u4e22\u5931\n",
+                            "            self.openUrl(\"imeituan://www.meituan.com/mrn?mrn_biz=travel&mrn_entry=qrconfig&mrn_component=qrconfig&encode=eJxNi0EOwiAQRe_y1yzAGGPYegAPYFxggToJhWbAKDa9e6eunM1k3ntzW0DZhw_sQaH1OcCi0pgpQ4mJBXaBG4byyk3UUe9jtMgf4n4pfv85nwTNrtZ3YS_31P7SZ5uuMSbKUmqFB31lr9IzFabWYY0RXgOTS7DRpRrW-wZ36S_d\")\n",
+                            "            time.sleep(10)\n",
+                            "            # \u767b\u5f55\u5b8c\u6210\u540e\u622a\u56fe\n",
+                            "            timestamp = datetime.datetime.now().strftime(\"%Y-%m-%d_%H-%M-%S\")\n",
+                            "            # \u6784\u9020\u5e26\u6709\u65f6\u95f4\u6233\u7684\u6587\u4ef6\u540d\n",
+                            "            filename = f\"pillow_login_success_{timestamp}\"\n",
+                            "            # \u8c03\u7528\u622a\u56fe\u65b9\u6cd5\n",
+                            "            login_screenshot_path = self.capture(filename)\n",
+                            "            logging.info(f\"\u767b\u5f55\u5b8c\u6210\u622a\u56fe\u5df2\u4fdd\u5b58: {login_screenshot_path}\")\n"
+                        ],
+                        "start": 1018
+                    },
+                    "filename": "result.json",
+                    "relative": "20250729173757/test_env_config/20250729173819505193",
+                    "result_file": "/Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250729173757/test_env_config/20250729173819505193/result.json",
+                    "costs": "31.571\u79d2"
+                }
+            ],
+            "summary": {
+                "case_num": 1,
+                "success": 1,
+                "failed": 0,
+                "error": 0,
+                "costs": "31.571\u79d2",
+                "start_time": "2025/07/29 17:38:19",
+                "end_time": "2025/07/29 17:38:51",
+                "detail": [
+                    {
+                        "name": "MSCTest",
+                        "case_num": 1,
+                        "success": 1,
+                        "failed": 0,
+                        "error": 0,
+                        "start_time": "2025/07/29 17:38:19",
+                        "end_time": "2025/07/29 17:38:51",
+                        "costs": "31.571\u79d2"
+                    }
+                ]
+            },
+            "unfinished_case_datas": {}
+        }
+    ],
+    "summary": {}
+}

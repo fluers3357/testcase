@@ -1,0 +1,85 @@
+
+.log-panel {
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    flex: 1 1 auto;
+}
+
+.log-panel .tool-bar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.only-error-check-box {
+    margin: 10px;
+}
+
+.keyword-filter {
+    flex: 1;
+    margin: 10px;
+}
+
+.log-box {
+    padding: 1em 0 0 0.5em;
+    background-color: #3c3f41;
+    flex: 1;
+    overflow: auto;
+}
+
+.log-box pre {
+    margin: 0;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    padding: 10px 5px 5px 5px;
+    word-break:break-all;
+    line-height: 2;
+}
+
+.log-debug {
+    color: #c1c6cf;
+}
+
+.log-info {
+    color: #67c23a;
+}
+
+.log-warn {
+    color: #e6a23c;
+}
+
+.log-error {
+    color: #f56c6c;
+}
+
+.log-dialog {
+    overflow: auto;
+}
+
+.log-panel {
+    display: flex;
+    flex-direction: column;
+}
+
+.log-highlight-keyword {
+    background-color: #ffff04;
+}
+
+/****************************** log-dialog **********************/
+
+.log-dialog .mtd-confirm-body-wrapper,
+.log-dialog .mtd-confirm-body {
+    height: 100%;
+    overflow: auto;
+}
+
+.log-dialog .mtd-confirm-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.log-dialog .mtd-confirm-content {
+    flex: 1;
+    overflow: auto;
+}

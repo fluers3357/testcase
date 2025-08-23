@@ -1,0 +1,46 @@
+{
+    "platform": "android",
+    "use_push": false,
+    "app": "msc",
+    "http": true,
+    "retry_enabled": false,
+    "auto_relaunch": false,
+    "project_path": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fc97d72e227fd318fbdbd044e550750fd.json&targetPath=%2Fpackages%2Fexplosive-product%2Findex&reload=true&appId=74ae616c2723460b",
+    "enable_app_log": true,
+    "only_native": true,
+    "transfer_appid": "msc_demo",
+    "transfer_url": "imeituan://www.meituan.com/msc/debug",
+    "request_timeout": 120,
+    "device_desire": {
+        "serial": "47cc8050",
+        "device_info": {
+            "package_name": "com.sankuai.meituan"
+        },
+        "android_native_driver": "appium",
+        "appium_server_url": "http://localhost:12763/wd/hub",
+        "appium_session_id": "bbb5c66e-c368-4b9e-83f9-3515de811eb1"
+    },
+    "desired_caps": {
+        "platformName": "Android",
+        "platformVersion": "10",
+        "deviceName": "Android",
+        "udid": "47cc8050",
+        "appPackage": "com.sankuai.meituan",
+        "appActivity": "com.meituan.android.pt.homepage.activity.MainActivity",
+        "noReset": true,
+        "androidInstallTimeout": 600000,
+        "adbExecTimeout": 180000,
+        "newCommandTimeout": 180000,
+        "autoLaunch": false,
+        "optionalIntentArguments": "--es signin YES --es account 40000010 --es password mt40000010 --es countryCode 44 --es skipAd YES --es isUITest YES --es t3Mock Yes"
+    },
+    "pre_launch_url": "imeituan://www.meituan.com/msc/debug?msc_test_disable_pre_load=true&msc_perf_test=true",
+    "task_desc": "启动测试",
+    "os_type": "android",
+    "device_type": "高端",
+    "device_desc": "Android 高端",
+    "device_id": "47cc8050",
+    "use_mtwebview": "",
+    "group": "test",
+    "round": 10
+}

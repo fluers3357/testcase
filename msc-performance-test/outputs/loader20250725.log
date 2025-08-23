@@ -1,0 +1,319 @@
+DEBUG 2025-07-25 13:00:33,546 loader.py  load_from_case_name 140 Loading Case: MSCTest.Performance.startup.test_hot_start
+DEBUG 2025-07-25 13:00:33,682 loader.py  load_from_case_name 145 put case[test_hot_start] into queue
+INFO  2025-07-25 13:00:33,682 miniconfig.py from_file       87  load config from perf_ios_config.json
+INFO  2025-07-25 13:00:33,694 loader.py  run_session     248 start session with fork mode 
+{'base_dir': '/Users/symbian/Desktop/code/nano/msc-performance-test', 'platform': 'iOS', 'app': 'msc', 'debug_mode': 'debug', 'close_ide': False, 'case_capture': True, 'assert_capture': True, 'auto_relaunch': False, 'device_desire': {'bundle_id': 'com.meituan.imeituan-beta', 'device_info': {'udid': '00008110-001969463C33801E', 'model': 'iPhone 8', 'version': '13.1.2', 'name': 'iPhone8'}}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 60, 'use_push': False, 'full_reset': False, 'outputs': None, 'enable_app_log': True, 'enable_network_panel': False, 'project_path': 'imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fd36089851dccd96aff8c9cc5aecc00ea.json&reload=true&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937&launchJSEngineType=default', 'dev_tool_path': None, 'test_port': 9420, 'mock_native_modal': None, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'retry_enabled': False, 'retry_count': 2, 'only_native': True, 'no_click_alert': True, 'pre_launch_url': None, 'task_desc': 'mrn ios调试', 'os_type': 'ios', 'device_type': '高端', 'device_desc': 'iOS 高端', 'device_id': '00008110-001969463C33801E', 'group': 'test', 'round': 0}
+
+DEBUG 2025-07-25 13:00:34,391 minitest.py _miniClassSetUp 373 =====================
+DEBUG 2025-07-25 13:00:34,391 minitest.py _miniClassSetUp 374 Testing class：StartUpTest
+DEBUG 2025-07-25 13:00:34,392 minitest.py _miniClassSetUp 375 =====================
+INFO  2025-07-25 13:00:34,466 mixin.py   init_connection_info 90  sessionId:  4c16f240-6914-11f0-838f-b323f3c94ec2
+INFO  2025-07-25 13:00:34,466 mixin.py   init_connection_info 97  automator_url:  https://s3plus.sankuai.com/v1/mss_de6928b9387d43f0b5da79507447e8f2/wegs-data/automator-files/msc/prod
+INFO  2025-07-25 13:00:34,466 mixin.py   init_connection_info 127 client_url:  imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fd36089851dccd96aff8c9cc5aecc00ea.json&reload=true&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937&launchJSEngineType=default&automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D4c16f240-6914-11f0-838f-b323f3c94ec2&automatorUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_de6928b9387d43f0b5da79507447e8f2%2Fwegs-data%2Fautomator-files%2Fmsc%2Fprod&msc_automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D4c16f240-6914-11f0-838f-b323f3c94ec2&msc_automatorUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_de6928b9387d43f0b5da79507447e8f2%2Fwegs-data%2Fautomator-files%2Fmsc%2Fprod
+INFO  2025-07-25 13:00:34,466 webDriverTool.py exec_cmd        480 [cmd] exec_cmd tidevice -u 00008110-001969463C33801E applist
+INFO  2025-07-25 13:00:35,293 webDriverTool.py exec_cmd_until  107 [cmd] exec_cmd_until tidevice -u "00008110-001969463C33801E" xctest --bundle_id "com.meituan.wda.liushuai90143964668888111378278.xctrunner"
+DEBUG 2025-07-25 13:00:35,715 webDriverTool.py exec_cmd_until  111 [I 250725 13:00:35 _device:996] BundleID: com.meituan.wda.liushuai90143964668888111378278.xctrunner
+DEBUG 2025-07-25 13:00:35,733 webDriverTool.py exec_cmd_until  111 [I 250725 13:00:35 _device:1023] ProductVersion: 17.5.1
+DEBUG 2025-07-25 13:00:35,733 webDriverTool.py exec_cmd_until  111 [I 250725 13:00:35 _device:1024] UDID: 00008110-001969463C33801E
+DEBUG 2025-07-25 13:00:35,892 webDriverTool.py exec_cmd_until  111 Traceback (most recent call last):
+DEBUG 2025-07-25 13:00:35,892 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 501, in start_service
+DEBUG 2025-07-25 13:00:35,893 webDriverTool.py exec_cmd_until  111     return self._unsafe_start_service(name)
+DEBUG 2025-07-25 13:00:35,893 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 520, in _unsafe_start_service
+DEBUG 2025-07-25 13:00:35,894 webDriverTool.py exec_cmd_until  111     raise MuxServiceError(error)
+DEBUG 2025-07-25 13:00:35,894 webDriverTool.py exec_cmd_until  111 tidevice.exceptions.MuxServiceError: InvalidService
+DEBUG 2025-07-25 13:00:35,894 webDriverTool.py exec_cmd_until  111 
+DEBUG 2025-07-25 13:00:35,894 webDriverTool.py exec_cmd_until  111 During handling of the above exception, another exception occurred:
+DEBUG 2025-07-25 13:00:35,894 webDriverTool.py exec_cmd_until  111 
+DEBUG 2025-07-25 13:00:35,894 webDriverTool.py exec_cmd_until  111 Traceback (most recent call last):
+DEBUG 2025-07-25 13:00:35,894 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/bin/tidevice", line 8, in <module>
+DEBUG 2025-07-25 13:00:35,894 webDriverTool.py exec_cmd_until  111     sys.exit(main())
+DEBUG 2025-07-25 13:00:35,894 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/__main__.py", line 1027, in main
+DEBUG 2025-07-25 13:00:35,895 webDriverTool.py exec_cmd_until  111     actions[args.subparser](args)
+DEBUG 2025-07-25 13:00:35,895 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/__main__.py", line 300, in cmd_xcuitest
+DEBUG 2025-07-25 13:00:35,895 webDriverTool.py exec_cmd_until  111     d.runwda(args.bundle_id,
+DEBUG 2025-07-25 13:00:35,895 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 997, in runwda
+DEBUG 2025-07-25 13:00:35,896 webDriverTool.py exec_cmd_until  111     return self.xcuitest(bundle_id, target_bundle_id=target_bundle_id,
+DEBUG 2025-07-25 13:00:35,896 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 1034, in xcuitest
+DEBUG 2025-07-25 13:00:35,896 webDriverTool.py exec_cmd_until  111     x1 = self._connect_testmanagerd_lockdown()
+DEBUG 2025-07-25 13:00:35,896 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 802, in _connect_testmanagerd_lockdown
+DEBUG 2025-07-25 13:00:35,897 webDriverTool.py exec_cmd_until  111     conn = self.start_service(
+DEBUG 2025-07-25 13:00:35,897 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 503, in start_service
+DEBUG 2025-07-25 13:00:35,897 webDriverTool.py exec_cmd_until  111     self.mount_developer_image()
+DEBUG 2025-07-25 13:00:35,897 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 674, in mount_developer_image
+DEBUG 2025-07-25 13:00:35,897 webDriverTool.py exec_cmd_until  111     raise ServiceError("DeveloperImage not found")
+DEBUG 2025-07-25 13:00:35,897 webDriverTool.py exec_cmd_until  111 tidevice.exceptions.ServiceError: DeveloperImage not found
+INFO  2025-07-25 13:00:36,936 webDriverTool.py listen_port     564 [52417] tidevice -u "00008110-001969463C33801E" relay 49402 8100
+WARNI 2025-07-25 13:00:37,940 webDriverTool.py wait_for_port_in_use 51  port alive check success: 49402
+INFO  2025-07-25 13:00:38,947 webDriverTool.py print_wda_runner_status 340 xctest_pid: None, alive: False
+INFO  2025-07-25 13:00:38,948 webDriverTool.py print_wda_runner_status 341 iproxy_pid: 52417, alive: True
+INFO  2025-07-25 13:00:38,948 webDriverTool.py print_wda_runner_status 342 port: 49402, inuse: True
+WARNI 2025-07-25 13:00:38,949 iosnative.py _do_start_app   149 第 1 次启动APP, 共3次机会 com.meituan.imeituan-beta
+INFO  2025-07-25 13:00:38,950 iosnative.py _do_start_app   158 environment: {"env_urlScheme": "imeituan://www.meituan.com/messagecenter", "automatorUrl": "https://s3plus.sankuai.com/v1/mss_de6928b9387d43f0b5da79507447e8f2/wegs-data/automator-files/msc/prod", "automatorServer": "wss://mpium-server.sankuai.com/ws/client?sessionId=4c16f240-6914-11f0-838f-b323f3c94ec2", "msc_automatorUrl": "https://s3plus.sankuai.com/v1/mss_de6928b9387d43f0b5da79507447e8f2/wegs-data/automator-files/msc/prod", "msc_automatorServer": "wss://mpium-server.sankuai.com/ws/client?sessionId=4c16f240-6914-11f0-838f-b323f3c94ec2", "skipAd": "YES"}
+INFO  2025-07-25 13:00:40,403 iosnative.py _do_start_app   173 美团APP启动成功
+ERROR 2025-07-25 13:00:40,616 iosnative.py _do_start_app   183 setup error: 第 1 次启动APP失败: WDARequestError(status=100, value=stale element reference)
+INFO  2025-07-25 13:00:40,617 webDriverTool.py print_wda_runner_status 340 xctest_pid: None, alive: False
+INFO  2025-07-25 13:00:40,617 webDriverTool.py print_wda_runner_status 341 iproxy_pid: 52417, alive: True
+INFO  2025-07-25 13:00:40,617 webDriverTool.py print_wda_runner_status 342 port: 49402, inuse: True
+INFO  2025-07-25 13:00:40,617 iosnative.py _do_start_app   195 正在重启 WebDriverAgent ...
+INFO  2025-07-25 13:00:40,617 webDriverTool.py exec_cmd        81  [cmd] exec_cmd kill -9 `ps -ef|grep "tidevice -u 00008110-001969463C33801E"|grep -v grep|grep -v kill|awk '{print $2}'`
+INFO  2025-07-25 13:00:42,805 webDriverTool.py exec_cmd_until  107 [cmd] exec_cmd_until tidevice -u "00008110-001969463C33801E" xctest --bundle_id "com.meituan.wda.liushuai90143964668888111378278.xctrunner"
+DEBUG 2025-07-25 13:00:43,151 webDriverTool.py exec_cmd_until  111 [I 250725 13:00:43 _device:996] BundleID: com.meituan.wda.liushuai90143964668888111378278.xctrunner
+DEBUG 2025-07-25 13:00:43,166 webDriverTool.py exec_cmd_until  111 [I 250725 13:00:43 _device:1023] ProductVersion: 17.5.1
+DEBUG 2025-07-25 13:00:43,166 webDriverTool.py exec_cmd_until  111 [I 250725 13:00:43 _device:1024] UDID: 00008110-001969463C33801E
+DEBUG 2025-07-25 13:00:43,293 webDriverTool.py exec_cmd_until  111 Traceback (most recent call last):
+DEBUG 2025-07-25 13:00:43,293 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 501, in start_service
+DEBUG 2025-07-25 13:00:43,294 webDriverTool.py exec_cmd_until  111     return self._unsafe_start_service(name)
+DEBUG 2025-07-25 13:00:43,294 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 520, in _unsafe_start_service
+DEBUG 2025-07-25 13:00:43,294 webDriverTool.py exec_cmd_until  111     raise MuxServiceError(error)
+DEBUG 2025-07-25 13:00:43,294 webDriverTool.py exec_cmd_until  111 tidevice.exceptions.MuxServiceError: InvalidService
+DEBUG 2025-07-25 13:00:43,294 webDriverTool.py exec_cmd_until  111 
+DEBUG 2025-07-25 13:00:43,294 webDriverTool.py exec_cmd_until  111 During handling of the above exception, another exception occurred:
+DEBUG 2025-07-25 13:00:43,295 webDriverTool.py exec_cmd_until  111 
+DEBUG 2025-07-25 13:00:43,295 webDriverTool.py exec_cmd_until  111 Traceback (most recent call last):
+DEBUG 2025-07-25 13:00:43,295 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/bin/tidevice", line 8, in <module>
+DEBUG 2025-07-25 13:00:43,295 webDriverTool.py exec_cmd_until  111     sys.exit(main())
+DEBUG 2025-07-25 13:00:43,295 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/__main__.py", line 1027, in main
+DEBUG 2025-07-25 13:00:43,295 webDriverTool.py exec_cmd_until  111     actions[args.subparser](args)
+DEBUG 2025-07-25 13:00:43,296 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/__main__.py", line 300, in cmd_xcuitest
+DEBUG 2025-07-25 13:00:43,296 webDriverTool.py exec_cmd_until  111     d.runwda(args.bundle_id,
+DEBUG 2025-07-25 13:00:43,296 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 997, in runwda
+DEBUG 2025-07-25 13:00:43,296 webDriverTool.py exec_cmd_until  111     return self.xcuitest(bundle_id, target_bundle_id=target_bundle_id,
+DEBUG 2025-07-25 13:00:43,296 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 1034, in xcuitest
+DEBUG 2025-07-25 13:00:43,296 webDriverTool.py exec_cmd_until  111     x1 = self._connect_testmanagerd_lockdown()
+DEBUG 2025-07-25 13:00:43,296 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 802, in _connect_testmanagerd_lockdown
+DEBUG 2025-07-25 13:00:43,297 webDriverTool.py exec_cmd_until  111     conn = self.start_service(
+DEBUG 2025-07-25 13:00:43,297 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 503, in start_service
+DEBUG 2025-07-25 13:00:43,297 webDriverTool.py exec_cmd_until  111     self.mount_developer_image()
+DEBUG 2025-07-25 13:00:43,297 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 674, in mount_developer_image
+DEBUG 2025-07-25 13:00:43,297 webDriverTool.py exec_cmd_until  111     raise ServiceError("DeveloperImage not found")
+DEBUG 2025-07-25 13:00:43,297 webDriverTool.py exec_cmd_until  111 tidevice.exceptions.ServiceError: DeveloperImage not found
+INFO  2025-07-25 13:00:44,333 webDriverTool.py listen_port     564 [52457] tidevice -u "00008110-001969463C33801E" relay 49481 8100
+WARNI 2025-07-25 13:00:45,339 webDriverTool.py wait_for_port_in_use 51  port alive check success: 49481
+INFO  2025-07-25 13:00:46,345 webDriverTool.py print_wda_runner_status 340 xctest_pid: None, alive: False
+INFO  2025-07-25 13:00:46,346 webDriverTool.py print_wda_runner_status 341 iproxy_pid: 52457, alive: True
+INFO  2025-07-25 13:00:46,346 webDriverTool.py print_wda_runner_status 342 port: 49481, inuse: True
+WARNI 2025-07-25 13:00:46,346 iosnative.py _do_start_app   149 第 2 次启动APP, 共3次机会 com.meituan.imeituan-beta
+INFO  2025-07-25 13:00:46,346 iosnative.py _do_start_app   158 environment: {"env_urlScheme": "imeituan://www.meituan.com/messagecenter", "automatorUrl": "https://s3plus.sankuai.com/v1/mss_de6928b9387d43f0b5da79507447e8f2/wegs-data/automator-files/msc/prod", "automatorServer": "wss://mpium-server.sankuai.com/ws/client?sessionId=4c16f240-6914-11f0-838f-b323f3c94ec2", "msc_automatorUrl": "https://s3plus.sankuai.com/v1/mss_de6928b9387d43f0b5da79507447e8f2/wegs-data/automator-files/msc/prod", "msc_automatorServer": "wss://mpium-server.sankuai.com/ws/client?sessionId=4c16f240-6914-11f0-838f-b323f3c94ec2", "skipAd": "YES"}
+INFO  2025-07-25 13:00:48,666 iosnative.py _do_start_app   173 美团APP启动成功
+ERROR 2025-07-25 13:00:48,874 iosnative.py _do_start_app   183 setup error: 第 2 次启动APP失败: WDARequestError(status=100, value=stale element reference)
+INFO  2025-07-25 13:00:48,875 webDriverTool.py print_wda_runner_status 340 xctest_pid: None, alive: False
+INFO  2025-07-25 13:00:48,875 webDriverTool.py print_wda_runner_status 341 iproxy_pid: 52457, alive: True
+INFO  2025-07-25 13:00:48,875 webDriverTool.py print_wda_runner_status 342 port: 49481, inuse: True
+INFO  2025-07-25 13:00:48,875 iosnative.py _do_start_app   195 正在重启 WebDriverAgent ...
+INFO  2025-07-25 13:00:48,875 webDriverTool.py exec_cmd        81  [cmd] exec_cmd kill -9 `ps -ef|grep "tidevice -u 00008110-001969463C33801E"|grep -v grep|grep -v kill|awk '{print $2}'`
+INFO  2025-07-25 13:00:51,047 webDriverTool.py exec_cmd_until  107 [cmd] exec_cmd_until tidevice -u "00008110-001969463C33801E" xctest --bundle_id "com.meituan.wda.liushuai90143964668888111378278.xctrunner"
+DEBUG 2025-07-25 13:00:51,600 webDriverTool.py exec_cmd_until  111 [I 250725 13:00:51 _device:996] BundleID: com.meituan.wda.liushuai90143964668888111378278.xctrunner
+DEBUG 2025-07-25 13:00:51,616 webDriverTool.py exec_cmd_until  111 [I 250725 13:00:51 _device:1023] ProductVersion: 17.5.1
+DEBUG 2025-07-25 13:00:51,616 webDriverTool.py exec_cmd_until  111 [I 250725 13:00:51 _device:1024] UDID: 00008110-001969463C33801E
+DEBUG 2025-07-25 13:00:51,746 webDriverTool.py exec_cmd_until  111 Traceback (most recent call last):
+DEBUG 2025-07-25 13:00:51,746 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 501, in start_service
+DEBUG 2025-07-25 13:00:51,747 webDriverTool.py exec_cmd_until  111     return self._unsafe_start_service(name)
+DEBUG 2025-07-25 13:00:51,747 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 520, in _unsafe_start_service
+DEBUG 2025-07-25 13:00:51,747 webDriverTool.py exec_cmd_until  111     raise MuxServiceError(error)
+DEBUG 2025-07-25 13:00:51,747 webDriverTool.py exec_cmd_until  111 tidevice.exceptions.MuxServiceError: InvalidService
+DEBUG 2025-07-25 13:00:51,747 webDriverTool.py exec_cmd_until  111 
+DEBUG 2025-07-25 13:00:51,747 webDriverTool.py exec_cmd_until  111 During handling of the above exception, another exception occurred:
+DEBUG 2025-07-25 13:00:51,747 webDriverTool.py exec_cmd_until  111 
+DEBUG 2025-07-25 13:00:51,747 webDriverTool.py exec_cmd_until  111 Traceback (most recent call last):
+DEBUG 2025-07-25 13:00:51,747 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/bin/tidevice", line 8, in <module>
+DEBUG 2025-07-25 13:00:51,747 webDriverTool.py exec_cmd_until  111     sys.exit(main())
+DEBUG 2025-07-25 13:00:51,747 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/__main__.py", line 1027, in main
+DEBUG 2025-07-25 13:00:51,748 webDriverTool.py exec_cmd_until  111     actions[args.subparser](args)
+DEBUG 2025-07-25 13:00:51,748 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/__main__.py", line 300, in cmd_xcuitest
+DEBUG 2025-07-25 13:00:51,748 webDriverTool.py exec_cmd_until  111     d.runwda(args.bundle_id,
+DEBUG 2025-07-25 13:00:51,748 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 997, in runwda
+DEBUG 2025-07-25 13:00:51,748 webDriverTool.py exec_cmd_until  111     return self.xcuitest(bundle_id, target_bundle_id=target_bundle_id,
+DEBUG 2025-07-25 13:00:51,748 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 1034, in xcuitest
+DEBUG 2025-07-25 13:00:51,749 webDriverTool.py exec_cmd_until  111     x1 = self._connect_testmanagerd_lockdown()
+DEBUG 2025-07-25 13:00:51,749 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 802, in _connect_testmanagerd_lockdown
+DEBUG 2025-07-25 13:00:51,749 webDriverTool.py exec_cmd_until  111     conn = self.start_service(
+DEBUG 2025-07-25 13:00:51,749 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 503, in start_service
+DEBUG 2025-07-25 13:00:51,749 webDriverTool.py exec_cmd_until  111     self.mount_developer_image()
+DEBUG 2025-07-25 13:00:51,749 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 674, in mount_developer_image
+DEBUG 2025-07-25 13:00:51,749 webDriverTool.py exec_cmd_until  111     raise ServiceError("DeveloperImage not found")
+DEBUG 2025-07-25 13:00:51,749 webDriverTool.py exec_cmd_until  111 tidevice.exceptions.ServiceError: DeveloperImage not found
+INFO  2025-07-25 13:00:52,795 webDriverTool.py listen_port     564 [52499] tidevice -u "00008110-001969463C33801E" relay 49545 8100
+WARNI 2025-07-25 13:00:53,804 webDriverTool.py wait_for_port_in_use 51  port alive check success: 49545
+INFO  2025-07-25 13:00:54,813 webDriverTool.py print_wda_runner_status 340 xctest_pid: None, alive: False
+INFO  2025-07-25 13:00:54,813 webDriverTool.py print_wda_runner_status 341 iproxy_pid: 52499, alive: True
+INFO  2025-07-25 13:00:54,813 webDriverTool.py print_wda_runner_status 342 port: 49545, inuse: True
+WARNI 2025-07-25 13:00:54,813 iosnative.py _do_start_app   149 第 3 次启动APP, 共3次机会 com.meituan.imeituan-beta
+INFO  2025-07-25 13:00:54,814 iosnative.py _do_start_app   158 environment: {"env_urlScheme": "imeituan://www.meituan.com/messagecenter", "automatorUrl": "https://s3plus.sankuai.com/v1/mss_de6928b9387d43f0b5da79507447e8f2/wegs-data/automator-files/msc/prod", "automatorServer": "wss://mpium-server.sankuai.com/ws/client?sessionId=4c16f240-6914-11f0-838f-b323f3c94ec2", "msc_automatorUrl": "https://s3plus.sankuai.com/v1/mss_de6928b9387d43f0b5da79507447e8f2/wegs-data/automator-files/msc/prod", "msc_automatorServer": "wss://mpium-server.sankuai.com/ws/client?sessionId=4c16f240-6914-11f0-838f-b323f3c94ec2", "skipAd": "YES"}
+INFO  2025-07-25 13:00:57,146 iosnative.py _do_start_app   173 美团APP启动成功
+INFO  2025-07-25 13:00:57,839 mixin.py   connect_automator_server 139 Trying to connect automator server ...
+INFO  2025-07-25 13:00:58,115 connection.py _connect        135 Connect successfully
+DEBUG 2025-07-25 13:00:58,115 connection.py ping            168 SEND > {"id":"27ce18e2-b907-4803-8068-30ecfb207ab4","method":"System.ping","params":{}}
+DEBUG 2025-07-25 13:00:58,143 connection.py _on_message     299 RECV < {"id":"27ce18e2-b907-4803-8068-30ecfb207ab4","result":{}}
+DEBUG 2025-07-25 13:00:58,144 connection.py send            219 SEND > {"id": "b417a21d-7499-45ce-9574-2df0ccce0b9b", "method": "MSCNative.getAutomatorJsStatus", "params": {}, "appId": "003f9bc374244937"}
+DEBUG 2025-07-25 13:00:58,161 connection.py _on_message     299 RECV < {"id":"b417a21d-7499-45ce-9574-2df0ccce0b9b","result":{"serviceJS":"finished","pageJS":"finished"}}
+INFO  2025-07-25 13:00:58,161 minitest.py _miniClassSetUp 401 Only native: True, setUpClass complete
+INFO  2025-07-25 13:00:58,162 minitest.py _miniSetUp      472 =========Current case: test_hot_start=========
+INFO  2025-07-25 13:00:58,162 minitest.py _miniSetUp      473 package info: .Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup, case info: StartUpTest.test_hot_start
+INFO  2025-07-25 13:00:58,162 minitest.py _miniSetUp      482 Only native: True, setUp complete
+INFO  2025-07-25 13:00:58,164 startup.py listen_ios_log  502 init usbmux and device ok
+INFO  2025-07-25 13:00:58,223 startup.py listen_ios_log  512 handshake ok: com.apple.syslog_relay
+INFO  2025-07-25 13:00:58,224 startup.py listen_ios_log  525 create file ok: /Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250725130034/test_hot_start/20250725130058161778/logcat/container_time.log
+DEBUG 2025-07-25 13:01:00,169 connection.py send            217 SEND > {"id": "a56eb1d6-9d7e-4816-bad5-92f0a2689d52", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/mscPerfTestEnvConfig?destMSCUrl=imeituan%3A//www.meituan.com/msc%3FcheckUpdateUrl%3Dhttps%253A%252F%252Fs3plus.sankuai.com%252Fv1%252Fmss_2044229a1b824dbe990c4a549a07bfec%252Fmsc-fe-internal%252FcheckUpdate%252Fd36089851dccd96aff8c9cc5aecc00ea.json%26reload%3Dtrue%26targetPath%3D%252Fpages%252Forder%252Findex%26appId%3D003f9bc374244937%26launchJSEngineType%3Ddefault&appId=003f9bc374...
+DEBUG 2025-07-25 13:01:00,242 connection.py _on_message     299 RECV < {"id":"a56eb1d6-9d7e-4816-bad5-92f0a2689d52","result":{}}
+DEBUG 2025-07-25 13:01:01,268 connection.py send            219 SEND > {"id": "41f538a7-a9ea-480c-a890-854cd62b5b22", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fd36089851dccd96aff8c9cc5aecc00ea.json&reload=true&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937&launchJSEngineType=default"}, "appId": "003f9bc374244937"}
+DEBUG 2025-07-25 13:01:01,509 connection.py _on_message     299 RECV < {"id":"41f538a7-a9ea-480c-a890-854cd62b5b22","result":{}}
+DEBUG 2025-07-25 13:01:10,692 connection.py _on_message     299 RECV < {"method":"App.initialized","params":{"version":"0.0.1","id":0.40139391600974306}}
+DEBUG 2025-07-25 13:01:11,515 connection.py send            219 SEND > {"id": "40d58176-9cc1-4fdd-9559-4fe7079f892a", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/homepage"}, "appId": "003f9bc374244937"}
+DEBUG 2025-07-25 13:01:11,607 connection.py _on_message     299 RECV < {"id":"40d58176-9cc1-4fdd-9559-4fe7079f892a","result":{}}
+DEBUG 2025-07-25 13:01:15,707 connection.py _on_message     299 RECV < {"method":"App.initialized","params":{"version":"0.0.1","id":0.40139391600974306}}
+INFO  2025-07-25 13:01:16,614 startup.py listen_ios_log  502 init usbmux and device ok
+INFO  2025-07-25 13:01:16,688 startup.py listen_ios_log  512 handshake ok: com.apple.syslog_relay
+INFO  2025-07-25 13:01:16,688 startup.py listen_ios_log  525 create file ok: /Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250725130034/test_hot_start/20250725130058161778/logcat/container_time.log
+DEBUG 2025-07-25 13:01:18,619 connection.py send            219 SEND > {"id": "9d3e2144-b17f-4945-9a0c-8d2a48e3066c", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fd36089851dccd96aff8c9cc5aecc00ea.json&reload=false&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937&launchJSEngineType=default"}, "appId": "003f9bc374244937"}
+DEBUG 2025-07-25 13:01:18,670 connection.py _on_message     299 RECV < {"id":"9d3e2144-b17f-4945-9a0c-8d2a48e3066c","result":{}}
+INFO  2025-07-25 13:01:19,815 minitest.py capture         827 capture teardown.png
+INFO  2025-07-25 13:01:20,684 minitest.py capture         827 capture finish.png
+DEBUG 2025-07-25 13:01:20,709 connection.py _on_message     299 RECV < {"method":"App.initialized","params":{"version":"0.0.1","id":0.40139391600974306}}
+DEBUG 2025-07-25 13:01:21,052 minitest.py _miniTearDown   761 =========Current case Down: test_hot_start=========
+INFO  2025-07-25 13:01:21,052 minitest.py capture         827 capture teardown_130121052574.png
+INFO  2025-07-25 13:01:21,278 minitest.py _miniTearDown   771 Only native: True, setUp complete
+WARNI 2025-07-25 13:01:21,283 assertbase.py _teardown_collect 264 Only native mode, skip get APP id and APP nickname
+INFO  2025-07-25 13:01:23,285 session.py run             60  case queue is empty, test complete, release 00008110-001969463C33801E
+INFO  2025-07-25 13:01:23,285 iosnative.py stop_wechat     708 stop native app
+DEBUG 2025-07-25 13:01:24,352 webDriverTool.py remove_iproxy   588 kill -9 `ps -ef|grep "tidevice -u 00008110-001969463C33801E relay"|grep -v grep|grep -v kill|awk '{print $2}'`
+INFO  2025-07-25 13:01:24,352 webDriverTool.py exec_cmd        81  [cmd] exec_cmd kill -9 `ps -ef|grep "tidevice -u 00008110-001969463C33801E relay"|grep -v grep|grep -v kill|awk '{print $2}'`
+ERROR 2025-07-25 13:01:26,363 connection.py destroy         336 断开连接
+INFO  2025-07-25 13:01:26,370 connection.py _ws_run_forever 147 websocket run forever shutdown
+INFO  2025-07-25 13:01:26,567 loader.py  main            616 run session done
+DEBUG 2025-07-25 13:01:41,218 loader.py  load_from_case_name 140 Loading Case: MSCTest.Performance.startup.test_hot_start
+DEBUG 2025-07-25 13:01:41,321 loader.py  load_from_case_name 145 put case[test_hot_start] into queue
+INFO  2025-07-25 13:01:41,321 miniconfig.py from_file       87  load config from perf_ios_config.json
+INFO  2025-07-25 13:01:41,333 loader.py  run_session     248 start session with fork mode 
+{'base_dir': '/Users/symbian/Desktop/code/nano/msc-performance-test', 'platform': 'iOS', 'app': 'msc', 'debug_mode': 'debug', 'close_ide': False, 'case_capture': True, 'assert_capture': True, 'auto_relaunch': False, 'device_desire': {'bundle_id': 'com.meituan.imeituan-beta', 'device_info': {'udid': '00008110-001969463C33801E', 'model': 'iPhone 8', 'version': '13.1.2', 'name': 'iPhone8'}}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 60, 'use_push': False, 'full_reset': False, 'outputs': None, 'enable_app_log': True, 'enable_network_panel': False, 'project_path': 'imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fd36089851dccd96aff8c9cc5aecc00ea.json&reload=true&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937&launchJSEngineType=default', 'dev_tool_path': None, 'test_port': 9420, 'mock_native_modal': None, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'retry_enabled': False, 'retry_count': 2, 'only_native': True, 'no_click_alert': True, 'pre_launch_url': None, 'task_desc': 'mrn ios调试', 'os_type': 'ios', 'device_type': '高端', 'device_desc': 'iOS 高端', 'device_id': '00008110-001969463C33801E', 'group': 'test', 'round': 1}
+
+DEBUG 2025-07-25 13:01:41,922 minitest.py _miniClassSetUp 373 =====================
+DEBUG 2025-07-25 13:01:41,922 minitest.py _miniClassSetUp 374 Testing class：StartUpTest
+DEBUG 2025-07-25 13:01:41,922 minitest.py _miniClassSetUp 375 =====================
+INFO  2025-07-25 13:01:42,008 mixin.py   init_connection_info 90  sessionId:  74589470-6914-11f0-838f-b323f3c94ec2
+INFO  2025-07-25 13:01:42,009 mixin.py   init_connection_info 97  automator_url:  https://s3plus.sankuai.com/v1/mss_de6928b9387d43f0b5da79507447e8f2/wegs-data/automator-files/msc/prod
+INFO  2025-07-25 13:01:42,009 mixin.py   init_connection_info 127 client_url:  imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fd36089851dccd96aff8c9cc5aecc00ea.json&reload=true&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937&launchJSEngineType=default&automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D74589470-6914-11f0-838f-b323f3c94ec2&automatorUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_de6928b9387d43f0b5da79507447e8f2%2Fwegs-data%2Fautomator-files%2Fmsc%2Fprod&msc_automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D74589470-6914-11f0-838f-b323f3c94ec2&msc_automatorUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_de6928b9387d43f0b5da79507447e8f2%2Fwegs-data%2Fautomator-files%2Fmsc%2Fprod
+INFO  2025-07-25 13:01:42,009 webDriverTool.py exec_cmd        480 [cmd] exec_cmd tidevice -u 00008110-001969463C33801E applist
+INFO  2025-07-25 13:01:42,642 webDriverTool.py exec_cmd_until  107 [cmd] exec_cmd_until tidevice -u "00008110-001969463C33801E" xctest --bundle_id "com.meituan.wda.liushuai90143964668888111378278.xctrunner"
+DEBUG 2025-07-25 13:01:43,075 webDriverTool.py exec_cmd_until  111 [I 250725 13:01:43 _device:996] BundleID: com.meituan.wda.liushuai90143964668888111378278.xctrunner
+DEBUG 2025-07-25 13:01:43,090 webDriverTool.py exec_cmd_until  111 [I 250725 13:01:43 _device:1023] ProductVersion: 17.5.1
+DEBUG 2025-07-25 13:01:43,090 webDriverTool.py exec_cmd_until  111 [I 250725 13:01:43 _device:1024] UDID: 00008110-001969463C33801E
+DEBUG 2025-07-25 13:01:43,222 webDriverTool.py exec_cmd_until  111 Traceback (most recent call last):
+DEBUG 2025-07-25 13:01:43,222 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 501, in start_service
+DEBUG 2025-07-25 13:01:43,223 webDriverTool.py exec_cmd_until  111     return self._unsafe_start_service(name)
+DEBUG 2025-07-25 13:01:43,223 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 520, in _unsafe_start_service
+DEBUG 2025-07-25 13:01:43,223 webDriverTool.py exec_cmd_until  111     raise MuxServiceError(error)
+DEBUG 2025-07-25 13:01:43,223 webDriverTool.py exec_cmd_until  111 tidevice.exceptions.MuxServiceError: InvalidService
+DEBUG 2025-07-25 13:01:43,223 webDriverTool.py exec_cmd_until  111 
+DEBUG 2025-07-25 13:01:43,223 webDriverTool.py exec_cmd_until  111 During handling of the above exception, another exception occurred:
+DEBUG 2025-07-25 13:01:43,223 webDriverTool.py exec_cmd_until  111 
+DEBUG 2025-07-25 13:01:43,223 webDriverTool.py exec_cmd_until  111 Traceback (most recent call last):
+DEBUG 2025-07-25 13:01:43,224 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/bin/tidevice", line 8, in <module>
+DEBUG 2025-07-25 13:01:43,224 webDriverTool.py exec_cmd_until  111     sys.exit(main())
+DEBUG 2025-07-25 13:01:43,224 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/__main__.py", line 1027, in main
+DEBUG 2025-07-25 13:01:43,225 webDriverTool.py exec_cmd_until  111     actions[args.subparser](args)
+DEBUG 2025-07-25 13:01:43,225 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/__main__.py", line 300, in cmd_xcuitest
+DEBUG 2025-07-25 13:01:43,225 webDriverTool.py exec_cmd_until  111     d.runwda(args.bundle_id,
+DEBUG 2025-07-25 13:01:43,225 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 997, in runwda
+DEBUG 2025-07-25 13:01:43,225 webDriverTool.py exec_cmd_until  111     return self.xcuitest(bundle_id, target_bundle_id=target_bundle_id,
+DEBUG 2025-07-25 13:01:43,225 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 1034, in xcuitest
+DEBUG 2025-07-25 13:01:43,225 webDriverTool.py exec_cmd_until  111     x1 = self._connect_testmanagerd_lockdown()
+DEBUG 2025-07-25 13:01:43,225 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 802, in _connect_testmanagerd_lockdown
+DEBUG 2025-07-25 13:01:43,226 webDriverTool.py exec_cmd_until  111     conn = self.start_service(
+DEBUG 2025-07-25 13:01:43,226 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 503, in start_service
+DEBUG 2025-07-25 13:01:43,226 webDriverTool.py exec_cmd_until  111     self.mount_developer_image()
+DEBUG 2025-07-25 13:01:43,226 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 674, in mount_developer_image
+DEBUG 2025-07-25 13:01:43,226 webDriverTool.py exec_cmd_until  111     raise ServiceError("DeveloperImage not found")
+DEBUG 2025-07-25 13:01:43,226 webDriverTool.py exec_cmd_until  111 tidevice.exceptions.ServiceError: DeveloperImage not found
+INFO  2025-07-25 13:01:44,303 webDriverTool.py listen_port     564 [52769] tidevice -u "00008110-001969463C33801E" relay 50076 8100
+WARNI 2025-07-25 13:01:45,310 webDriverTool.py wait_for_port_in_use 51  port alive check success: 50076
+INFO  2025-07-25 13:01:46,319 webDriverTool.py print_wda_runner_status 340 xctest_pid: None, alive: False
+INFO  2025-07-25 13:01:46,320 webDriverTool.py print_wda_runner_status 341 iproxy_pid: 52769, alive: True
+INFO  2025-07-25 13:01:46,320 webDriverTool.py print_wda_runner_status 342 port: 50076, inuse: True
+WARNI 2025-07-25 13:01:46,320 iosnative.py _do_start_app   149 第 1 次启动APP, 共3次机会 com.meituan.imeituan-beta
+INFO  2025-07-25 13:01:46,320 iosnative.py _do_start_app   158 environment: {"env_urlScheme": "imeituan://www.meituan.com/messagecenter", "automatorUrl": "https://s3plus.sankuai.com/v1/mss_de6928b9387d43f0b5da79507447e8f2/wegs-data/automator-files/msc/prod", "automatorServer": "wss://mpium-server.sankuai.com/ws/client?sessionId=74589470-6914-11f0-838f-b323f3c94ec2", "msc_automatorUrl": "https://s3plus.sankuai.com/v1/mss_de6928b9387d43f0b5da79507447e8f2/wegs-data/automator-files/msc/prod", "msc_automatorServer": "wss://mpium-server.sankuai.com/ws/client?sessionId=74589470-6914-11f0-838f-b323f3c94ec2", "skipAd": "YES"}
+INFO  2025-07-25 13:01:47,614 iosnative.py _do_start_app   173 美团APP启动成功
+ERROR 2025-07-25 13:01:47,861 iosnative.py _do_start_app   183 setup error: 第 1 次启动APP失败: WDARequestError(status=100, value=stale element reference)
+INFO  2025-07-25 13:01:47,862 webDriverTool.py print_wda_runner_status 340 xctest_pid: None, alive: False
+INFO  2025-07-25 13:01:47,862 webDriverTool.py print_wda_runner_status 341 iproxy_pid: 52769, alive: True
+INFO  2025-07-25 13:01:47,862 webDriverTool.py print_wda_runner_status 342 port: 50076, inuse: True
+INFO  2025-07-25 13:01:47,862 iosnative.py _do_start_app   195 正在重启 WebDriverAgent ...
+INFO  2025-07-25 13:01:47,862 webDriverTool.py exec_cmd        81  [cmd] exec_cmd kill -9 `ps -ef|grep "tidevice -u 00008110-001969463C33801E"|grep -v grep|grep -v kill|awk '{print $2}'`
+INFO  2025-07-25 13:01:50,029 webDriverTool.py exec_cmd_until  107 [cmd] exec_cmd_until tidevice -u "00008110-001969463C33801E" xctest --bundle_id "com.meituan.wda.liushuai90143964668888111378278.xctrunner"
+DEBUG 2025-07-25 13:01:50,459 webDriverTool.py exec_cmd_until  111 [I 250725 13:01:50 _device:996] BundleID: com.meituan.wda.liushuai90143964668888111378278.xctrunner
+DEBUG 2025-07-25 13:01:50,476 webDriverTool.py exec_cmd_until  111 [I 250725 13:01:50 _device:1023] ProductVersion: 17.5.1
+DEBUG 2025-07-25 13:01:50,477 webDriverTool.py exec_cmd_until  111 [I 250725 13:01:50 _device:1024] UDID: 00008110-001969463C33801E
+DEBUG 2025-07-25 13:01:50,634 webDriverTool.py exec_cmd_until  111 Traceback (most recent call last):
+DEBUG 2025-07-25 13:01:50,634 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 501, in start_service
+DEBUG 2025-07-25 13:01:50,634 webDriverTool.py exec_cmd_until  111     return self._unsafe_start_service(name)
+DEBUG 2025-07-25 13:01:50,635 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 520, in _unsafe_start_service
+DEBUG 2025-07-25 13:01:50,635 webDriverTool.py exec_cmd_until  111     raise MuxServiceError(error)
+DEBUG 2025-07-25 13:01:50,635 webDriverTool.py exec_cmd_until  111 tidevice.exceptions.MuxServiceError: InvalidService
+DEBUG 2025-07-25 13:01:50,635 webDriverTool.py exec_cmd_until  111 
+DEBUG 2025-07-25 13:01:50,635 webDriverTool.py exec_cmd_until  111 During handling of the above exception, another exception occurred:
+DEBUG 2025-07-25 13:01:50,635 webDriverTool.py exec_cmd_until  111 
+DEBUG 2025-07-25 13:01:50,635 webDriverTool.py exec_cmd_until  111 Traceback (most recent call last):
+DEBUG 2025-07-25 13:01:50,635 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/bin/tidevice", line 8, in <module>
+DEBUG 2025-07-25 13:01:50,635 webDriverTool.py exec_cmd_until  111     sys.exit(main())
+DEBUG 2025-07-25 13:01:50,635 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/__main__.py", line 1027, in main
+DEBUG 2025-07-25 13:01:50,637 webDriverTool.py exec_cmd_until  111     actions[args.subparser](args)
+DEBUG 2025-07-25 13:01:50,637 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/__main__.py", line 300, in cmd_xcuitest
+DEBUG 2025-07-25 13:01:50,637 webDriverTool.py exec_cmd_until  111     d.runwda(args.bundle_id,
+DEBUG 2025-07-25 13:01:50,637 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 997, in runwda
+DEBUG 2025-07-25 13:01:50,637 webDriverTool.py exec_cmd_until  111     return self.xcuitest(bundle_id, target_bundle_id=target_bundle_id,
+DEBUG 2025-07-25 13:01:50,637 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 1034, in xcuitest
+DEBUG 2025-07-25 13:01:50,638 webDriverTool.py exec_cmd_until  111     x1 = self._connect_testmanagerd_lockdown()
+DEBUG 2025-07-25 13:01:50,638 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 802, in _connect_testmanagerd_lockdown
+DEBUG 2025-07-25 13:01:50,638 webDriverTool.py exec_cmd_until  111     conn = self.start_service(
+DEBUG 2025-07-25 13:01:50,638 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 503, in start_service
+DEBUG 2025-07-25 13:01:50,638 webDriverTool.py exec_cmd_until  111     self.mount_developer_image()
+DEBUG 2025-07-25 13:01:50,638 webDriverTool.py exec_cmd_until  111   File "/opt/miniconda3/envs/performance/lib/python3.9/site-packages/tidevice/_device.py", line 674, in mount_developer_image
+DEBUG 2025-07-25 13:01:50,638 webDriverTool.py exec_cmd_until  111     raise ServiceError("DeveloperImage not found")
+DEBUG 2025-07-25 13:01:50,638 webDriverTool.py exec_cmd_until  111 tidevice.exceptions.ServiceError: DeveloperImage not found
+INFO  2025-07-25 13:01:51,676 webDriverTool.py listen_port     564 [52805] tidevice -u "00008110-001969463C33801E" relay 50156 8100
+WARNI 2025-07-25 13:01:52,683 webDriverTool.py wait_for_port_in_use 51  port alive check success: 50156
+INFO  2025-07-25 13:01:53,702 webDriverTool.py print_wda_runner_status 340 xctest_pid: None, alive: False
+INFO  2025-07-25 13:01:53,704 webDriverTool.py print_wda_runner_status 341 iproxy_pid: 52805, alive: True
+INFO  2025-07-25 13:01:53,704 webDriverTool.py print_wda_runner_status 342 port: 50156, inuse: True
+WARNI 2025-07-25 13:01:53,704 iosnative.py _do_start_app   149 第 2 次启动APP, 共3次机会 com.meituan.imeituan-beta
+INFO  2025-07-25 13:01:53,705 iosnative.py _do_start_app   158 environment: {"env_urlScheme": "imeituan://www.meituan.com/messagecenter", "automatorUrl": "https://s3plus.sankuai.com/v1/mss_de6928b9387d43f0b5da79507447e8f2/wegs-data/automator-files/msc/prod", "automatorServer": "wss://mpium-server.sankuai.com/ws/client?sessionId=74589470-6914-11f0-838f-b323f3c94ec2", "msc_automatorUrl": "https://s3plus.sankuai.com/v1/mss_de6928b9387d43f0b5da79507447e8f2/wegs-data/automator-files/msc/prod", "msc_automatorServer": "wss://mpium-server.sankuai.com/ws/client?sessionId=74589470-6914-11f0-838f-b323f3c94ec2", "skipAd": "YES"}
+INFO  2025-07-25 13:01:56,018 iosnative.py _do_start_app   173 美团APP启动成功
+INFO  2025-07-25 13:01:58,588 mixin.py   connect_automator_server 139 Trying to connect automator server ...
+INFO  2025-07-25 13:01:58,887 connection.py _connect        135 Connect successfully
+DEBUG 2025-07-25 13:01:58,887 connection.py ping            168 SEND > {"id":"1b2b8d92-1544-471b-8ec8-f56addefdf12","method":"System.ping","params":{}}
+DEBUG 2025-07-25 13:01:58,929 connection.py _on_message     299 RECV < {"id":"1b2b8d92-1544-471b-8ec8-f56addefdf12","result":{}}
+DEBUG 2025-07-25 13:01:58,930 connection.py send            219 SEND > {"id": "65d3c882-cfb9-45e5-810c-f895cb55095d", "method": "MSCNative.getAutomatorJsStatus", "params": {}, "appId": "003f9bc374244937"}
+DEBUG 2025-07-25 13:01:58,977 connection.py _on_message     299 RECV < {"id":"65d3c882-cfb9-45e5-810c-f895cb55095d","result":{"serviceJS":"finished","pageJS":"finished"}}
+INFO  2025-07-25 13:01:58,977 minitest.py _miniClassSetUp 401 Only native: True, setUpClass complete
+INFO  2025-07-25 13:01:58,979 minitest.py _miniSetUp      472 =========Current case: test_hot_start=========
+INFO  2025-07-25 13:01:58,979 minitest.py _miniSetUp      473 package info: .Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup, case info: StartUpTest.test_hot_start
+INFO  2025-07-25 13:01:58,979 minitest.py _miniSetUp      482 Only native: True, setUp complete
+INFO  2025-07-25 13:01:58,980 startup.py listen_ios_log  502 init usbmux and device ok
+INFO  2025-07-25 13:01:59,043 startup.py listen_ios_log  512 handshake ok: com.apple.syslog_relay
+INFO  2025-07-25 13:01:59,043 startup.py listen_ios_log  525 create file ok: /Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250725130141/test_hot_start/20250725130158978247/logcat/container_time.log
+DEBUG 2025-07-25 13:02:00,986 connection.py send            217 SEND > {"id": "257d2428-c9d0-4622-ac15-1fdc235bcdb4", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/mscPerfTestEnvConfig?destMSCUrl=imeituan%3A//www.meituan.com/msc%3FcheckUpdateUrl%3Dhttps%253A%252F%252Fs3plus.sankuai.com%252Fv1%252Fmss_2044229a1b824dbe990c4a549a07bfec%252Fmsc-fe-internal%252FcheckUpdate%252Fd36089851dccd96aff8c9cc5aecc00ea.json%26reload%3Dtrue%26targetPath%3D%252Fpages%252Forder%252Findex%26appId%3D003f9bc374244937%26launchJSEngineType%3Ddefault&appId=003f9bc374...
+DEBUG 2025-07-25 13:02:01,095 connection.py _on_message     299 RECV < {"id":"257d2428-c9d0-4622-ac15-1fdc235bcdb4","result":{}}
+DEBUG 2025-07-25 13:02:02,104 connection.py send            219 SEND > {"id": "77129e90-d2c8-4866-8052-dd590a36a987", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fd36089851dccd96aff8c9cc5aecc00ea.json&reload=true&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937&launchJSEngineType=default"}, "appId": "003f9bc374244937"}
+DEBUG 2025-07-25 13:02:02,153 connection.py _on_message     299 RECV < {"id":"77129e90-d2c8-4866-8052-dd590a36a987","result":{}}
+DEBUG 2025-07-25 13:02:11,323 connection.py _on_message     299 RECV < {"method":"App.initialized","params":{"version":"0.0.1","id":0.28210476557526376}}
+DEBUG 2025-07-25 13:02:12,160 connection.py send            219 SEND > {"id": "d619f7ed-7265-4519-8a96-5d7cb9da1305", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/homepage"}, "appId": "003f9bc374244937"}
+DEBUG 2025-07-25 13:02:12,207 connection.py _on_message     299 RECV < {"id":"d619f7ed-7265-4519-8a96-5d7cb9da1305","result":{}}
+DEBUG 2025-07-25 13:02:16,682 connection.py _on_message     299 RECV < {"method":"App.initialized","params":{"version":"0.0.1","id":0.28210476557526376}}
+INFO  2025-07-25 13:02:17,211 startup.py listen_ios_log  502 init usbmux and device ok
+INFO  2025-07-25 13:02:17,273 startup.py listen_ios_log  512 handshake ok: com.apple.syslog_relay
+INFO  2025-07-25 13:02:17,273 startup.py listen_ios_log  525 create file ok: /Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250725130141/test_hot_start/20250725130158978247/logcat/container_time.log
+DEBUG 2025-07-25 13:02:19,215 connection.py send            219 SEND > {"id": "bb3e5dc5-1bab-44c4-860e-98cdae93f633", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fd36089851dccd96aff8c9cc5aecc00ea.json&reload=false&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937&launchJSEngineType=default"}, "appId": "003f9bc374244937"}
+DEBUG 2025-07-25 13:02:19,269 connection.py _on_message     299 RECV < {"id":"bb3e5dc5-1bab-44c4-860e-98cdae93f633","result":{}}
+INFO  2025-07-25 13:02:20,384 minitest.py capture         827 capture teardown.png
+INFO  2025-07-25 13:02:21,274 minitest.py capture         827 capture finish.png
+DEBUG 2025-07-25 13:02:21,318 connection.py _on_message     299 RECV < {"method":"App.initialized","params":{"version":"0.0.1","id":0.28210476557526376}}
+DEBUG 2025-07-25 13:02:21,723 minitest.py _miniTearDown   761 =========Current case Down: test_hot_start=========
+INFO  2025-07-25 13:02:21,724 minitest.py capture         827 capture teardown_130221724352.png
+INFO  2025-07-25 13:02:21,943 minitest.py _miniTearDown   771 Only native: True, setUp complete
+WARNI 2025-07-25 13:02:21,950 assertbase.py _teardown_collect 264 Only native mode, skip get APP id and APP nickname
+INFO  2025-07-25 13:02:23,955 session.py run             60  case queue is empty, test complete, release 00008110-001969463C33801E
+INFO  2025-07-25 13:02:23,955 iosnative.py stop_wechat     708 stop native app
+DEBUG 2025-07-25 13:02:25,011 webDriverTool.py remove_iproxy   588 kill -9 `ps -ef|grep "tidevice -u 00008110-001969463C33801E relay"|grep -v grep|grep -v kill|awk '{print $2}'`
+INFO  2025-07-25 13:02:25,011 webDriverTool.py exec_cmd        81  [cmd] exec_cmd kill -9 `ps -ef|grep "tidevice -u 00008110-001969463C33801E relay"|grep -v grep|grep -v kill|awk '{print $2}'`
+ERROR 2025-07-25 13:02:27,022 connection.py destroy         336 断开连接
+INFO  2025-07-25 13:02:27,033 connection.py _ws_run_forever 147 websocket run forever shutdown
+INFO  2025-07-25 13:02:27,232 loader.py  main            616 run session done

@@ -1,0 +1,62 @@
+
+$float-margin:10px;
+
+.test-round-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.round-number {
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1em;
+    background-color: bisque;
+    display: block;
+    width: 100px;
+    padding-top: 10px;
+    transform-origin: 50% 0;
+    transform: translate(-50%, 0) rotate(-45deg);
+}
+
+.round-check {
+    position: absolute;
+    right: 0;
+    top: 0;
+    display: block;
+    margin: 0;
+    padding: 0;
+    margin: $float-margin;
+}
+
+.round-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border: 2px aqua solid;
+    border-radius: 20px;
+    margin: 10px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.round-screen-shot {
+    display: block;
+    height: 300px;
+}
+
+.round-data-container {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.params-data-container {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.round-data-container.success-status.error td {
+    color: red;
+}

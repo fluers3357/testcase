@@ -1,0 +1,79 @@
+{
+    "package": {
+      "appPlatform": "iOS",
+      "packageConfig": {
+        "integrationList": [
+          {
+            "action": "update",
+            "name": "MSC",
+            "type": "branch",
+            "branch": "master"
+          }
+        ]
+      },
+      "description": "MSC综合性能测试"
+    },
+    "messageReceiver": "it_nano,liushuai90",
+    "branch": "master",
+    "containerUrl": "",
+    "pages": [
+      {
+        "name": "拼好饭首页",
+        "type": "webview",
+        "msculr": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Ffe83a849a9667d5deb23a1386b5fe3ad.json&reload=true&mscVersion=1.62.2.7&targetPath=%2Fpages%2Findex%2Findex&appId=3624e0d16e0f4c8a",
+        "tasks": [
+          {
+            "description": "webview—拼好饭首页-冷启动测试",
+            "deviceId": "5848231d9d3af10321cc04e2e7d4ee83f262c614,00008030-000178923AE9802E,00008101-001A10EA0C51001E",
+            "caseName": "test_cold_start",
+            "executeCount": "5"
+          },
+          {
+            "description": "webview—拼好饭首页-预热启动测试",
+            "deviceId": "5848231d9d3af10321cc04e2e7d4ee83f262c614,00008030-000178923AE9802E,00008101-001A10EA0C51001E",
+            "caseName": "test_business_pre_hot_start",
+            "executeCount": "5"
+          }
+        ]
+      },
+      {
+        "name": "小象首页",
+        "type": "webview",
+        "msculr": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F35bfd3950ede289e174ff92d227abfaa.json&reload=true&appId=gh_2f6dc0344214",
+        "tasks": [
+          {
+          "description": "webview-小象首页-冷启动测试",
+          "deviceId": "5848231d9d3af10321cc04e2e7d4ee83f262c614,00008030-000178923AE9802E,00008101-001A10EA0C51001E",
+          "caseName": "test_cold_start",
+          "executeCount": "5"
+          }
+        ]
+        },
+      {
+        "name": "订单列表页",
+        "type": "native",
+        "msculr": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Ff9bdce43d3ceca7ffd2076001e08bb11.json&reload=true&mscVersion=1.62.2.7&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937",
+        "tasks": [
+          {
+            "description": "native-订单列表页-冷启动测试",
+            "deviceId": "5848231d9d3af10321cc04e2e7d4ee83f262c614,00008030-000178923AE9802E,00008101-001A10EA0C51001E",
+            "caseName": "test_cold_start",
+            "executeCount": "5"
+          }
+        ]
+      },
+      {
+        "name": "医药商详页",
+        "type": "native",
+        "msculr": "imeituan://www.meituan.com/msc?appId=61cbdaae3b504b9b&targetPath=%2Fsub-packages%2Fchannel%2Fstandard-detail%2Findex%3Fspu_id%3D13549259959%26poi_id%3D-100%26poi_id_str%3Dh--JyJAPfCpq0mUFPHybAgI%26sku_id%3D20357793695%26upc_code%3D6923848600727%26sp_id%3D23%26page_source%3Ddrug_home_page%26is_o2o%3Dtrue%26is_top%3Dtrue&mscNetworkMockMode=all",
+        "tasks": [
+          {
+            "description": "native-医药商详页-冷启动测试",
+            "deviceId": "5848231d9d3af10321cc04e2e7d4ee83f262c614,00008030-000178923AE9802E,00008101-001A10EA0C51001E",
+            "caseName": "test_cold_start",
+            "executeCount": "5"
+          }
+        ]
+      }
+    ]
+  }

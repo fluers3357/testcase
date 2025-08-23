@@ -1,0 +1,16 @@
+INFO  2025-07-21 17:19:59,984 minitest.py _miniSetUp      384 =========Current case: test_cold_start=========
+INFO  2025-07-21 17:19:59,984 minitest.py _miniSetUp      385 package info: .Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup, case info: StartUpTest.test_cold_start
+INFO  2025-07-21 17:19:59,984 minitest.py _miniSetUp      394 Only native: True, setUp complete
+DEBUG 2025-07-21 17:20:28,180 connection.py send            219 SEND > {"id":"ebe2c2d9-a11b-41e4-a363-371bb6aa2b91","method":"MSCNative.openUrl","params":{"url":"imeituan://www.meituan.com/msc?appId=app_1732501268192&checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F9c8cbb260afcbaf61127cd6771547bc7.json&targetPath=%2Fpages%2Forder%2Findex&reload=false&mscVersion=1.61.7.2&enableBlink=true&enableNativeDom=true"}}
+DEBUG 2025-07-21 17:20:28,229 connection.py _on_message     297 RECV < {"id":"ebe2c2d9-a11b-41e4-a363-371bb6aa2b91","result":{}}
+INFO  2025-07-21 17:20:31,807 minitest.py capture         700 capture teardown.png
+INFO  2025-07-21 17:20:32,118 minitest.py capture         700 capture teardown.png
+INFO  2025-07-21 17:20:32,394 minitest.py capture         700 capture teardown.png
+WARNI 2025-07-21 17:21:11,493 mixin.py   stop            383 kill ps $22819
+ERROR 2025-07-21 17:21:11,497 mixin.py   stop            379 log_name: container_time not exists
+WARNI 2025-07-21 17:21:11,498 mixin.py   stop            392 logs_dict has no container_time
+WARNI 2025-07-21 17:21:11,498 mixin.py   stop            397 logs_file_dict has no container_time
+INFO  2025-07-21 17:21:13,797 minitest.py capture         700 capture finish.png
+DEBUG 2025-07-21 17:21:14,218 minitest.py _miniTearDown   641 =========Current case Down: test_cold_start=========
+INFO  2025-07-21 17:21:14,219 minitest.py _miniTearDown   649 Only native: True, setUp complete
+WARNI 2025-07-21 17:21:14,225 assertbase.py _teardown_collect 272 Only native mode, skip get APP id and APP nickname

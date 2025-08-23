@@ -1,0 +1,14 @@
+for ( ... ) #循环抓取文件
+do
+	抓取perfetto/systrace文件
+	获取文件名$FileName，文件路径(包括文件名)$FilePath
+	echo $FileName >> Analyze.txt #向Analyze.txt中写入文件名
+	./trace_processor --pre-metrics meituan_startup.sql --run-metrics base_info.sql,jarvis_info.sql $FilePath 1>> Analyze.txt #向Analyze.txt中写入文件分析结果
+	压缩抓取文件
+done
+# 抓取文件完毕
+java -jar SystraceAssistant.jar --analyze Analyze.txt > SummaryA.csv #将分析进行汇总，写入Summary.csv
+
+... #同样的方式获得SummaryB.csv。SummaryA是基准包的数据，SummaryB是测试包的数据。
+
+java -jar SystraceAssistant.jar --compare SummaryA.csv SummaryB.csv > 对照结果.csv #将基准包与对照包的数据进行对比，将结果写入 对照结果.csv

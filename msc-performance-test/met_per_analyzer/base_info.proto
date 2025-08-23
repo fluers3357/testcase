@@ -1,0 +1,36 @@
+syntax = "proto2";
+
+package perfetto.protos;
+
+import "protos/perfetto/metrics/metrics.proto";
+
+message ThreadInfo{
+	optional uint32 Unique_Thread_ID = 1;
+	optional uint32 Real_Thread_ID = 2;
+	optional string Thread_Name = 3;
+	optional float CPU_Time = 4;
+	optional float CPU_Time_Percentage = 5;
+}
+
+message ThreadList{
+	repeated ThreadInfo thread_info = 1;
+}
+
+message StateInfo{
+	optional string State_Name = 1;
+	optional float State_Time = 2;
+}
+
+message Summary{
+	optional float Startup_Time = 1;
+	repeated StateInfo state_info = 2;
+}
+
+message BaseInfo{
+	optional ThreadList thread_info = 1;
+	optional Summary main_thread_slice_sum = 2;
+}
+
+extend TraceMetrics{
+	optional BaseInfo base_info = 450;
+}

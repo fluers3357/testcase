@@ -1,0 +1,44 @@
+{
+  "package": {
+    "appPlatform": "Android",
+    "description": "MSC综合性能测试"
+  },
+  "messageReceiver": "it_nano,liushuai90",
+  "branch": "master",
+  "containerUrl": "",
+  "pages": [
+    {
+      "name": "拼好饭首页",
+      "type": "webview",
+      "msculr": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Ffe83a849a9667d5deb23a1386b5fe3ad.json&reload=true&mscVersion=1.62.2.7&targetPath=%2Fpages%2Findex%2Findex&appId=3624e0d16e0f4c8a",
+      "tasks": [
+        {
+          "description": "webview—拼好饭首页-冷启动测试",
+          "deviceId": "5c4e7896",
+          "caseName": "test_cold_start",
+          "executeCount": "5"
+        },
+        {
+          "description": "webview—拼好饭首页-预热启动测试",
+          "deviceId": "281b5c5f9805",
+          "caseName": "test_business_pre_hot_start",
+          "executeCount": "5"
+        }
+      ]
+    },
+    
+    {
+      "name": "订单列表页",
+      "type": "native",
+      "msculr": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Ff9bdce43d3ceca7ffd2076001e08bb11.json&reload=true&mscVersion=1.62.2.7&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937",
+      "tasks": [
+        {
+          "description": "native-订单列表页-冷启动测试",
+          "deviceId": "H4K0221120002650",
+          "caseName": "test_cold_start",
+          "executeCount": "5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+INFO  2025-07-29 17:38:19,505 minitest.py _miniSetUp      472 =========Current case: test_env_config=========
+INFO  2025-07-29 17:38:19,505 minitest.py _miniSetUp      473 package info: .Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup, case info: StartUpTest.test_env_config
+INFO  2025-07-29 17:38:19,506 minitest.py _miniSetUp      482 Only native: True, setUp complete
+DEBUG 2025-07-29 17:38:19,631 connection.py send            219 SEND > {"id": "d3db7f7e-facd-4c6e-ba54-999a8cbbefa6", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/msc/debug?msc_test_disable_pre_load=true&msc_perf_test=true"}, "appId": "74ae616c2723460b"}
+DEBUG 2025-07-29 17:38:19,716 connection.py _on_message     299 RECV < {"id":"d3db7f7e-facd-4c6e-ba54-999a8cbbefa6","result":{}}
+DEBUG 2025-07-29 17:38:39,891 connection.py send            219 SEND > {"id": "69b239e9-c59c-4db7-98c9-bb10718bbe26", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/mrn?mrn_biz=travel&mrn_entry=qrconfig&mrn_component=qrconfig&encode=eJxNi0EOwiAQRe_y1yzAGGPYegAPYFxggToJhWbAKDa9e6eunM1k3ntzW0DZhw_sQaH1OcCi0pgpQ4mJBXaBG4byyk3UUe9jtMgf4n4pfv85nwTNrtZ3YS_31P7SZ5uuMSbKUmqFB31lr9IzFabWYY0RXgOTS7DRpRrW-wZ36S_d"}, "appId": "74ae616c2723460b"}
+DEBUG 2025-07-29 17:38:39,983 connection.py _on_message     299 RECV < {"id":"69b239e9-c59c-4db7-98c9-bb10718bbe26","result":{}}
+INFO  2025-07-29 17:38:49,990 minitest.py capture         827 capture pillow_login_success_2025-07-29_17-38-49.png
+DEBUG 2025-07-29 17:38:49,990 androidnative.py screen_shot     277 begin to screenshot
+ERROR 2025-07-29 17:38:50,601 mixin.py   stop            511 log_name: container_time not exists
+WARNI 2025-07-29 17:38:50,601 mixin.py   stop            524 logs_dict has no container_time
+WARNI 2025-07-29 17:38:50,601 mixin.py   stop            529 logs_file_dict has no container_time
+DEBUG 2025-07-29 17:38:50,652 minitest.py _miniTearDown   761 =========Current case Down: test_env_config=========
+INFO  2025-07-29 17:38:50,652 minitest.py capture         827 capture teardown.png
+DEBUG 2025-07-29 17:38:50,652 androidnative.py screen_shot     277 begin to screenshot
+INFO  2025-07-29 17:38:51,076 minitest.py _miniTearDown   771 Only native: True, setUp complete
+WARNI 2025-07-29 17:38:51,081 assertbase.py _teardown_collect 264 Only native mode, skip get APP id and APP nickname

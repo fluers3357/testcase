@@ -1,0 +1,11 @@
+INFO  2025-07-21 17:15:56,149 minitest.py _miniSetUp      384 =========Current case: test_env_config=========
+INFO  2025-07-21 17:15:56,149 minitest.py _miniSetUp      385 package info: .Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup, case info: StartUpTest.test_env_config
+INFO  2025-07-21 17:15:56,149 minitest.py _miniSetUp      394 Only native: True, setUp complete
+DEBUG 2025-07-21 17:15:56,273 connection.py send            219 SEND > {"id":"9fe3f78e-2d85-4762-be59-4760b6f7f4b0","method":"MSCNative.openUrl","params":{"url":"imeituan://www.meituan.com/msc/debug?msc_test_disable_pre_load=true&msc_perf_test=true"}}
+DEBUG 2025-07-21 17:15:56,381 connection.py _on_message     297 RECV < {"id":"9fe3f78e-2d85-4762-be59-4760b6f7f4b0","result":{}}
+ERROR 2025-07-21 17:16:16,541 mixin.py   stop            379 log_name: container_time not exists
+WARNI 2025-07-21 17:16:16,543 mixin.py   stop            392 logs_dict has no container_time
+WARNI 2025-07-21 17:16:16,543 mixin.py   stop            397 logs_file_dict has no container_time
+DEBUG 2025-07-21 17:16:16,721 minitest.py _miniTearDown   641 =========Current case Down: test_env_config=========
+INFO  2025-07-21 17:16:16,721 minitest.py _miniTearDown   649 Only native: True, setUp complete
+WARNI 2025-07-21 17:16:16,733 assertbase.py _teardown_collect 272 Only native mode, skip get APP id and APP nickname

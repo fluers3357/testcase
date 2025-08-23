@@ -1,0 +1,18 @@
+syntax = "proto2";
+
+package perfetto.protos;
+
+import "protos/perfetto/metrics/metrics.proto";
+
+message JarvisMethod{
+	optional string Name = 1;
+	optional uint32 Frequency = 2;
+	optional float Total_Time = 3;
+	optional float Running_Time = 5;
+	optional float S_Time = 6;
+	optional float D_Time = 7;
+}
+
+extend TraceMetrics{
+	repeated JarvisMethod jarvis_info = 452;
+}

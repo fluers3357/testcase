@@ -1,0 +1,26 @@
+INFO  2025-07-25 13:01:58,979 minitest.py _miniSetUp      472 =========Current case: test_hot_start=========
+INFO  2025-07-25 13:01:58,979 minitest.py _miniSetUp      473 package info: .Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup, case info: StartUpTest.test_hot_start
+INFO  2025-07-25 13:01:58,979 minitest.py _miniSetUp      482 Only native: True, setUp complete
+INFO  2025-07-25 13:01:58,980 startup.py listen_ios_log  502 init usbmux and device ok
+INFO  2025-07-25 13:01:59,043 startup.py listen_ios_log  512 handshake ok: com.apple.syslog_relay
+INFO  2025-07-25 13:01:59,043 startup.py listen_ios_log  525 create file ok: /Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250725130141/test_hot_start/20250725130158978247/logcat/container_time.log
+DEBUG 2025-07-25 13:02:00,986 connection.py send            217 SEND > {"id": "257d2428-c9d0-4622-ac15-1fdc235bcdb4", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/mscPerfTestEnvConfig?destMSCUrl=imeituan%3A//www.meituan.com/msc%3FcheckUpdateUrl%3Dhttps%253A%252F%252Fs3plus.sankuai.com%252Fv1%252Fmss_2044229a1b824dbe990c4a549a07bfec%252Fmsc-fe-internal%252FcheckUpdate%252Fd36089851dccd96aff8c9cc5aecc00ea.json%26reload%3Dtrue%26targetPath%3D%252Fpages%252Forder%252Findex%26appId%3D003f9bc374244937%26launchJSEngineType%3Ddefault&appId=003f9bc374...
+DEBUG 2025-07-25 13:02:01,095 connection.py _on_message     299 RECV < {"id":"257d2428-c9d0-4622-ac15-1fdc235bcdb4","result":{}}
+DEBUG 2025-07-25 13:02:02,104 connection.py send            219 SEND > {"id": "77129e90-d2c8-4866-8052-dd590a36a987", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fd36089851dccd96aff8c9cc5aecc00ea.json&reload=true&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937&launchJSEngineType=default"}, "appId": "003f9bc374244937"}
+DEBUG 2025-07-25 13:02:02,153 connection.py _on_message     299 RECV < {"id":"77129e90-d2c8-4866-8052-dd590a36a987","result":{}}
+DEBUG 2025-07-25 13:02:11,323 connection.py _on_message     299 RECV < {"method":"App.initialized","params":{"version":"0.0.1","id":0.28210476557526376}}
+DEBUG 2025-07-25 13:02:12,160 connection.py send            219 SEND > {"id": "d619f7ed-7265-4519-8a96-5d7cb9da1305", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/homepage"}, "appId": "003f9bc374244937"}
+DEBUG 2025-07-25 13:02:12,207 connection.py _on_message     299 RECV < {"id":"d619f7ed-7265-4519-8a96-5d7cb9da1305","result":{}}
+DEBUG 2025-07-25 13:02:16,682 connection.py _on_message     299 RECV < {"method":"App.initialized","params":{"version":"0.0.1","id":0.28210476557526376}}
+INFO  2025-07-25 13:02:17,211 startup.py listen_ios_log  502 init usbmux and device ok
+INFO  2025-07-25 13:02:17,273 startup.py listen_ios_log  512 handshake ok: com.apple.syslog_relay
+INFO  2025-07-25 13:02:17,273 startup.py listen_ios_log  525 create file ok: /Users/symbian/Desktop/code/nano/msc-performance-test/outputs/20250725130141/test_hot_start/20250725130158978247/logcat/container_time.log
+DEBUG 2025-07-25 13:02:19,215 connection.py send            219 SEND > {"id": "bb3e5dc5-1bab-44c4-860e-98cdae93f633", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fd36089851dccd96aff8c9cc5aecc00ea.json&reload=false&targetPath=%2Fpages%2Forder%2Findex&appId=003f9bc374244937&launchJSEngineType=default"}, "appId": "003f9bc374244937"}
+DEBUG 2025-07-25 13:02:19,269 connection.py _on_message     299 RECV < {"id":"bb3e5dc5-1bab-44c4-860e-98cdae93f633","result":{}}
+INFO  2025-07-25 13:02:20,384 minitest.py capture         827 capture teardown.png
+INFO  2025-07-25 13:02:21,274 minitest.py capture         827 capture finish.png
+DEBUG 2025-07-25 13:02:21,318 connection.py _on_message     299 RECV < {"method":"App.initialized","params":{"version":"0.0.1","id":0.28210476557526376}}
+DEBUG 2025-07-25 13:02:21,723 minitest.py _miniTearDown   761 =========Current case Down: test_hot_start=========
+INFO  2025-07-25 13:02:21,724 minitest.py capture         827 capture teardown_130221724352.png
+INFO  2025-07-25 13:02:21,943 minitest.py _miniTearDown   771 Only native: True, setUp complete
+WARNI 2025-07-25 13:02:21,950 assertbase.py _teardown_collect 264 Only native mode, skip get APP id and APP nickname

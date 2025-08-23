@@ -1,0 +1,13 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    // justify-content: flex-start;
+    align-items: flex-start
+    
+}
+
+.warning-banner {
+    color: red;
+    font-size: xx-large;
+    font-weight: bold;
+}

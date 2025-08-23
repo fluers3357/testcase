@@ -1,0 +1,28 @@
+INFO  2025-07-29 17:46:49,246 minitest.py _miniSetUp      472 =========Current case: test_cold_start=========
+INFO  2025-07-29 17:46:49,246 minitest.py _miniSetUp      473 package info: .Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup, case info: StartUpTest.test_cold_start
+INFO  2025-07-29 17:46:49,246 minitest.py _miniSetUp      482 Only native: True, setUp complete
+INFO  2025-07-29 17:47:14,408 androidnative.py logcat          420 开始第1次尝试启动logcat监听，设备: 47cc8050
+INFO  2025-07-29 17:47:14,479 androidnative.py logcat          442 成功清空设备47cc8050的logcat缓存
+INFO  2025-07-29 17:47:14,479 androidnative.py logcat          460 尝试执行命令: adb -s 47cc8050 logcat
+INFO  2025-07-29 17:47:14,986 androidnative.py logcat          473 命令测试成功: adb -s 47cc8050 logcat
+INFO  2025-07-29 17:47:14,987 mixin.py   log_cat         327 启动logcat进程，命令: adb -s 47cc8050 logcat
+INFO  2025-07-29 17:47:14,993 mixin.py   log_cat         330 logcat进程已启动，PID: 35323
+DEBUG 2025-07-29 17:47:17,418 connection.py send            219 SEND > {"id": "24e7927d-17d7-4080-894e-1914c9fb3767", "method": "MSCNative.openUrl", "params": {"url": "imeituan://www.meituan.com/msc?checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2Fc97d72e227fd318fbdbd044e550750fd.json&targetPath=%2Fpackages%2Fexplosive-product%2Findex&reload=false&appId=74ae616c2723460b"}, "appId": "74ae616c2723460b"}
+DEBUG 2025-07-29 17:47:17,533 connection.py _on_message     299 RECV < {"id":"24e7927d-17d7-4080-894e-1914c9fb3767","result":{}}
+INFO  2025-07-29 17:47:21,422 minitest.py capture         827 capture teardown.png
+DEBUG 2025-07-29 17:47:21,422 androidnative.py screen_shot     277 begin to screenshot
+INFO  2025-07-29 17:47:23,896 mixin.py   stop            506 已停止logcat自动重启机制: container_time
+WARNI 2025-07-29 17:47:23,896 mixin.py   stop            515 kill ps $35323
+INFO  2025-07-29 17:47:23,896 mixin.py   stop            506 已停止logcat自动重启机制: container_time
+ERROR 2025-07-29 17:47:23,896 mixin.py   stop            511 log_name: container_time not exists
+WARNI 2025-07-29 17:47:23,896 mixin.py   stop            524 logs_dict has no container_time
+WARNI 2025-07-29 17:47:23,896 mixin.py   stop            529 logs_file_dict has no container_time
+WARNI 2025-07-29 17:47:23,896 mixin.py   log_cat         409 logcat进程非正常退出: PID=35323, 返回码=-9, 持续时间=8.90秒, 处理日志行数=3272
+INFO  2025-07-29 17:47:23,897 androidnative.py logcat          487 logcat监听启动成功，设备: 47cc8050
+INFO  2025-07-29 17:47:24,062 minitest.py capture         827 capture finish.png
+DEBUG 2025-07-29 17:47:24,062 androidnative.py screen_shot     277 begin to screenshot
+DEBUG 2025-07-29 17:47:24,752 minitest.py _miniTearDown   761 =========Current case Down: test_cold_start=========
+INFO  2025-07-29 17:47:24,753 minitest.py capture         827 capture teardown_174724753057.png
+DEBUG 2025-07-29 17:47:24,753 androidnative.py screen_shot     277 begin to screenshot
+INFO  2025-07-29 17:47:25,223 minitest.py _miniTearDown   771 Only native: True, setUp complete
+WARNI 2025-07-29 17:47:25,227 assertbase.py _teardown_collect 264 Only native mode, skip get APP id and APP nickname

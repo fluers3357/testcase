@@ -1,0 +1,42 @@
+{
+  "data": {
+    "BJ_CategoryEndRendering": 1029,
+    "BJ_GTabBarInitStart": 564,
+    "BJ_GTabBarViewDidAppearStart": 1251,
+    "BJ_GTabBarViewDidLoadStart": 567,
+    "BJ_HomePageContainerInitStart": 627,
+    "BJ_HomePageContainerViewDidAppearStart": 1277,
+    "BJ_HomePageContainerViewDidLoadStart": 779,
+    "BJ_HomePageContentInitStart": 628,
+    "BJ_HomePageContentViewDidAppearStart": 1299,
+    "BJ_HomePageContentViewDidLoadStart": 919,
+    "BJ_LoadCategoryCachedDataEnd": 649,
+    "BJ_TabbarUpdateDataEnd": 708,
+    "FirstObjcLoad": 238,
+    "ForegroundBegin": 757,
+    "ForegroundEnd": 767,
+    "ForegroundPart1": 757,
+    "ForegroundPart2": 758,
+    "FoundationBegin": 410,
+    "FoundationEnd": 757,
+    "FoundationPart1": 417,
+    "FoundationPart2": 460,
+    "FoundationPart3": 548,
+    "FoundationPart4": 559,
+    "HomePageInitAfter": 755,
+    "HomePageInitBefore": 559,
+    "LaunchCompleted": 1251,
+    "mainMethodCalled": 300,
+    "MTAppDelegateInit": 339,
+    "total": 1299
+  },
+  "tags": {
+    "advert": "0",
+    "is_first": "0",
+    "launch_type": "cold",
+    "lowpower_enabled": "0",
+    "page_version": "v1",
+    "source": "metrics"
+  },
+  "type": "startup"
+}

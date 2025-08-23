@@ -1,0 +1,37 @@
+// 导入 MTD 组件库的样式文件
+@import '@ss/mtd-react/lib/style/index.scss';
+
+.App {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+td,
+th,
+table {
+    border: 1px solid #ebeef5;
+    border-collapse: collapse;
+    border-spacing: 0;
+    background-color: #fff;
+    color: #303133;
+    transition: .3s;
+    padding: 10px 20px;
+}
+
+table {
+    border-radius: 4px;
+    margin: auto;
+}
+
+.link {
+    color: #0A70F5;
+    transition: color .3s;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.warn {
+    color: #ffa500;
+}

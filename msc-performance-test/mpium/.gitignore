@@ -1,0 +1,13 @@
+.vscode
+__pycache__
+outputs
+.DS_Store
+mpium.egg-info
+/dist
+image
+__test__
+build
+reports
+.idea
+jest_miniprogram_coverage
+jest_miniprogram_result

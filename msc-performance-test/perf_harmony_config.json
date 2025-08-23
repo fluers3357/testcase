@@ -1,0 +1,29 @@
+{
+    "platform": "harmony",
+    "use_push": false,
+    "app": "msc",
+    "http": true,
+    "auto_relaunch": false,
+    "project_path": "imeituan://www.meituan.com/msc?appId=69924849818a4a2e&targetPath=%2Fsub-trade%2Frestaurant%2Frestaurant%3Fpoi_id%3D1018574273259351%26poi_id_str%3DYpiWcWbxpHa4OLOYKQn9bwI",
+    "enable_app_log": true,
+    "only_native": true,
+    "transfer_appid": "msc_demo",
+    "transfer_url": "imeituan://www.meituan.com/mscdebug/index",
+    "request_timeout": 120,
+    "device_desire": {
+        "serial": "2CM0223B06003139",
+        "device_info": {
+            "bundle_name": "com.sankuai.hmeituan",
+            "ability_name": "EntryAbility"
+        }
+    },
+    "task_desc": "酒店详情页",
+    "os_type": "harmony",
+    "device_type": "通用机型",
+    "device_desc": "Harmony 通用机型",
+    "device_id": "2CM0223B06003139",
+    "use_mtwebview": "",
+    "group": "test",
+    "round": 0,
+    "pre_launch_url": null
+}

@@ -1,0 +1,44 @@
+{
+    "platform": "iOS",
+    "use_push": false,
+    "app": "msc",
+    "auto_relaunch": true,
+    "transfer_appid": "948310208c7f4d4d",
+    "project_path": "imeituan://www.meituan.com/msc?appId=app_1732501268192&checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F9c8cbb260afcbaf61127cd6771547bc7.json&targetPath=%2Fpages%2Forder%2Findex&reload=true&mscVersion=1.49.4",
+    "enable_app_log": true,
+    "no_click_alert": true,
+    "only_native": true,
+    "device_desire": {
+        "device_info": {
+            "udid": "df121e481f8cc7680babb4b985a26a15e490c382",
+            "bundle_id": "com.meituan.imeituan-beta",
+            "model": "iPhone 8",
+            "version": "13.1.2",
+            "name": "iPhone8"
+        }
+    },
+    "pre_launch_url": null,
+    "os_type": "ios",
+    "device_type": "中端",
+    "test_count": 0,
+    "list_action_config": [
+        [
+            "scroll",
+            "up",
+            2000,
+            10
+        ],
+        [
+            "scroll",
+            "down",
+            500,
+            5
+        ]
+    ],
+    "list_time_dic": {
+        "8000": 4,
+        "5000": 3.5,
+        "2000": 3,
+        "500": 2.5
+    }
+}

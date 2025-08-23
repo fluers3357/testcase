@@ -1,0 +1,225 @@
+DEBUG 2025-07-21 17:15:44,398 loader.py  load_from_case_name 140 Loading Case: MSCTest.Performance.startup.test_env_config
+DEBUG 2025-07-21 17:15:44,559 loader.py  load_from_case_name 145 put case[test_env_config] into queue
+INFO  2025-07-21 17:15:44,559 miniconfig.py from_file       82  load config from perf_android_config.json
+INFO  2025-07-21 17:15:44,587 loader.py  run_session     252 start session with fork mode 
+{'base_dir': '/Users/symbian/Desktop/code/nano/msc-performance-test', 'platform': 'android', 'app': 'msc', 'debug_mode': 'debug', 'close_ide': False, 'case_capture': True, 'assert_capture': True, 'auto_relaunch': False, 'device_desire': {'serial': '47cc8050', 'device_info': {'package_name': 'com.sankuai.meituan'}, 'android_native_driver': 'appium', 'appium_server_url': 'http://localhost:12763/wd/hub', 'appium_session_id': '097d3b31-9844-474f-8865-5127d7d1073a'}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 120, 'use_push': False, 'full_reset': False, 'outputs': None, 'enable_app_log': True, 'enable_network_panel': False, 'project_path': 'imeituan://www.meituan.com/msc?appId=app_1732501268192&checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F9c8cbb260afcbaf61127cd6771547bc7.json&targetPath=%2Fpages%2Forder%2Findex&reload=true&mscVersion=1.61.7.2&enableBlink=true&enableNativeDom=true', 'dev_tool_path': None, 'test_port': 9420, 'mock_native_modal': None, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'http': True, 'only_native': True, 'transfer_appid': 'msc_demo', 'transfer_url': 'imeituan://www.meituan.com/msc/debug', 'desired_caps': {'platformName': 'Android', 'platformVersion': '10', 'deviceName': 'Android', 'udid': '47cc8050', 'appPackage': 'com.sankuai.meituan', 'appActivity': 'com.meituan.android.pt.homepage.activity.MainActivity', 'noReset': True, 'androidInstallTimeout': 600000, 'adbExecTimeout': 180000, 'newCommandTimeout': 180000, 'autoLaunch': False, 'optionalIntentArguments': '--es signin YES --es account 40000010 --es password mt40000010 --es countryCode 44 --es skipAd YES --es isUITest YES --es t3Mock Yes'}, 'pre_launch_url': 'imeituan://www.meituan.com/msc/debug?msc_test_disable_pre_load=true&msc_perf_test=true', 'task_desc': '启动测试', 'os_type': 'android', 'device_type': '高端', 'device_desc': 'Android 高端', 'device_id': '47cc8050', 'use_mtwebview': '', 'group': 'pre_launch', 'round': -1}
+
+DEBUG 2025-07-21 17:15:45,337 minitest.py _miniClassSetUp 314 =====================
+DEBUG 2025-07-21 17:15:45,337 minitest.py _miniClassSetUp 315 Testing class：StartUpTest
+DEBUG 2025-07-21 17:15:45,337 minitest.py _miniClassSetUp 316 =====================
+INFO  2025-07-21 17:15:45,600 androidnative.py __init__        47  android_native_driver use appium
+INFO  2025-07-21 17:15:45,694 appiumdriver.py create_appium_driver 95  create appium driver by: device_id=47cc8050 server_url=http://localhost:12763/wd/hub session_id=097d3b31-9844-474f-8865-5127d7d1073a caps=None
+INFO  2025-07-21 17:15:45,725 mixin.py   init_connection_info 110 client_url:  imeituan://www.meituan.com/msc/debug?automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D48940f80-6613-11f0-838f-b323f3c94ec2&automatorUrl=&msc_automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D48940f80-6613-11f0-838f-b323f3c94ec2&msc_automatorUrl=
+INFO  2025-07-21 17:15:45,725 mixin.py   connect_automator_server 122 Trying to connect automator server ...
+INFO  2025-07-21 17:15:45,725 mixin.py   connect_automator_server 123 ws://mpium-server.sankuai.com/ws/driver?sessionId=48940f80-6613-11f0-838f-b323f3c94ec2
+INFO  2025-07-21 17:15:46,090 connection.py _connect        143 Connect successfully
+INFO  2025-07-21 17:15:46,131 androidnative.py start_wechat    161 stop app com.sankuai.meituan
+INFO  2025-07-21 17:15:47,136 androidnative.py start_wechat    166 adb command: am start -p com.sankuai.meituan -d 'imeituan://www.meituan.com/msc/debug?automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D48940f80-6613-11f0-838f-b323f3c94ec2&automatorUrl=&msc_automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D48940f80-6613-11f0-838f-b323f3c94ec2&msc_automatorUrl='
+INFO  2025-07-21 17:15:47,136 androidnative.py start_wechat    170 第1次启动App com.sankuai.meituan
+DEBUG 2025-07-21 17:15:53,915 androidnative.py start_wechat    180 即将开始检查App是否启动成功
+DEBUG 2025-07-21 17:15:54,497 androidnative.py start_wechat    199 即将开始检查连接是否通畅
+DEBUG 2025-07-21 17:15:54,497 connection.py ping            174 SEND > {"id":"04a2c8b6-269e-4d24-88f7-0945b74f87e6","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:15:56,112 connection.py _on_message     297 RECV < {"id":"04a2c8b6-269e-4d24-88f7-0945b74f87e6","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:15:56,113 connection.py ping            174 SEND > {"id":"e70f5300-74ca-42b7-aca5-73dab32050a6","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:15:56,147 connection.py _on_message     297 RECV < {"id":"e70f5300-74ca-42b7-aca5-73dab32050a6","method":"System.ping","params":{}}
+INFO  2025-07-21 17:15:56,147 androidnative.py start_wechat    224 启动美团APP成功
+INFO  2025-07-21 17:15:56,148 minitest.py _miniClassSetUp 326 Only native: True, setUpClass complete
+INFO  2025-07-21 17:15:56,149 minitest.py _miniSetUp      384 =========Current case: test_env_config=========
+INFO  2025-07-21 17:15:56,149 minitest.py _miniSetUp      385 package info: .Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup, case info: StartUpTest.test_env_config
+INFO  2025-07-21 17:15:56,149 minitest.py _miniSetUp      394 Only native: True, setUp complete
+DEBUG 2025-07-21 17:15:56,273 connection.py send            219 SEND > {"id":"9fe3f78e-2d85-4762-be59-4760b6f7f4b0","method":"MSCNative.openUrl","params":{"url":"imeituan://www.meituan.com/msc/debug?msc_test_disable_pre_load=true&msc_perf_test=true"}}
+DEBUG 2025-07-21 17:15:56,381 connection.py _on_message     297 RECV < {"id":"9fe3f78e-2d85-4762-be59-4760b6f7f4b0","result":{}}
+ERROR 2025-07-21 17:16:16,541 mixin.py   stop            379 log_name: container_time not exists
+WARNI 2025-07-21 17:16:16,543 mixin.py   stop            392 logs_dict has no container_time
+WARNI 2025-07-21 17:16:16,543 mixin.py   stop            397 logs_file_dict has no container_time
+DEBUG 2025-07-21 17:16:16,721 minitest.py _miniTearDown   641 =========Current case Down: test_env_config=========
+INFO  2025-07-21 17:16:16,721 minitest.py _miniTearDown   649 Only native: True, setUp complete
+WARNI 2025-07-21 17:16:16,733 assertbase.py _teardown_collect 272 Only native mode, skip get APP id and APP nickname
+INFO  2025-07-21 17:16:18,736 session.py run             68  case queue is empty, test complete, release None
+INFO  2025-07-21 17:16:18,736 androidnative.py stop_wechat     257 stop native app
+ERROR 2025-07-21 17:16:18,851 connection.py destroy         334 断开连接
+INFO  2025-07-21 17:16:18,855 connection.py _ws_run_forever 157 websocket run forever shutdown
+DEBUG 2025-07-21 17:16:31,231 loader.py  load_from_case_name 140 Loading Case: MSCTest.Performance.startup.test_cold_start
+DEBUG 2025-07-21 17:16:31,369 loader.py  load_from_case_name 145 put case[test_cold_start] into queue
+INFO  2025-07-21 17:16:31,369 miniconfig.py from_file       82  load config from perf_android_config.json
+INFO  2025-07-21 17:16:31,380 loader.py  run_session     252 start session with fork mode 
+{'base_dir': '/Users/symbian/Desktop/code/nano/msc-performance-test', 'platform': 'android', 'app': 'msc', 'debug_mode': 'debug', 'close_ide': False, 'case_capture': True, 'assert_capture': True, 'auto_relaunch': False, 'device_desire': {'serial': '47cc8050', 'device_info': {'package_name': 'com.sankuai.meituan'}, 'android_native_driver': 'appium', 'appium_server_url': 'http://localhost:12763/wd/hub', 'appium_session_id': '097d3b31-9844-474f-8865-5127d7d1073a'}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 120, 'use_push': False, 'full_reset': False, 'outputs': None, 'enable_app_log': True, 'enable_network_panel': False, 'project_path': 'imeituan://www.meituan.com/msc?appId=app_1732501268192&checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F9c8cbb260afcbaf61127cd6771547bc7.json&targetPath=%2Fpages%2Forder%2Findex&reload=true&mscVersion=1.61.7.2&enableBlink=true&enableNativeDom=true', 'dev_tool_path': None, 'test_port': 9420, 'mock_native_modal': None, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'http': True, 'only_native': True, 'transfer_appid': 'msc_demo', 'transfer_url': 'imeituan://www.meituan.com/msc/debug', 'desired_caps': {'platformName': 'Android', 'platformVersion': '10', 'deviceName': 'Android', 'udid': '47cc8050', 'appPackage': 'com.sankuai.meituan', 'appActivity': 'com.meituan.android.pt.homepage.activity.MainActivity', 'noReset': True, 'androidInstallTimeout': 600000, 'adbExecTimeout': 180000, 'newCommandTimeout': 180000, 'autoLaunch': False, 'optionalIntentArguments': '--es signin YES --es account 40000010 --es password mt40000010 --es countryCode 44 --es skipAd YES --es isUITest YES --es t3Mock Yes'}, 'pre_launch_url': 'imeituan://www.meituan.com/msc/debug?msc_test_disable_pre_load=true&msc_perf_test=true', 'task_desc': '启动测试', 'os_type': 'android', 'device_type': '高端', 'device_desc': 'Android 高端', 'device_id': '47cc8050', 'use_mtwebview': '', 'group': 'test', 'round': 0}
+
+DEBUG 2025-07-21 17:16:32,242 minitest.py _miniClassSetUp 314 =====================
+DEBUG 2025-07-21 17:16:32,242 minitest.py _miniClassSetUp 315 Testing class：StartUpTest
+DEBUG 2025-07-21 17:16:32,242 minitest.py _miniClassSetUp 316 =====================
+INFO  2025-07-21 17:16:32,486 androidnative.py __init__        47  android_native_driver use appium
+INFO  2025-07-21 17:16:32,604 appiumdriver.py create_appium_driver 95  create appium driver by: device_id=47cc8050 server_url=http://localhost:12763/wd/hub session_id=097d3b31-9844-474f-8865-5127d7d1073a caps=None
+INFO  2025-07-21 17:16:32,639 mixin.py   init_connection_info 110 client_url:  imeituan://www.meituan.com/msc/debug?automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D648a6a90-6613-11f0-838f-b323f3c94ec2&automatorUrl=&msc_automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D648a6a90-6613-11f0-838f-b323f3c94ec2&msc_automatorUrl=
+INFO  2025-07-21 17:16:32,639 mixin.py   connect_automator_server 122 Trying to connect automator server ...
+INFO  2025-07-21 17:16:32,639 mixin.py   connect_automator_server 123 ws://mpium-server.sankuai.com/ws/driver?sessionId=648a6a90-6613-11f0-838f-b323f3c94ec2
+INFO  2025-07-21 17:16:33,086 connection.py _connect        143 Connect successfully
+INFO  2025-07-21 17:16:33,127 androidnative.py start_wechat    161 stop app com.sankuai.meituan
+INFO  2025-07-21 17:16:34,129 androidnative.py start_wechat    166 adb command: am start -p com.sankuai.meituan -d 'imeituan://www.meituan.com/msc/debug?automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D648a6a90-6613-11f0-838f-b323f3c94ec2&automatorUrl=&msc_automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D648a6a90-6613-11f0-838f-b323f3c94ec2&msc_automatorUrl='
+INFO  2025-07-21 17:16:34,130 androidnative.py start_wechat    170 第1次启动App com.sankuai.meituan
+DEBUG 2025-07-21 17:16:40,699 androidnative.py start_wechat    180 即将开始检查App是否启动成功
+DEBUG 2025-07-21 17:16:41,166 androidnative.py start_wechat    199 即将开始检查连接是否通畅
+DEBUG 2025-07-21 17:16:41,167 connection.py ping            174 SEND > {"id":"ff723e06-8bab-4744-adb7-7ffa5f37533f","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:16:41,184 connection.py _on_message     297 RECV < {"id":"ff723e06-8bab-4744-adb7-7ffa5f37533f","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:16:41,185 connection.py ping            174 SEND > {"id":"7c118ba3-d43d-4203-bb67-7f418bac4ea5","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:16:41,200 connection.py _on_message     297 RECV < {"id":"7c118ba3-d43d-4203-bb67-7f418bac4ea5","method":"System.ping","params":{}}
+INFO  2025-07-21 17:16:41,200 androidnative.py start_wechat    224 启动美团APP成功
+INFO  2025-07-21 17:16:41,200 minitest.py _miniClassSetUp 326 Only native: True, setUpClass complete
+INFO  2025-07-21 17:16:41,201 minitest.py _miniSetUp      384 =========Current case: test_cold_start=========
+INFO  2025-07-21 17:16:41,201 minitest.py _miniSetUp      385 package info: .Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup, case info: StartUpTest.test_cold_start
+INFO  2025-07-21 17:16:41,201 minitest.py _miniSetUp      394 Only native: True, setUp complete
+DEBUG 2025-07-21 17:17:09,407 connection.py send            219 SEND > {"id":"724a6a14-77c0-4071-b7f9-ddbc77eba95e","method":"MSCNative.openUrl","params":{"url":"imeituan://www.meituan.com/msc?appId=app_1732501268192&checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F9c8cbb260afcbaf61127cd6771547bc7.json&targetPath=%2Fpages%2Forder%2Findex&reload=false&mscVersion=1.61.7.2&enableBlink=true&enableNativeDom=true"}}
+DEBUG 2025-07-21 17:17:09,485 connection.py _on_message     297 RECV < {"id":"724a6a14-77c0-4071-b7f9-ddbc77eba95e","result":{}}
+INFO  2025-07-21 17:17:13,922 minitest.py capture         700 capture teardown.png
+INFO  2025-07-21 17:17:14,401 minitest.py capture         700 capture teardown.png
+INFO  2025-07-21 17:17:14,682 minitest.py capture         700 capture teardown.png
+WARNI 2025-07-21 17:17:52,678 mixin.py   stop            383 kill ps $22217
+ERROR 2025-07-21 17:17:52,681 mixin.py   stop            379 log_name: container_time not exists
+WARNI 2025-07-21 17:17:52,681 mixin.py   stop            392 logs_dict has no container_time
+WARNI 2025-07-21 17:17:52,682 mixin.py   stop            397 logs_file_dict has no container_time
+INFO  2025-07-21 17:17:52,683 minitest.py capture         700 capture finish.png
+DEBUG 2025-07-21 17:17:53,239 minitest.py _miniTearDown   641 =========Current case Down: test_cold_start=========
+INFO  2025-07-21 17:17:53,240 minitest.py _miniTearDown   649 Only native: True, setUp complete
+WARNI 2025-07-21 17:17:53,255 assertbase.py _teardown_collect 272 Only native mode, skip get APP id and APP nickname
+INFO  2025-07-21 17:17:55,260 session.py run             68  case queue is empty, test complete, release None
+INFO  2025-07-21 17:17:55,261 androidnative.py stop_wechat     257 stop native app
+ERROR 2025-07-21 17:17:55,355 connection.py destroy         334 断开连接
+INFO  2025-07-21 17:17:55,359 connection.py _ws_run_forever 157 websocket run forever shutdown
+DEBUG 2025-07-21 17:18:09,745 loader.py  load_from_case_name 140 Loading Case: MSCTest.Performance.startup.test_cold_start
+DEBUG 2025-07-21 17:18:09,875 loader.py  load_from_case_name 145 put case[test_cold_start] into queue
+INFO  2025-07-21 17:18:09,875 miniconfig.py from_file       82  load config from perf_android_config.json
+INFO  2025-07-21 17:18:09,889 loader.py  run_session     252 start session with fork mode 
+{'base_dir': '/Users/symbian/Desktop/code/nano/msc-performance-test', 'platform': 'android', 'app': 'msc', 'debug_mode': 'debug', 'close_ide': False, 'case_capture': True, 'assert_capture': True, 'auto_relaunch': False, 'device_desire': {'serial': '47cc8050', 'device_info': {'package_name': 'com.sankuai.meituan'}, 'android_native_driver': 'appium', 'appium_server_url': 'http://localhost:12763/wd/hub', 'appium_session_id': '097d3b31-9844-474f-8865-5127d7d1073a'}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 120, 'use_push': False, 'full_reset': False, 'outputs': None, 'enable_app_log': True, 'enable_network_panel': False, 'project_path': 'imeituan://www.meituan.com/msc?appId=app_1732501268192&checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F9c8cbb260afcbaf61127cd6771547bc7.json&targetPath=%2Fpages%2Forder%2Findex&reload=true&mscVersion=1.61.7.2&enableBlink=true&enableNativeDom=true', 'dev_tool_path': None, 'test_port': 9420, 'mock_native_modal': None, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'http': True, 'only_native': True, 'transfer_appid': 'msc_demo', 'transfer_url': 'imeituan://www.meituan.com/msc/debug', 'desired_caps': {'platformName': 'Android', 'platformVersion': '10', 'deviceName': 'Android', 'udid': '47cc8050', 'appPackage': 'com.sankuai.meituan', 'appActivity': 'com.meituan.android.pt.homepage.activity.MainActivity', 'noReset': True, 'androidInstallTimeout': 600000, 'adbExecTimeout': 180000, 'newCommandTimeout': 180000, 'autoLaunch': False, 'optionalIntentArguments': '--es signin YES --es account 40000010 --es password mt40000010 --es countryCode 44 --es skipAd YES --es isUITest YES --es t3Mock Yes'}, 'pre_launch_url': 'imeituan://www.meituan.com/msc/debug?msc_test_disable_pre_load=true&msc_perf_test=true', 'task_desc': '启动测试', 'os_type': 'android', 'device_type': '高端', 'device_desc': 'Android 高端', 'device_id': '47cc8050', 'use_mtwebview': '', 'group': 'test', 'round': 1}
+
+DEBUG 2025-07-21 17:18:10,506 minitest.py _miniClassSetUp 314 =====================
+DEBUG 2025-07-21 17:18:10,506 minitest.py _miniClassSetUp 315 Testing class：StartUpTest
+DEBUG 2025-07-21 17:18:10,506 minitest.py _miniClassSetUp 316 =====================
+INFO  2025-07-21 17:18:10,769 androidnative.py __init__        47  android_native_driver use appium
+INFO  2025-07-21 17:18:10,884 appiumdriver.py create_appium_driver 95  create appium driver by: device_id=47cc8050 server_url=http://localhost:12763/wd/hub session_id=097d3b31-9844-474f-8865-5127d7d1073a caps=None
+INFO  2025-07-21 17:18:10,915 mixin.py   init_connection_info 110 client_url:  imeituan://www.meituan.com/msc/debug?automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D9f1e24d0-6613-11f0-838f-b323f3c94ec2&automatorUrl=&msc_automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D9f1e24d0-6613-11f0-838f-b323f3c94ec2&msc_automatorUrl=
+INFO  2025-07-21 17:18:10,915 mixin.py   connect_automator_server 122 Trying to connect automator server ...
+INFO  2025-07-21 17:18:10,915 mixin.py   connect_automator_server 123 ws://mpium-server.sankuai.com/ws/driver?sessionId=9f1e24d0-6613-11f0-838f-b323f3c94ec2
+INFO  2025-07-21 17:18:11,204 connection.py _connect        143 Connect successfully
+INFO  2025-07-21 17:18:11,243 androidnative.py start_wechat    161 stop app com.sankuai.meituan
+INFO  2025-07-21 17:18:12,245 androidnative.py start_wechat    166 adb command: am start -p com.sankuai.meituan -d 'imeituan://www.meituan.com/msc/debug?automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D9f1e24d0-6613-11f0-838f-b323f3c94ec2&automatorUrl=&msc_automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D9f1e24d0-6613-11f0-838f-b323f3c94ec2&msc_automatorUrl='
+INFO  2025-07-21 17:18:12,245 androidnative.py start_wechat    170 第1次启动App com.sankuai.meituan
+DEBUG 2025-07-21 17:18:18,756 androidnative.py start_wechat    180 即将开始检查App是否启动成功
+DEBUG 2025-07-21 17:18:19,323 androidnative.py start_wechat    199 即将开始检查连接是否通畅
+DEBUG 2025-07-21 17:18:19,323 connection.py ping            174 SEND > {"id":"c86beb84-c779-4d1e-8bb1-9806d454f8a3","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:18:19,364 connection.py _on_message     297 RECV < {"id":"c86beb84-c779-4d1e-8bb1-9806d454f8a3","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:18:19,364 connection.py ping            174 SEND > {"id":"961ff1e6-e35f-4e1f-b1ce-ac4658f5497a","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:18:19,400 connection.py _on_message     297 RECV < {"id":"961ff1e6-e35f-4e1f-b1ce-ac4658f5497a","method":"System.ping","params":{}}
+INFO  2025-07-21 17:18:19,400 androidnative.py start_wechat    224 启动美团APP成功
+INFO  2025-07-21 17:18:19,400 minitest.py _miniClassSetUp 326 Only native: True, setUpClass complete
+INFO  2025-07-21 17:18:19,402 minitest.py _miniSetUp      384 =========Current case: test_cold_start=========
+INFO  2025-07-21 17:18:19,402 minitest.py _miniSetUp      385 package info: .Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup, case info: StartUpTest.test_cold_start
+INFO  2025-07-21 17:18:19,402 minitest.py _miniSetUp      394 Only native: True, setUp complete
+DEBUG 2025-07-21 17:18:47,639 connection.py send            219 SEND > {"id":"661a23bd-a8ca-43a9-b381-1398836e2440","method":"MSCNative.openUrl","params":{"url":"imeituan://www.meituan.com/msc?appId=app_1732501268192&checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F9c8cbb260afcbaf61127cd6771547bc7.json&targetPath=%2Fpages%2Forder%2Findex&reload=false&mscVersion=1.61.7.2&enableBlink=true&enableNativeDom=true"}}
+DEBUG 2025-07-21 17:18:47,722 connection.py _on_message     297 RECV < {"id":"661a23bd-a8ca-43a9-b381-1398836e2440","result":{}}
+INFO  2025-07-21 17:18:51,280 minitest.py capture         700 capture teardown.png
+INFO  2025-07-21 17:18:51,563 minitest.py capture         700 capture teardown.png
+INFO  2025-07-21 17:18:51,854 minitest.py capture         700 capture teardown.png
+WARNI 2025-07-21 17:19:31,063 mixin.py   stop            383 kill ps $22572
+ERROR 2025-07-21 17:19:31,064 mixin.py   stop            379 log_name: container_time not exists
+WARNI 2025-07-21 17:19:31,064 mixin.py   stop            392 logs_dict has no container_time
+WARNI 2025-07-21 17:19:31,064 mixin.py   stop            397 logs_file_dict has no container_time
+INFO  2025-07-21 17:19:33,354 minitest.py capture         700 capture finish.png
+DEBUG 2025-07-21 17:19:33,868 minitest.py _miniTearDown   641 =========Current case Down: test_cold_start=========
+INFO  2025-07-21 17:19:33,869 minitest.py _miniTearDown   649 Only native: True, setUp complete
+WARNI 2025-07-21 17:19:33,879 assertbase.py _teardown_collect 272 Only native mode, skip get APP id and APP nickname
+INFO  2025-07-21 17:19:35,882 session.py run             68  case queue is empty, test complete, release None
+INFO  2025-07-21 17:19:35,883 androidnative.py stop_wechat     257 stop native app
+ERROR 2025-07-21 17:19:35,984 connection.py destroy         334 断开连接
+INFO  2025-07-21 17:19:35,991 connection.py _ws_run_forever 157 websocket run forever shutdown
+DEBUG 2025-07-21 17:19:50,091 loader.py  load_from_case_name 140 Loading Case: MSCTest.Performance.startup.test_cold_start
+DEBUG 2025-07-21 17:19:50,223 loader.py  load_from_case_name 145 put case[test_cold_start] into queue
+INFO  2025-07-21 17:19:50,224 miniconfig.py from_file       82  load config from perf_android_config.json
+INFO  2025-07-21 17:19:50,235 loader.py  run_session     252 start session with fork mode 
+{'base_dir': '/Users/symbian/Desktop/code/nano/msc-performance-test', 'platform': 'android', 'app': 'msc', 'debug_mode': 'debug', 'close_ide': False, 'case_capture': True, 'assert_capture': True, 'auto_relaunch': False, 'device_desire': {'serial': '47cc8050', 'device_info': {'package_name': 'com.sankuai.meituan'}, 'android_native_driver': 'appium', 'appium_server_url': 'http://localhost:12763/wd/hub', 'appium_session_id': '097d3b31-9844-474f-8865-5127d7d1073a'}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 120, 'use_push': False, 'full_reset': False, 'outputs': None, 'enable_app_log': True, 'enable_network_panel': False, 'project_path': 'imeituan://www.meituan.com/msc?appId=app_1732501268192&checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F9c8cbb260afcbaf61127cd6771547bc7.json&targetPath=%2Fpages%2Forder%2Findex&reload=true&mscVersion=1.61.7.2&enableBlink=true&enableNativeDom=true', 'dev_tool_path': None, 'test_port': 9420, 'mock_native_modal': None, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'http': True, 'only_native': True, 'transfer_appid': 'msc_demo', 'transfer_url': 'imeituan://www.meituan.com/msc/debug', 'desired_caps': {'platformName': 'Android', 'platformVersion': '10', 'deviceName': 'Android', 'udid': '47cc8050', 'appPackage': 'com.sankuai.meituan', 'appActivity': 'com.meituan.android.pt.homepage.activity.MainActivity', 'noReset': True, 'androidInstallTimeout': 600000, 'adbExecTimeout': 180000, 'newCommandTimeout': 180000, 'autoLaunch': False, 'optionalIntentArguments': '--es signin YES --es account 40000010 --es password mt40000010 --es countryCode 44 --es skipAd YES --es isUITest YES --es t3Mock Yes'}, 'pre_launch_url': 'imeituan://www.meituan.com/msc/debug?msc_test_disable_pre_load=true&msc_perf_test=true', 'task_desc': '启动测试', 'os_type': 'android', 'device_type': '高端', 'device_desc': 'Android 高端', 'device_id': '47cc8050', 'use_mtwebview': '', 'group': 'test', 'round': 2}
+
+DEBUG 2025-07-21 17:19:51,046 minitest.py _miniClassSetUp 314 =====================
+DEBUG 2025-07-21 17:19:51,046 minitest.py _miniClassSetUp 315 Testing class：StartUpTest
+DEBUG 2025-07-21 17:19:51,046 minitest.py _miniClassSetUp 316 =====================
+INFO  2025-07-21 17:19:51,308 androidnative.py __init__        47  android_native_driver use appium
+INFO  2025-07-21 17:19:51,402 appiumdriver.py create_appium_driver 95  create appium driver by: device_id=47cc8050 server_url=http://localhost:12763/wd/hub session_id=097d3b31-9844-474f-8865-5127d7d1073a caps=None
+INFO  2025-07-21 17:19:51,434 mixin.py   init_connection_info 110 client_url:  imeituan://www.meituan.com/msc/debug?automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3Ddb07d220-6613-11f0-838f-b323f3c94ec2&automatorUrl=&msc_automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3Ddb07d220-6613-11f0-838f-b323f3c94ec2&msc_automatorUrl=
+INFO  2025-07-21 17:19:51,434 mixin.py   connect_automator_server 122 Trying to connect automator server ...
+INFO  2025-07-21 17:19:51,434 mixin.py   connect_automator_server 123 ws://mpium-server.sankuai.com/ws/driver?sessionId=db07d220-6613-11f0-838f-b323f3c94ec2
+INFO  2025-07-21 17:19:51,794 connection.py _connect        143 Connect successfully
+INFO  2025-07-21 17:19:51,837 androidnative.py start_wechat    161 stop app com.sankuai.meituan
+INFO  2025-07-21 17:19:52,843 androidnative.py start_wechat    166 adb command: am start -p com.sankuai.meituan -d 'imeituan://www.meituan.com/msc/debug?automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3Ddb07d220-6613-11f0-838f-b323f3c94ec2&automatorUrl=&msc_automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3Ddb07d220-6613-11f0-838f-b323f3c94ec2&msc_automatorUrl='
+INFO  2025-07-21 17:19:52,846 androidnative.py start_wechat    170 第1次启动App com.sankuai.meituan
+DEBUG 2025-07-21 17:19:59,460 androidnative.py start_wechat    180 即将开始检查App是否启动成功
+DEBUG 2025-07-21 17:19:59,923 androidnative.py start_wechat    199 即将开始检查连接是否通畅
+DEBUG 2025-07-21 17:19:59,923 connection.py ping            174 SEND > {"id":"21b00d9c-9dbc-49e6-81f8-9035b88c5e4b","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:19:59,943 connection.py _on_message     297 RECV < {"id":"21b00d9c-9dbc-49e6-81f8-9035b88c5e4b","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:19:59,944 connection.py ping            174 SEND > {"id":"d4de3bff-b874-4bac-9bd4-e275990f3e75","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:19:59,983 connection.py _on_message     297 RECV < {"id":"d4de3bff-b874-4bac-9bd4-e275990f3e75","method":"System.ping","params":{}}
+INFO  2025-07-21 17:19:59,983 androidnative.py start_wechat    224 启动美团APP成功
+INFO  2025-07-21 17:19:59,983 minitest.py _miniClassSetUp 326 Only native: True, setUpClass complete
+INFO  2025-07-21 17:19:59,984 minitest.py _miniSetUp      384 =========Current case: test_cold_start=========
+INFO  2025-07-21 17:19:59,984 minitest.py _miniSetUp      385 package info: .Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup, case info: StartUpTest.test_cold_start
+INFO  2025-07-21 17:19:59,984 minitest.py _miniSetUp      394 Only native: True, setUp complete
+DEBUG 2025-07-21 17:20:28,180 connection.py send            219 SEND > {"id":"ebe2c2d9-a11b-41e4-a363-371bb6aa2b91","method":"MSCNative.openUrl","params":{"url":"imeituan://www.meituan.com/msc?appId=app_1732501268192&checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F9c8cbb260afcbaf61127cd6771547bc7.json&targetPath=%2Fpages%2Forder%2Findex&reload=false&mscVersion=1.61.7.2&enableBlink=true&enableNativeDom=true"}}
+DEBUG 2025-07-21 17:20:28,229 connection.py _on_message     297 RECV < {"id":"ebe2c2d9-a11b-41e4-a363-371bb6aa2b91","result":{}}
+INFO  2025-07-21 17:20:31,807 minitest.py capture         700 capture teardown.png
+INFO  2025-07-21 17:20:32,118 minitest.py capture         700 capture teardown.png
+INFO  2025-07-21 17:20:32,394 minitest.py capture         700 capture teardown.png
+WARNI 2025-07-21 17:21:11,493 mixin.py   stop            383 kill ps $22819
+ERROR 2025-07-21 17:21:11,497 mixin.py   stop            379 log_name: container_time not exists
+WARNI 2025-07-21 17:21:11,498 mixin.py   stop            392 logs_dict has no container_time
+WARNI 2025-07-21 17:21:11,498 mixin.py   stop            397 logs_file_dict has no container_time
+INFO  2025-07-21 17:21:13,797 minitest.py capture         700 capture finish.png
+DEBUG 2025-07-21 17:21:14,218 minitest.py _miniTearDown   641 =========Current case Down: test_cold_start=========
+INFO  2025-07-21 17:21:14,219 minitest.py _miniTearDown   649 Only native: True, setUp complete
+WARNI 2025-07-21 17:21:14,225 assertbase.py _teardown_collect 272 Only native mode, skip get APP id and APP nickname
+INFO  2025-07-21 17:21:16,227 session.py run             68  case queue is empty, test complete, release None
+INFO  2025-07-21 17:21:16,228 androidnative.py stop_wechat     257 stop native app
+ERROR 2025-07-21 17:21:16,292 connection.py destroy         334 断开连接
+INFO  2025-07-21 17:21:16,299 connection.py _ws_run_forever 157 websocket run forever shutdown
+DEBUG 2025-07-21 17:21:30,337 loader.py  load_from_case_name 140 Loading Case: MSCTest.Performance.startup.test_cold_start
+DEBUG 2025-07-21 17:21:30,451 loader.py  load_from_case_name 145 put case[test_cold_start] into queue
+INFO  2025-07-21 17:21:30,451 miniconfig.py from_file       82  load config from perf_android_config.json
+INFO  2025-07-21 17:21:30,463 loader.py  run_session     252 start session with fork mode 
+{'base_dir': '/Users/symbian/Desktop/code/nano/msc-performance-test', 'platform': 'android', 'app': 'msc', 'debug_mode': 'debug', 'close_ide': False, 'case_capture': True, 'assert_capture': True, 'auto_relaunch': False, 'device_desire': {'serial': '47cc8050', 'device_info': {'package_name': 'com.sankuai.meituan'}, 'android_native_driver': 'appium', 'appium_server_url': 'http://localhost:12763/wd/hub', 'appium_session_id': '097d3b31-9844-474f-8865-5127d7d1073a'}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 120, 'use_push': False, 'full_reset': False, 'outputs': None, 'enable_app_log': True, 'enable_network_panel': False, 'project_path': 'imeituan://www.meituan.com/msc?appId=app_1732501268192&checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F9c8cbb260afcbaf61127cd6771547bc7.json&targetPath=%2Fpages%2Forder%2Findex&reload=true&mscVersion=1.61.7.2&enableBlink=true&enableNativeDom=true', 'dev_tool_path': None, 'test_port': 9420, 'mock_native_modal': None, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'http': True, 'only_native': True, 'transfer_appid': 'msc_demo', 'transfer_url': 'imeituan://www.meituan.com/msc/debug', 'desired_caps': {'platformName': 'Android', 'platformVersion': '10', 'deviceName': 'Android', 'udid': '47cc8050', 'appPackage': 'com.sankuai.meituan', 'appActivity': 'com.meituan.android.pt.homepage.activity.MainActivity', 'noReset': True, 'androidInstallTimeout': 600000, 'adbExecTimeout': 180000, 'newCommandTimeout': 180000, 'autoLaunch': False, 'optionalIntentArguments': '--es signin YES --es account 40000010 --es password mt40000010 --es countryCode 44 --es skipAd YES --es isUITest YES --es t3Mock Yes'}, 'pre_launch_url': 'imeituan://www.meituan.com/msc/debug?msc_test_disable_pre_load=true&msc_perf_test=true', 'task_desc': '启动测试', 'os_type': 'android', 'device_type': '高端', 'device_desc': 'Android 高端', 'device_id': '47cc8050', 'use_mtwebview': '', 'group': 'test', 'round': 3}
+
+DEBUG 2025-07-21 17:21:31,090 minitest.py _miniClassSetUp 314 =====================
+DEBUG 2025-07-21 17:21:31,090 minitest.py _miniClassSetUp 315 Testing class：StartUpTest
+DEBUG 2025-07-21 17:21:31,090 minitest.py _miniClassSetUp 316 =====================
+INFO  2025-07-21 17:21:31,357 androidnative.py __init__        47  android_native_driver use appium
+INFO  2025-07-21 17:21:31,441 appiumdriver.py create_appium_driver 95  create appium driver by: device_id=47cc8050 server_url=http://localhost:12763/wd/hub session_id=097d3b31-9844-474f-8865-5127d7d1073a caps=None
+INFO  2025-07-21 17:21:31,472 mixin.py   init_connection_info 110 client_url:  imeituan://www.meituan.com/msc/debug?automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D16a88f90-6614-11f0-838f-b323f3c94ec2&automatorUrl=&msc_automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D16a88f90-6614-11f0-838f-b323f3c94ec2&msc_automatorUrl=
+INFO  2025-07-21 17:21:31,472 mixin.py   connect_automator_server 122 Trying to connect automator server ...
+INFO  2025-07-21 17:21:31,472 mixin.py   connect_automator_server 123 ws://mpium-server.sankuai.com/ws/driver?sessionId=16a88f90-6614-11f0-838f-b323f3c94ec2
+INFO  2025-07-21 17:21:31,680 connection.py _connect        143 Connect successfully
+INFO  2025-07-21 17:21:31,741 androidnative.py start_wechat    161 stop app com.sankuai.meituan
+INFO  2025-07-21 17:21:32,747 androidnative.py start_wechat    166 adb command: am start -p com.sankuai.meituan -d 'imeituan://www.meituan.com/msc/debug?automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D16a88f90-6614-11f0-838f-b323f3c94ec2&automatorUrl=&msc_automatorServer=wss%3A%2F%2Fmpium-server.sankuai.com%2Fws%2Fclient%3FsessionId%3D16a88f90-6614-11f0-838f-b323f3c94ec2&msc_automatorUrl='
+INFO  2025-07-21 17:21:32,748 androidnative.py start_wechat    170 第1次启动App com.sankuai.meituan
+DEBUG 2025-07-21 17:21:39,237 androidnative.py start_wechat    180 即将开始检查App是否启动成功
+DEBUG 2025-07-21 17:21:39,657 androidnative.py start_wechat    199 即将开始检查连接是否通畅
+DEBUG 2025-07-21 17:21:39,657 connection.py ping            174 SEND > {"id":"6fabcdff-3eeb-444c-ba28-81ddf25e6139","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:21:39,702 connection.py _on_message     297 RECV < {"id":"6fabcdff-3eeb-444c-ba28-81ddf25e6139","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:21:39,703 connection.py ping            174 SEND > {"id":"1bb0bc9d-f6ff-4383-a2bf-2e8d9b31365c","method":"System.ping","params":{}}
+DEBUG 2025-07-21 17:21:39,739 connection.py _on_message     297 RECV < {"id":"1bb0bc9d-f6ff-4383-a2bf-2e8d9b31365c","method":"System.ping","params":{}}
+INFO  2025-07-21 17:21:39,740 androidnative.py start_wechat    224 启动美团APP成功
+INFO  2025-07-21 17:21:39,740 minitest.py _miniClassSetUp 326 Only native: True, setUpClass complete
+INFO  2025-07-21 17:21:39,741 minitest.py _miniSetUp      384 =========Current case: test_cold_start=========
+INFO  2025-07-21 17:21:39,741 minitest.py _miniSetUp      385 package info: .Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup, case info: StartUpTest.test_cold_start
+INFO  2025-07-21 17:21:39,741 minitest.py _miniSetUp      394 Only native: True, setUp complete
+DEBUG 2025-07-21 17:22:07,990 connection.py send            219 SEND > {"id":"653fa68b-8a04-45b2-a373-ab4dec989937","method":"MSCNative.openUrl","params":{"url":"imeituan://www.meituan.com/msc?appId=app_1732501268192&checkUpdateUrl=https%3A%2F%2Fs3plus.sankuai.com%2Fv1%2Fmss_2044229a1b824dbe990c4a549a07bfec%2Fmsc-fe-internal%2FcheckUpdate%2F9c8cbb260afcbaf61127cd6771547bc7.json&targetPath=%2Fpages%2Forder%2Findex&reload=false&mscVersion=1.61.7.2&enableBlink=true&enableNativeDom=true"}}
+DEBUG 2025-07-21 17:22:08,078 connection.py _on_message     297 RECV < {"id":"653fa68b-8a04-45b2-a373-ab4dec989937","result":{}}
+INFO  2025-07-21 17:22:11,682 minitest.py capture         700 capture teardown.png
+INFO  2025-07-21 17:22:11,972 minitest.py capture         700 capture teardown.png
+INFO  2025-07-21 17:22:12,278 minitest.py capture         700 capture teardown.png
+WARNI 2025-07-21 17:22:51,407 mixin.py   stop            383 kill ps $23323
+ERROR 2025-07-21 17:22:51,409 mixin.py   stop            379 log_name: container_time not exists
+WARNI 2025-07-21 17:22:51,409 mixin.py   stop            392 logs_dict has no container_time
+WARNI 2025-07-21 17:22:51,409 mixin.py   stop            397 logs_file_dict has no container_time
+INFO  2025-07-21 17:22:53,621 minitest.py capture         700 capture finish.png
+DEBUG 2025-07-21 17:22:54,013 minitest.py _miniTearDown   641 =========Current case Down: test_cold_start=========
+INFO  2025-07-21 17:22:54,013 minitest.py _miniTearDown   649 Only native: True, setUp complete
+WARNI 2025-07-21 17:22:54,019 assertbase.py _teardown_collect 272 Only native mode, skip get APP id and APP nickname
+INFO  2025-07-21 17:22:56,023 session.py run             68  case queue is empty, test complete, release None
+INFO  2025-07-21 17:22:56,026 androidnative.py stop_wechat     257 stop native app
+ERROR 2025-07-21 17:22:56,393 connection.py destroy         334 断开连接
+INFO  2025-07-21 17:22:56,394 connection.py _ws_run_forever 157 websocket run forever shutdown

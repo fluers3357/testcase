@@ -1,0 +1,77 @@
+{
+    "case_name": "test_cold_start",
+    "run_time": "20250729 17:40:41",
+    "test_type": "StartUpTest",
+    "case_doc": "\u51b7\u542f\u52a8\n",
+    "success": true,
+    "is_app_crash": false,
+    "app_crash_infos": [],
+    "failures": "",
+    "errors": "",
+    "js_error_count": 0,
+    "js_error_path": "",
+    "start_timestamp": 1753782041.090742,
+    "is_failure": false,
+    "is_error": false,
+    "module": ".Users.symbian.Desktop.code.nano.msc-performance-test.MSCTest.Performance.startup",
+    "package": "MSCTest",
+    "failed_line_num": -1,
+    "device": {},
+    "log_filename": "run.log",
+    "error_type": "",
+    "error_value": "",
+    "error_stages": [],
+    "screen_info": [
+        {
+            "name": "teardown",
+            "url": "",
+            "path": "images/teardown.png",
+            "ts": 1753782073,
+            "datetime": "2025-07-29 17:41:13"
+        },
+        {
+            "name": "finish",
+            "url": "",
+            "path": "images/finish.png",
+            "ts": 1753782075,
+            "datetime": "2025-07-29 17:41:15"
+        },
+        {
+            "name": "teardown",
+            "url": "",
+            "path": "images/teardown_174115218492.png",
+            "ts": 1753782075,
+            "datetime": "2025-07-29 17:41:15"
+        }
+    ],
+    "check_list": [],
+    "assert_list": [],
+    "stop_timestamp": 1753782075.549352,
+    "source": {
+        "code": [
+            "    def test_cold_start(self):\n",
+            "        \"\"\"\n",
+            "        \u51b7\u542f\u52a8\n",
+            "        \"\"\"\n",
+            "        url = self.CONFIG.project_path\n",
+            "        if re.search(r\"istabwidget=true\", url, re.IGNORECASE):\n",
+            "            self.test_tab_widget_cold_start()\n",
+            "        else:\n",
+            "            if self.platform == 'iOS':\n",
+            "                app_id = get_target_query(self.CONFIG.project_path, APP_ID_PARAM, '')\n",
+            "                url = self.ios_case_base_url() + \"&operationList=clearSD,loadMeta,loadBase,startTest,modifyVolume\"\n",
+            "                logger.info(f\"cold start url: {url}\")\n",
+            "                self.env_config(url, self.get_ios_fetch_success_logs(app_id))\n",
+            "            else:\n",
+            "                config_url = self.processMockRequestUrl(None)\n",
+            "                if config_url is not None:\n",
+            "                    end_log = self.get_mock_request_logs()\n",
+            "                    self.openUrlAndWaitLog(config_url, end_log)\n",
+            "                self.set_should_not_appear_logs(['preload engine end:', 'preloadBiz engine end:', 'reuse preload runtime:'])\n",
+            "            time.sleep(25)\n",
+            "            self.openTestTargetPage(self.handleReloadQuery(self.getTargetPageUrl()), self.FP_FSP_END_LOG)\n"
+        ],
+        "start": 1198
+    },
+    "filename": "result.json"
+}
